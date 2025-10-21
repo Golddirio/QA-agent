@@ -1,0 +1,256 @@
+{
+  "stats_for_each": {
+    "50": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 40 to 50 km/h.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.Speed": {
+                "$gte": 40.0,
+                "$lte": 50.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 16,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me all vehicles with speed smaller than or equal to 50 km/h",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.Speed": {
+                "$lte": 50.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 16,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "60": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 50 to 60 km/h.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.Speed": {
+                "$gte": 50.0,
+                "$lte": 60.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 83,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "70": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 60 to 70 km/h.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.Speed": {
+                "$gte": 60.0,
+                "$lte": 70.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 216,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "80": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 70 to 80 km/h.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.Speed": {
+                "$gte": 70.0,
+                "$lte": 80.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 50,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "90": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 80 to 90 km/h.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.Speed": {
+                "$gte": 80.0,
+                "$lte": 90.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 40 to 50 km/h.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.Speed": {
+              "$gte": 40.0,
+              "$lte": 50.0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 16,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed smaller than or equal to 50 km/h",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.Speed": {
+              "$lte": 50.0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 16,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 50 to 60 km/h.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.Speed": {
+              "$gte": 50.0,
+              "$lte": 60.0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 83,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 60 to 70 km/h.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.Speed": {
+              "$gte": 60.0,
+              "$lte": 70.0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 216,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 70 to 80 km/h.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.Speed": {
+              "$gte": 70.0,
+              "$lte": 80.0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 50,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

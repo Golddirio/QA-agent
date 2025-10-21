@@ -1,0 +1,134 @@
+{
+  "1": [
+    "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm."
+  ],
+  "2": [
+    "Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024."
+  ],
+  "3": [
+    "Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm."
+  ],
+  "4": [
+    "Retrieve cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm."
+  ],
+  "5": [
+    "Look up for person loitering events between 4th April 2024 and 15th June 2024."
+  ],
+  "6": [
+    "Show red cars."
+  ],
+  "7": [
+    "Retrieve green vehicles with the text 'tomhouses' on them."
+  ],
+  "8": [
+    "Get me red double-decker buses with license plate ending with '789'."
+  ],
+  "9": [
+    "Find vehicles with the same colour as a pink minibus."
+  ],
+  "10": [
+    "Search for all instances of vehicles with license plate 'SYN5079C' having text 'SINGAPORE' pasted on them."
+  ],
+  "11": [
+    "Search for illegal parking incidents for a black SUV with license plate ABC1234."
+  ],
+  "12": [
+    "Find gray bicycles and black trucks involved in illegal parking."
+  ],
+  "13": [
+    "Look for maroon minibuses detected on 2nd August 2024."
+  ],
+  "14": [
+    "Find a red bus with license plate LMN9012 recorded on 12th Jan 2025 from 8 am to 6 pm."
+  ],
+  "15": [
+    "Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024."
+  ],
+  "16": [
+    "Look for silver vans that beat the red light on 15th Jan 2025 between 2 pm and 6 pm."
+  ],
+  "17": [
+    "Get me records of vehicles illegally parked on the road yesterday for more than 5 hours."
+  ],
+  "18": [
+    "List text detections involving trucks and buses from 11 am to 12 pm."
+  ],
+  "19": [
+    "Show me individuals carrying backpacks and wearing sunglasses loitering near the entrance of the park last month."
+  ],
+  "20": [
+    "Find a child riding a bicycle in the park yesterday."
+  ],
+  "21": [
+    "Get records of crowds near an accident scene."
+  ],
+  "22": [
+    "Show scenes of rainy weather."
+  ],
+  "23": [
+    "Search for broken glass and vehicle parts on road."
+  ],
+  "24": [
+    "Find features with similar color and structure to yellow road markings."
+  ],
+  "25": [
+    "Search for objects that resemble traffic signs."
+  ],
+  "26": [
+    "Find a purple motorcycle in the rain."
+  ],
+  "27": [
+    "Search for a blue motorcycle with a broken mirror."
+  ],
+  "28": [
+    "Retrieve incident reports on bicycle accidents and people gathering."
+  ],
+  "29": [
+    "Get black taxi with license plate starting with 'SY' near school areas."
+  ],
+  "30": [
+    "List all yellow cars with stripes and license plate PQR678 that were speeding on 15th October 2024."
+  ],
+  "31": [
+    "Show motorcycles illegally parked at 10 pm on 12th Jan 2025 near traffic lights."
+  ],
+  "32": [
+    "Find a blue sedan with license plate 'GHIJ2345' observed making an illegal U-turn at a pedestrian crossing on March 8th 2025 between 8 am and 3:30 pm with a speed of 75 km/h."
+  ],
+  "33": [
+    "Identify cases of illegal parking and overspeeding for trucks at a busy intersection from 12 pm to 3 pm today."
+  ],
+  "34": [
+    "Count the number of violations per day in July 2025."
+  ],
+  "35": [
+    "How many vehicles of each type were detected on each location?"
+  ],
+  "36": [
+    "Count how many illegal U-turns were detected per lane direction."
+  ],
+  "37": [
+    "Find the total number of red cars involved in violations grouped by location."
+  ],
+  "38": [
+    "Count the number of violations per day in July 2025."
+  ],
+  "39": [
+    "What is the average speed of overspeeding vehicles per camera source?"
+  ],
+  "40": [
+    "Get the average speed and speed threshold for overspeeding events per location."
+  ],
+  "41": [
+    "Get the average duration of illegal parking events per day."
+  ],
+  "42": [
+    "Get the maximum parking duration for each parking lot number at Ayer Rajah."
+  ],
+  "43": [
+    "Group all violations by vehicle color and count the number of events in each color group."
+  ],
+  "44": [
+    "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?"
+  ]
+}

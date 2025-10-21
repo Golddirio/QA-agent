@@ -1,0 +1,91 @@
+{
+  "stats_for_each": {
+    "white": [
+      {
+        "original_feed_prompt": "Show white vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 0
+                },
+                {
+                  "Detection.DetectionType": {
+                    "$in": [
+                      0,
+                      4,
+                      5,
+                      7,
+                      8,
+                      10
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 5654,
+        "test_result_count": 5654,
+        "match_count": 5654,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "black": [],
+    "gray": [],
+    "silver": [],
+    "blue": [],
+    "red": [],
+    "brown": [],
+    "green": [],
+    "yellow": [],
+    "orange": [],
+    "beige": [],
+    "gold": [],
+    "maroon": [],
+    "purple": [],
+    "pink": [],
+    "unclassified": []
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show white vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 0
+              },
+              {
+                "Detection.DetectionType": {
+                  "$in": [
+                    0,
+                    4,
+                    5,
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 5654,
+      "test_result_count": 5654,
+      "match_count": 5654,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

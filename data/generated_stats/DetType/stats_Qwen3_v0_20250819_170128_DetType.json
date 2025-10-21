@@ -1,0 +1,258 @@
+{
+  "stats_for_each": {
+    "Normal": [],
+    "Person": [
+      {
+        "original_feed_prompt": "Look up for person loitering events between 4th April 2024 and 15th June 2024.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2024-04-04 00:00:00+05:30",
+                "$lte": "2024-06-15 23:59:59+05:30"
+              },
+              "Detection.DetectionType": 1
+            }
+          }
+        ],
+        "vector type": "person",
+        "vector caption": "loitering person",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Text": [],
+    "Illegal_Parking": [
+      {
+        "original_feed_prompt": "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 4,
+              "Timestamp": {
+                "$gte": "2025-02-05 10:00:00+05:30",
+                "$lte": "2025-02-05 20:00:00+05:30"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Overspeeding": [
+      {
+        "original_feed_prompt": " Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2024-01-06 00:00:00+05:30",
+                "$lte": "2024-11-24 23:59:59+05:30"
+              },
+              "Detection.DetectionType": 5
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Beating_Red_Light": [
+      {
+        "original_feed_prompt": "Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 7,
+              "Timestamp": {
+                "$gte": "2024-03-15 14:00:00+05:30",
+                "$lte": "2024-03-15 18:00:00+05:30"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 17,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Stopped_On_Road": [
+      {
+        "original_feed_prompt": "Retrieve cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 8,
+              "Timestamp": {
+                "$gte": "2023-07-10 08:00:00+05:30",
+                "$lte": "2023-07-10 17:00:00+05:30"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 1,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Illegal_Uturn": [
+      {
+        "original_feed_prompt": "Show me illegal uturns.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 10
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Look up for person loitering events between 4th April 2024 and 15th June 2024.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2024-04-04 00:00:00+05:30",
+              "$lte": "2024-06-15 23:59:59+05:30"
+            },
+            "Detection.DetectionType": 1
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "loitering person",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4,
+            "Timestamp": {
+              "$gte": "2025-02-05 10:00:00+05:30",
+              "$lte": "2025-02-05 20:00:00+05:30"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": " Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2024-01-06 00:00:00+05:30",
+              "$lte": "2024-11-24 23:59:59+05:30"
+            },
+            "Detection.DetectionType": 5
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 7,
+            "Timestamp": {
+              "$gte": "2024-03-15 14:00:00+05:30",
+              "$lte": "2024-03-15 18:00:00+05:30"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 17,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Retrieve cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 8,
+            "Timestamp": {
+              "$gte": "2023-07-10 08:00:00+05:30",
+              "$lte": "2023-07-10 17:00:00+05:30"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 1,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

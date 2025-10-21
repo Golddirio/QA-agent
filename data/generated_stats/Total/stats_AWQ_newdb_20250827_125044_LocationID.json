@@ -1,0 +1,217 @@
+{
+  "stats_for_each": {
+    "Admiralty_Road": [
+      {
+        "original_feed_prompt": "Show me all detections at admiralty road.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 1})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Admiralty Road.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 1
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Wyoming_Townsquare": [
+      {
+        "original_feed_prompt": "Show me all detections at wyoming townsquare.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 2})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Wyoming Townsquare.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 2
+            }
+          }
+        ],
+        "ground_truth_count": 1003,
+        "test_result_count": 1003,
+        "match_count": 1003,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Ayalon_Highway": [
+      {
+        "original_feed_prompt": "Show me all detections at ayalon highway.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 3})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Ayalon Highway.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 3
+            }
+          }
+        ],
+        "ground_truth_count": 4921,
+        "test_result_count": 4921,
+        "match_count": 4921,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Jalan_Bukit_Merah": [
+      {
+        "original_feed_prompt": "Show me all detections at jalan bukit merah.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 4})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Jalan Bukit Merah.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 4
+            }
+          }
+        ],
+        "ground_truth_count": 15109,
+        "test_result_count": 15109,
+        "match_count": 15109,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Friant_Road": [
+      {
+        "original_feed_prompt": "Show me all detections at friant road.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 5})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Friant Road.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 5
+            }
+          }
+        ],
+        "ground_truth_count": 6236,
+        "test_result_count": 6236,
+        "match_count": 6236,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Ayer_Rajah": [
+      {
+        "original_feed_prompt": "Show me all detections at ayer rajah.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Ayer Rajah.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 6
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Tuas_Expressway": [
+      {
+        "original_feed_prompt": "Show me all detections at tuas expressway.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 7})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Tuas Expressway.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 7
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.5714285714285714,
+      "percentage of 100percent accuracy": 0.5714285714285714,
+      "percentage of above 90percent accuracy": 0.5714285714285714
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me all detections at admiralty road.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 1})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Admiralty Road.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 1
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at ayer rajah.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Ayer Rajah.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 6
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at tuas expressway.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 7})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Tuas Expressway.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 7
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at wyoming townsquare.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 2})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Wyoming Townsquare.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 2
+          }
+        }
+      ],
+      "ground_truth_count": 1003,
+      "test_result_count": 1003,
+      "match_count": 1003,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at ayalon highway.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"LocationId\\\": 3})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at Ayalon Highway.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 3
+          }
+        }
+      ],
+      "ground_truth_count": 4921,
+      "test_result_count": 4921,
+      "match_count": 4921,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

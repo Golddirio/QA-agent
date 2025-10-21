@@ -1,0 +1,192 @@
+{
+  "vehicle": [
+    {
+      "original_feed_prompt": "Get black taxi with license plate starting with \"SY\" near school areas.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755588363, 16), 'signature': {'hash': b'+\\x1a\\xc2\\xb7\\xf9\\xfe\\xa5\\xf42\\x9d\\xfb\\x1d\\xd6#\\xe0\\x88\\x9b\\xc0\\xdc!', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588363, 16)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f84e982186751f857834e', '686f841882186751f8577d75', '686f842d82186751f8577e9a', '686f93a582186751f857dae8', '686f8d1882186751f857a971', '686f842b82186751f8577e8c', '686f91b582186751f857cf2f', '686f917a82186751f857cc9d', '686f9d3b82186751f857f5ca', '686f91ba82186751f857cf61'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Retrieve incident reports on bicycle accidents and people gathering.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755588368, 10), 'signature': {'hash': b'$j\\xec\\x1aK\\x1b\\x15\\x00\\x11FN\\xf7\\xbb\\xdfP\\xf6::Y\\xf4', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588368, 10)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f93e482186751f857dd04', '686f93c682186751f857dc24', '686f8a9682186751f857908e', '686f8aac82186751f85792cb', '686f93ce82186751f857dc70', '686f93eb82186751f857dd44', '686f8aa782186751f857925e', '686f8ac582186751f8579511', '686f93a782186751f857daf1', '686f8abb82186751f857945e'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Find a purple motorcycle in the rain.",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f855282186751f8578858"
+        },
+        {
+          "_id": "686f910f82186751f857c820"
+        },
+        {
+          "_id": "686f854282186751f85787a2"
+        },
+        {
+          "_id": "686f90e982186751f857c6c9"
+        },
+        {
+          "_id": "686f852d82186751f8578699"
+        },
+        {
+          "_id": "686f90c082186751f857c4ec"
+        },
+        {
+          "_id": "686f933282186751f857d83a"
+        },
+        {
+          "_id": "686f853782186751f8578713"
+        },
+        {
+          "_id": "686f90d382186751f857c5cb"
+        },
+        {
+          "_id": "686f83d882186751f85778a1"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VType": 4,
+            "Detection.VColor": 13
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "rain",
+      "only in ground truth results": "{'686f9baa82186751f857e4de', '686f918682186751f857cd1b', '686f858682186751f8578b2d', '686f91f682186751f857d187', '686f844082186751f8577faf', '686f90e882186751f857c6b4', '686f93e282186751f857dcf6', '686f8ab882186751f8579423', '686f83ed82186751f8577a67', '686f8aa882186751f8579273'}",
+      "only in test results": "{'686f853782186751f8578713', '686f852d82186751f8578699', '686f90e982186751f857c6c9', '686f90c082186751f857c4ec', '686f90d382186751f857c5cb', '686f910f82186751f857c820', '686f855282186751f8578858', '686f83d882186751f85778a1', '686f854282186751f85787a2', '686f933282186751f857d83a'}"
+    },
+    {
+      "original_feed_prompt": "Show motorcycles illegally parked at 10 pm on 12th Jan 2025 near traffic lights.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4,
+            "Detection.VType": 4,
+            "Timestamp": {
+              "$gte": "2025-01-12 21:55:00+05:30",
+              "$lte": "2025-01-12 22:05:00+05:30"
+            }
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "near traffic lights",
+      "only in ground truth results": "{'686f8c5e82186751f857a288', '686f849382186751f85780f4', '686f83db82186751f85778d6', '686f9cfe82186751f857f375', '686f9bfa82186751f857e932', '686f9c8982186751f857eee3', '686f8b6482186751f8579b66', '686f8ab282186751f857935a', '686f8b7e82186751f8579c4d', '686f8cda82186751f857a718'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show me individuals carrying backpacks and wearing sunglasses loitering near the entrance of the park last month.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-01 00:00:00+05:30",
+              "$lte": "2025-07-31 23:59:59+05:30"
+            },
+            "Detection.DetectionType": 1
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "person carrying backpack wearing sunglasses near entrance of park",
+      "only in ground truth results": "{'686f8c5e82186751f857a288', '686f849382186751f85780f4', '686f83db82186751f85778d6', '686f9cfe82186751f857f375', '686f9bfa82186751f857e932', '686f9c8982186751f857eee3', '686f8b6482186751f8579b66', '686f8ab282186751f857935a', '686f8b7e82186751f8579c4d', '686f8cda82186751f857a718'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Find a child riding a bicycle in the park yesterday.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-08-18 00:00:00+05:30",
+              "$lte": "2025-08-18 23:59:59+05:30"
+            },
+            "Detection.DetectionType": 5,
+            "Detection.VType": 5
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "child riding bicycle in park",
+      "only in ground truth results": "{'686f8c5e82186751f857a288', '686f849382186751f85780f4', '686f83db82186751f85778d6', '686f9cfe82186751f857f375', '686f9bfa82186751f857e932', '686f9c8982186751f857eee3', '686f8b6482186751f8579b66', '686f8ab282186751f857935a', '686f8b7e82186751f8579c4d', '686f8cda82186751f857a718'}",
+      "only in test results": "set()"
+    }
+  ],
+  "person": [],
+  "scene": [
+    {
+      "original_feed_prompt": "Find features with similar color and structure to yellow road markings.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755588465, 3), 'signature': {'hash': b'\\x864\\xfc\\x086\\x9a\\x86\\xb4En\\xcea\\xb9\\xee\\x8b\\x1f~6\\xfe\\xbf', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588465, 3)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f9d4c82186751f857f645', '686f9ce682186751f857f281', '686f8ed982186751f857b84a', '686f8d2882186751f857a9ea', '686f9ce482186751f857f27b', '686f8f4882186751f857bc22', '686f9c0482186751f857e9b2', '686f8cbf82186751f857a620', '686f8b8182186751f8579c55', '686f8cbe82186751f857a61e'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for broken glass and vehicle parts on road.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755588482, 8), 'signature': {'hash': b'\\xcd\\xe4k\\xff\\xc6?o\\x19\\xd4\\x88X\\n-\\x04o\\xdf\\xa92\\xa61', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588482, 8)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f9df182186751f857fc90', '686f8ac282186751f85794ea', '686f8ac282186751f85794eb', '686f9bb982186751f857e5e7', '686f9bb982186751f857e5e8', '686f9d1e82186751f857f4f9', '686f9d1e82186751f857f4f8', '686f9df182186751f857fc8f', '686f9d8682186751f857f8be', '686f9cb882186751f857f130'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show scenes of rainy weather.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755588485, 16), 'signature': {'hash': b'i\\x9d_\\x10\\x0c\\xacs~\\x1e\\x96\\xf3\\xf6\\xf4x\\xe7\\x8f\\x0b\\xa0\\x15\\xf0', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588485, 16)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f851582186751f857855f', '686f851582186751f857855a', '686f851582186751f857855d', '686f851582186751f8578561', '686f851582186751f8578559', '686f851582186751f857855c', '686f851582186751f8578558', '686f851582186751f857855b', '686f851582186751f857855e', '686f851582186751f8578560'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get records of crowds near an accident scene.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755588503, 17), 'signature': {'hash': b'\\x81d\\x9a\\xde\\xcbbwd\\xa6\\x0cq\\xe0\\xb6\\xc7\\xc5U\\xdd\\x9d\\xf3{', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588503, 17)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f859f82186751f8578c88', '686f859f82186751f8578c8c', '686f859f82186751f8578c8b', '686f859f82186751f8578c89', '686f859f82186751f8578c8d', '686f859f82186751f8578c8e', '686f859f82186751f8578c87', '686f859f82186751f8578c8f', '686f859f82186751f8578c90', '686f859f82186751f8578c8a'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for objects that resemble traffic signs.",
+      "content": "cannot access local variable 'query_mongodb' where it is not associated with a value",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f9cc982186751f857f187', '686f8c3a82186751f857a168', '686f9dfc82186751f857fccf', '686f9d2e82186751f857f54a', '686f9cc682186751f857f179', '686f9dff82186751f857fcdd', '686f9c6582186751f857edc4', '686f9dfc82186751f857fccd', '686f8c3482186751f857a14a', '686f9c6182186751f857edaa'}",
+      "only in test results": "set()"
+    }
+  ],
+  "Overall accuracy": {
+    "Total number of prompts": 11,
+    "Accuracy": 0.0
+  }
+}

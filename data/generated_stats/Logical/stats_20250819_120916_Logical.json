@@ -1,0 +1,80 @@
+{
+  "stats_for_each": {
+    "and": [
+      {
+        "original_feed_prompt": "Find gray bicycles and black trucks involved in illegal parking ",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"$or\\\": [ { \\\"Detection.VType\\\": 5, \\\"Detection.VColor\\\": 2 }, { \\\"Detection.VType\\\": 1, \\\"Detection.VColor\\\": 1 } ] } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "$or": [
+                    {
+                      "Detection.VType": 5,
+                      "Detection.VColor": 2
+                    },
+                    {
+                      "Detection.VType": 1,
+                      "Detection.VColor": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and or": [],
+    "not": [],
+    "and or not": [],
+    "Overall model": {
+      "average accuracy": 0.0,
+      "percentage of 100percent accuracy": 0.0,
+      "percentage of above 90percent accuracy": 0.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Find gray bicycles and black trucks involved in illegal parking ",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"$or\\\": [ { \\\"Detection.VType\\\": 5, \\\"Detection.VColor\\\": 2 }, { \\\"Detection.VType\\\": 1, \\\"Detection.VColor\\\": 1 } ] } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "$or": [
+                  {
+                    "Detection.VType": 5,
+                    "Detection.VColor": 2
+                  },
+                  {
+                    "Detection.VType": 1,
+                    "Detection.VColor": 1
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 4,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

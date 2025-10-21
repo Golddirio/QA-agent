@@ -1,0 +1,188 @@
+{
+  "stats_for_each": {
+    "SKR3808S": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SKR3808S\" })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": "SKR3808S"
+            }
+          }
+        ],
+        "ground_truth_count": 27,
+        "test_result_count": 27,
+        "match_count": 27,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SJE6408Z": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SJE6408Z\" })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": "SJE6408Z"
+            }
+          }
+        ],
+        "ground_truth_count": 23,
+        "test_result_count": 23,
+        "match_count": 23,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SKN": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": { \"$regex\": \"^SKN\" } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "^SKN"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 26,
+        "test_result_count": 26,
+        "match_count": 26,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SDH": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SDH.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": { \"$regex\": \"^SDH\" } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "^SDH"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 25,
+        "test_result_count": 25,
+        "match_count": 25,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "80": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+        "content": "Unexpected text after end of JSON value",
+        "query_mongodb": null,
+        "ground_truth_count": 1640,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "75": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 75 km/h.",
+        "content": "Unexpected text after end of JSON value",
+        "query_mongodb": null,
+        "ground_truth_count": 103,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.6666666666666666,
+      "percentage of 100percent accuracy": 0.6666666666666666,
+      "percentage of above 90percent accuracy": 0.6666666666666666
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+      "content": "Unexpected text after end of JSON value",
+      "query_mongodb": null,
+      "ground_truth_count": 1640,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 75 km/h.",
+      "content": "Unexpected text after end of JSON value",
+      "query_mongodb": null,
+      "ground_truth_count": 103,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SKR3808S\" })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": "SKR3808S"
+          }
+        }
+      ],
+      "ground_truth_count": 27,
+      "test_result_count": 27,
+      "match_count": 27,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SJE6408Z\" })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": "SJE6408Z"
+          }
+        }
+      ],
+      "ground_truth_count": 23,
+      "test_result_count": 23,
+      "match_count": 23,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": { \"$regex\": \"^SKN\" } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": {
+              "$regex": "^SKN"
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 26,
+      "test_result_count": 26,
+      "match_count": 26,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

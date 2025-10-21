@@ -1,0 +1,166 @@
+{
+  "stats_for_each": {
+    "white": [],
+    "black": [],
+    "gray": [],
+    "silver": [],
+    "blue": [],
+    "red": [
+      {
+        "original_feed_prompt": "Get me red double-decker buses with license plate ending with \"789\"",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 5 }, { \\\"Detection.VType\\\": 2 }, { \\\"Detection.LicensePlate\\\": { \\\"$regex\\\": \\\"789$\\\" } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 5
+                },
+                {
+                  "Detection.VType": 2
+                },
+                {
+                  "Detection.LicensePlate": {
+                    "$regex": "789$"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 200,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "brown": [],
+    "green": [
+      {
+        "original_feed_prompt": "Retrieve  green vehicles with the text \"tomhouses\" on them",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 7 }, { \\\"Detection.Text\\\": \\\"tomhouses\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 7
+                },
+                {
+                  "Detection.Text": "tomhouses"
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 292,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "yellow": [],
+    "orange": [],
+    "beige": [],
+    "gold": [],
+    "maroon": [],
+    "purple": [],
+    "pink": [
+      {
+        "original_feed_prompt": "Find vehicles with the same colour as a  pink minibus.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"Detection.VColor\\\": 14, \\\"Detection.VType\\\": 2 })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 14,
+              "Detection.VType": 2
+            }
+          }
+        ],
+        "ground_truth_count": 343,
+        "test_result_count": 12,
+        "match_count": 12,
+        "error": 0.9650145772594753,
+        "accuracy": 0.03498542274052478
+      }
+    ],
+    "unclassified": [],
+    "Overall model": {
+      "average accuracy": 0.011661807580174927,
+      "percentage of 100percent accuracy": 0.0,
+      "percentage of above 90percent accuracy": 0.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Get me red double-decker buses with license plate ending with \"789\"",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 5 }, { \\\"Detection.VType\\\": 2 }, { \\\"Detection.LicensePlate\\\": { \\\"$regex\\\": \\\"789$\\\" } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 5
+              },
+              {
+                "Detection.VType": 2
+              },
+              {
+                "Detection.LicensePlate": {
+                  "$regex": "789$"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 200,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Retrieve  green vehicles with the text \"tomhouses\" on them",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 7 }, { \\\"Detection.Text\\\": \\\"tomhouses\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 7
+              },
+              {
+                "Detection.Text": "tomhouses"
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 292,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Find vehicles with the same colour as a  pink minibus.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"Detection.VColor\\\": 14, \\\"Detection.VType\\\": 2 })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VColor": 14,
+            "Detection.VType": 2
+          }
+        }
+      ],
+      "ground_truth_count": 343,
+      "test_result_count": 12,
+      "match_count": 12,
+      "error": 0.9650145772594753,
+      "accuracy": 0.03498542274052478
+    }
+  ]
+}

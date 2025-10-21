@@ -1,0 +1,12 @@
+{
+    "1": ["Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024."],
+    "2": ["Identify cases of illegal parking and overspeeding for trucks at a busy intersection from 12pm to 3pm today."],
+    "3": ["Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm."],
+    "4": ["Find the total number of red cars involved in violations grouped by location."],
+    "5": ["Get the average speed and speed threshold for overspeeding events per location."],
+    "6": ["Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024."],
+    "7": ["Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm."],
+    "8": ["Retrieve cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm."],
+    "9": ["Show red cars."],
+    "10": ["Show blue bicycles."]
+}

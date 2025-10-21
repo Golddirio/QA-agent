@@ -1,0 +1,40 @@
+{
+  "1": [
+    {
+      "original_query": "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n      {\"Detection.MetadataId\": \"ILLEGALPARKING\"},\n      {\"TimeStamp\": {\"$gte\": \"2025-02-05T10:00:00+08:00\"}},\n      {\"TimeStamp\": {\"$lte\": \"2025-02-05T20:00:00+08:00\"}}\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\":{\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} illegal parkings on 5th Feb 2025 from 10 am to 8 pm.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "ILLEGALPARKING"
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2025-02-05T10:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2025-02-05T20:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 illegal parkings on 5th Feb 2025 from 10 am to 8 pm.",
+      "query_type": "find",
+      "response_template": "There are {count} illegal parkings on 5th Feb 2025 from 10 am to 8 pm.",
+      "violation_type": "True",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      { \"Detection.MetadataId\": \"ILLEGALPARKING\" },\n      { \"TimeStamp\": { \"$gte\": \"2025-02-05T10:00:00+08:00\", \"$lte\": \"2025-02-05T20:00:00+08:00\" } }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} illegal parking incidents between 2025-02-05T10:00:00+08:00 and 2025-02-05T20:00:00+08:00.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Major mistakes",
+      "discrepancy": "Multiple mismatches found: (1) mongo_query TimeStamp range is split into two separate clauses in the test response, whereas the ground truth combines $gte and $lte in a single TimeStamp object within the same $and element. (2) response_template differs: expected 'There are {count} illegal parking incidents between 2025-02-05T10:00:00+08:00 and 2025-02-05T20:00:00+08:00.', but found 'There are {count} illegal parkings on 5th Feb 2025 from 10 am to 8 pm.'. (3) subject mismatch: expected 'Vehicle', found 'None'. Other fields (query_type, vector_search, normal_chat_or_guardrail, violation_flag) match."
+    }
+  ]
+}

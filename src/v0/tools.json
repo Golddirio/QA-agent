@@ -1,0 +1,42 @@
+{
+    "tool_search": {
+        "id": "search_for_detections",
+        "type": "function",
+        "function": {
+            "name": "search_for_detections",
+            "description": "Performs database search over data from Vision AI and Generative AI models and returns: frames satisfying the user query (frames will be displayed to the user) and whether the search was successful or not (this will be used to generate the response).",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "user_query": {
+                        "type": "string",
+                        "description": "Rephrased description of data to be used for database search with context of conversation."
+                    }
+                },
+                "required": [
+                    "user_query"
+                ]
+            }
+        }
+    },
+    "tool_analysis": {
+        "id": "perform_analysis",
+        "type": "function",
+        "function": {
+            "name": "perform_analysis",
+            "description": "Performs analysis on the data from the database based on context of conversation.\n\nThis may involve:\n- Performing counts and sums\n- Finding averages, minimums, maximums \n- Grouping data into different categories\n- Comparing values\n- Aggregation operations \n-And other statistical operations\n\nExamples\n\nThe output will be the analysis result.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "user_query": {
+                        "type": "string",
+                        "description": "Rephrased description of data to be used for analysis with context of conversation."
+                    }
+                },
+                "required": [
+                    "user_query"
+                ]
+            }
+        }
+    }
+}

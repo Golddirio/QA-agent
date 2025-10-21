@@ -1,0 +1,60 @@
+{
+  "stats_for_each": {
+    "vehicles": [
+      {
+        "original_feed_prompt": "Show me all vehicles. ",
+        "content": "db.t.find({ \"Detection.DetectionType\": { \"$in\": [0, 1, 3, 4, 5, 7, 8, 10] }, \"Detection.VehicleType\": { \"$exists\": true } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  1,
+                  3,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VehicleType": {
+                "$exists": true
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 70054,
+        "test_result_count": 70054,
+        "match_count": 70054,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me all automobiles.",
+        "content": "db.t.find({ \"Detection.VehicleType\": { \"$in\": [0, 1, 2, 3, 6] } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VehicleType": {
+                "$in": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  6
+                ]
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 70054,
+        "test_result_count": 65674,
+        "match_count": 65674,
+        "error": 0.06252319639135528,
+        "accuracy": 0.9374768036086447
+      }
+    ]
+  }
+}

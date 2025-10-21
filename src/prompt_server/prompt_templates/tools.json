@@ -1,0 +1,36 @@
+{
+  "tool_search" : {
+    "type": "function",
+    "function": {
+        "name": "database_search_tool",
+        "description": "**Performs Search** (retrieval) for frames. \n- Search can only be performed for instances of frames containing specific detection types, objects, events, violation incidents, or open-world conditions. \n- Search can also be performed for short ambiguous queries like 'red cars', 'motorcycles', etc. \n- The response from this tool will only include the frames and it's metadata. But only the count will be used to generate response, displaying the frames will be handled by some other service. ",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "user_query": {
+                    "type": "string",
+                    "description": "Rephrased user query for database search, clearly indicating the context and including imperative/interrogative words."
+                }
+            },
+            "required": ["user_query"]
+        }
+    }
+},
+"tool_analysis" : {
+    "type": "function",
+    "function": {
+        "name": "database_analysis_tool",
+        "description": "**Performs Statistical Analysis** on database entries. \n- Analysis can include statistical measures like count, sum, average, min, max, group by, etc. \n- It can also retrieve available values for attributes / metadata of detections, such as location, speed, duration, timestamp, etc. \n- Analysis can be conditioned on detections (e.g., find locations of vehicles with speed over 100 km/h). \n- The response from this tool will only include the **calculated statistical measures**.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "user_query": {
+                    "type": "string",
+                    "description": "Rephrased user query for database analysis, clearly indicating the context and including imperative/interrogative words."
+                }
+            },
+            "required": ["user_query"]
+        }
+    }
+}
+}

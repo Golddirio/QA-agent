@@ -1,0 +1,183 @@
+{
+  "vehicle": {
+    "Search for a blue motorcycle with a broken mirror.": [
+      {
+        "_id": "686f842b82186751f8577e8c"
+      },
+      {
+        "_id": "686f91b582186751f857cf2f"
+      },
+      {
+        "_id": "686f842d82186751f8577e9a"
+      },
+      {
+        "_id": "686f91ba82186751f857cf61"
+      },
+      {
+        "_id": "686f841882186751f8577d75"
+      }
+    ],
+    "Show all buses near a school.": [
+      {
+        "_id": "686f8acb82186751f8579579"
+      },
+      {
+        "_id": "686f93f082186751f857dd66"
+      },
+      {
+        "_id": "686f8a9682186751f857908e"
+      },
+      {
+        "_id": "686f93a782186751f857daf1"
+      },
+      {
+        "_id": "686f8ac582186751f8579511"
+      }
+    ],
+    "Show cars stuck in traffic jam.": [
+      {
+        "_id": "686f842582186751f8577e22"
+      },
+      {
+        "_id": "686f91a082186751f857ce4c"
+      },
+      {
+        "_id": "686f841c82186751f8577da0"
+      },
+      {
+        "_id": "686f918482186751f857cd0d"
+      },
+      {
+        "_id": "686f840582186751f8577bfe"
+      }
+    ],
+    "Show white cars with broken windshields.": [
+      {
+        "_id": "686f8c5e82186751f857a288"
+      },
+      {
+        "_id": "686f9c8982186751f857eee3"
+      },
+      {
+        "_id": "686f849382186751f85780f4"
+      },
+      {
+        "_id": "686f8ab282186751f857935a"
+      },
+      {
+        "_id": "686f8cda82186751f857a718"
+      }
+    ],
+    "Show yellow taxis with rooftop luggage.": [
+      {
+        "_id": "686f8c8582186751f857a46f"
+      },
+      {
+        "_id": "686f9cac82186751f857f0cd"
+      },
+      {
+        "_id": "686f8f0d82186751f857ba67"
+      },
+      {
+        "_id": "686f8cef82186751f857a830"
+      },
+      {
+        "_id": "686f9d1282186751f857f48d"
+      }
+    ]
+  },
+  "person": {
+    "Show a woman in a red dress crossing the road.": [],
+    "Get a person carrying two grocery bags.": [],
+    "Show a child on a bicycle.": [],
+    "Look for people loitering close to the traffic light at noon.": [],
+    "Find a person wearing a blue raincoat, black pants waiting near a bus stop on 31st October 2024 from  8pm to 9pm.": []
+  },
+  "scene": {
+    "Find features with similar color and structure to yellow road markings.": [
+      {
+        "_id": "686f8f4882186751f857bc22"
+      },
+      {
+        "_id": "686f8cbe82186751f857a61a"
+      },
+      {
+        "_id": "686f9ce482186751f857f279"
+      },
+      {
+        "_id": "686f8cbf82186751f857a620"
+      },
+      {
+        "_id": "686f9ce482186751f857f27b"
+      }
+    ],
+    "Search for broken glass and vehicle parts on road.": [
+      {
+        "_id": "686f9df182186751f857fc8f"
+      },
+      {
+        "_id": "686f9df182186751f857fc90"
+      },
+      {
+        "_id": "686f9d1e82186751f857f4f8"
+      },
+      {
+        "_id": "686f9d1e82186751f857f4f9"
+      },
+      {
+        "_id": "686f9cb882186751f857f130"
+      }
+    ],
+    "Show scenes of rainy weather.": [
+      {
+        "_id": "686f84ec82186751f8578354"
+      },
+      {
+        "_id": "686f84ec82186751f8578355"
+      },
+      {
+        "_id": "686f84ec82186751f8578356"
+      },
+      {
+        "_id": "686f84ec82186751f8578357"
+      },
+      {
+        "_id": "686f84ec82186751f8578358"
+      }
+    ],
+    "Get records of crowds near an accident scene.": [
+      {
+        "_id": "686f859f82186751f8578c87"
+      },
+      {
+        "_id": "686f859f82186751f8578c88"
+      },
+      {
+        "_id": "686f859f82186751f8578c89"
+      },
+      {
+        "_id": "686f859f82186751f8578c8a"
+      },
+      {
+        "_id": "686f859f82186751f8578c8b"
+      }
+    ],
+    "Search for objects that resemble traffic signs.": [
+      {
+        "_id": "686f9dff82186751f857fcdd"
+      },
+      {
+        "_id": "686f9cc982186751f857f187"
+      },
+      {
+        "_id": "686f9dfc82186751f857fccd"
+      },
+      {
+        "_id": "686f8c3a82186751f857a168"
+      },
+      {
+        "_id": "686f9c6582186751f857edc4"
+      }
+    ]
+  }
+}

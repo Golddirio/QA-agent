@@ -1,0 +1,8 @@
+{
+  "50": ["Show me all vehicles with speed from 40 to 50 mph.",
+"Show me all vehicles with speed smaller than or equal to 50 mph"],
+  "60": ["Show me all vehicles with speed from 50 to 60 mph."],
+  "70": ["Show me all vehicles with speed from 60 to 70 mph."],
+  "80": ["Show me all vehicles with speed from 70 to 80 mph."],
+  "90": ["Show me all vehicles with speed from 80 to 90 mph."]
+}

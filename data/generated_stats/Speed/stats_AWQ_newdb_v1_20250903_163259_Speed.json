@@ -1,0 +1,141 @@
+{
+  "50": [
+    {
+      "original_query": "Show me all vehicles with speed from 40 to 50 mph.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\":0,\\\"Detection.Speed\\\":{\\\"$gte\\\":ParseSpeed(40,'mph'),\\\"$lte\\\":ParseSpeed(50,'mph')}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles with speed from 40 to 50 mph.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.Speed": {
+              "$gte": 64.3736,
+              "$lte": 80.467
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x0000021F8DA0CB10>",
+      "response": "There are 0 vehicles with speed from 40 to 50 mph."
+    },
+    {
+      "original_query": "Show me all vehicles with speed smaller than or equal to 50 mph",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.Speed\\\":{\\\"$lte\\\": ParseSpeed(50, 'mph')}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles with speed smaller than or equal to 50 mph.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Speed": {
+              "$lte": 80.467
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x0000021F8DA0CB10>",
+      "response": "There are 338 vehicles with speed smaller than or equal to 50 mph."
+    }
+  ],
+  "60": [
+    {
+      "original_query": "Show me all vehicles with speed from 50 to 60 mph.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.Speed\\\":{\\\"$gte\\\":ParseSpeed(50,'mph'),\\\"$lte\\\":ParseSpeed(60,'mph')}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles with speed from 50 to 60 mph.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.Speed": {
+                  "$gte": 80.467,
+                  "$lte": 96.5604
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x0000021F8DA0CB10>",
+      "response": "There are 0 vehicles with speed from 50 to 60 mph."
+    }
+  ],
+  "70": [
+    {
+      "original_query": "Show me all vehicles with speed from 60 to 70 mph.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.Speed\\\":{\\\"$gte\\\":ParseSpeed(60,'mph'),\\\"$lte\\\":ParseSpeed(70,'mph')}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles with speed from 60 to 70 mph.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.Speed": {
+                  "$gte": 96.5604,
+                  "$lte": 112.6538
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x0000021F8DA0CB10>",
+      "response": "There are 0 vehicles with speed from 60 to 70 mph."
+    }
+  ],
+  "80": [
+    {
+      "original_query": "Show me all vehicles with speed from 70 to 80 mph.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.Speed\\\":{\\\"$gte\\\":ParseSpeed(70,'mph'),\\\"$lte\\\":ParseSpeed(80,'mph')}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles with speed from 70 to 80 mph.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.Speed": {
+                  "$gte": 112.6538,
+                  "$lte": 128.7472
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x0000021F8DA0CB10>",
+      "response": "There are 0 vehicles with speed from 70 to 80 mph."
+    }
+  ],
+  "90": [
+    {
+      "original_query": "Show me all vehicles with speed from 80 to 90 mph.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.Speed\\\":{\\\"$gte\\\":ParseSpeed(80,'mph'),\\\"$lte\\\":ParseSpeed(90,'mph')}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles with speed from 80 to 90 mph.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Speed": {
+              "$gte": 128.7472,
+              "$lte": 144.8406
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x0000021F8DA0CB10>",
+      "response": "There are 0 vehicles with speed from 80 to 90 mph."
+    }
+  ]
+}

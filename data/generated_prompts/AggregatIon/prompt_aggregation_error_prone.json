@@ -1,0 +1,14 @@
+{
+  "max_parking_duration_per_lot_ayer_rajah": [
+    "Get the maximum parking duration for each parking lot number at Ayer Rajah."
+  ],
+  "red_car_violations_by_location": [
+    "Find the total number of red cars involved in violations grouped by location."
+  ],
+  "violation_count_by_vehicle_color": [
+    "Group all violations by vehicle color and count the number of events in each color group."
+  ],
+  "unique_license_plates_overspeeding_jalan_bukit_merah": [
+    "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?"
+  ]
+}

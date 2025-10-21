@@ -1,0 +1,370 @@
+{
+  "2025-07-10": [
+    {
+      "original_query": "Show me all detections on 10th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-11T00:00:00+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections on 10th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-10 00:00:00+08:00",
+              "$lt": "2025-07-11 00:00:00+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 28841 detections on 10th July 2025."
+    },
+    {
+      "original_query": "Show me all detections before 11th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$lt\\\": \\\"2025-07-11T00:00:00+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections before 11th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$lt": "2025-07-11 00:00:00+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 28841 detections before 11th July 2025."
+    }
+  ],
+  "2025-07-11": [
+    {
+      "original_query": "Show me all detections on 11th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-11T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-12T00:00:00+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections on 11th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-11 00:00:00+08:00",
+              "$lt": "2025-07-12 00:00:00+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 0 detections on 11th July 2025."
+    }
+  ],
+  "2025-07-14": [
+    {
+      "original_query": "Show me all detections on 14th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-14T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-15T00:00:00+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections on 14th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-14 00:00:00+08:00",
+              "$lt": "2025-07-15 00:00:00+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 0 detections on 14th July 2025."
+    },
+    {
+      "original_query": "Show me all detections after 13th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-13T00:00:00+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections after 13th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-13 00:00:00+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 0 detections after 13th July 2025."
+    },
+    {
+      "original_query": "Show me all detections 2 days ago from today.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-09-03T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-09-04T00:00:00+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections from 2 days ago.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-09-03 00:00:00+08:00",
+              "$lt": "2025-09-04 00:00:00+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 0 detections from 2 days ago."
+    }
+  ],
+  "2025-07-09": [
+    {
+      "original_query": "Show me all detections in the past week.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-08-25T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-09-05T14:17:44+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections in the past week.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-08-25 00:00:00+08:00",
+              "$lt": "2025-09-05 14:17:44+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 0 detections in the past week."
+    }
+  ],
+  "24h": [
+    {
+      "original_query": "Show me all detections in the last 24 hours.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-09-04T14:17:47+08:00\\\", \\\"$lt\\\": \\\"2025-09-05T14:17:47+08:00\\\"}})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections in the last 24 hours.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-09-04 14:17:47+08:00",
+              "$lt": "2025-09-05 14:17:47+08:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 0 detections in the last 24 hours."
+    }
+  ],
+  "morning": [
+    {
+      "original_query": "Show me all detections in the morning of 10th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T07:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-10T12:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections in the morning of 10th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-10 07:00:00+08:00",
+                  "$lt": "2025-07-10 12:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 0 detections in the morning of 10th July 2025."
+    }
+  ],
+  "afternoon": [
+    {
+      "original_query": "Show me all detections in the afternoon of 10th July 2025",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T12:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-10T19:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections in the afternoon of 10th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-10 12:00:00+08:00",
+                  "$lt": "2025-07-10 19:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 27189 detections in the afternoon of 10th July 2025."
+    }
+  ],
+  "evening": [
+    {
+      "original_query": "Show me all detections in the evening of 10th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T18:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-11T00:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections in the evening of 10th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-10 18:00:00+08:00",
+                  "$lt": "2025-07-11 00:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 14167 detections in the evening of 10th July 2025."
+    }
+  ],
+  "night": [
+    {
+      "original_query": "Show me all detections at night of 10th July 2025.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T19:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-11T07:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections at night on 10th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-10 19:00:00+08:00",
+                  "$lt": "2025-07-11 07:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 1652 detections at night on 10th July 2025."
+    }
+  ],
+  "2 periods": [
+    {
+      "original_query": "Show me all detections on 10th and 14th July this year.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$or\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-11T00:00:00+08:00\\\"}},{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-14T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-15T00:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections on 10th and 14th July this year.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$or": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-10 00:00:00+08:00",
+                  "$lt": "2025-07-11 00:00:00+08:00"
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-14 00:00:00+08:00",
+                  "$lt": "2025-07-15 00:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 28841 detections on 10th and 14th July this year."
+    }
+  ],
+  "3 periods": [
+    {
+      "original_query": "Show me all detections on 10th and 14th and 21st July this year.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$or\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-11T00:00:00+08:00\\\"}},{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-14T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-15T00:00:00+08:00\\\"}},{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-21T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-22T00:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections on 10th, 14th, and 21st July this year.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$or": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-10 00:00:00+08:00",
+                  "$lt": "2025-07-11 00:00:00+08:00"
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-14 00:00:00+08:00",
+                  "$lt": "2025-07-15 00:00:00+08:00"
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-21 00:00:00+08:00",
+                  "$lt": "2025-07-22 00:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 28841 detections on 10th, 14th, and 21st July this year."
+    }
+  ],
+  "daytime": [
+    {
+      "original_query": "Show me all detections during daytime on 10th July 2025",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-07-10T07:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-07-10T19:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections during daytime on 10th July 2025.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-10 07:00:00+08:00",
+                  "$lt": "2025-07-10 19:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 27189 detections during daytime on 10th July 2025."
+    }
+  ],
+  "daytime quarter": [
+    {
+      "original_query": "Show me all detections during daytime in the last quarter.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-06-01T00:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-09-01T00:00:00+08:00\\\"}},{\\\"Timestamp\\\":{\\\"$gte\\\": \\\"2025-06-01T07:00:00+08:00\\\", \\\"$lt\\\": \\\"2025-09-01T19:00:00+08:00\\\"}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} detections during daytime in the last quarter.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Timestamp": {
+                  "$gte": "2025-06-01 00:00:00+08:00",
+                  "$lt": "2025-09-01 00:00:00+08:00"
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-06-01 07:00:00+08:00",
+                  "$lt": "2025-09-01 19:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": "<gradio.components.textbox.Textbox object at 0x000002063570D790>",
+      "response": "There are 28841 detections during daytime in the last quarter."
+    }
+  ]
+}

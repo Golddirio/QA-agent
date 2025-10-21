@@ -1,0 +1,46 @@
+{
+  "max_parking_duration_per_lot_ayer_rajah": [
+    {
+      "original_query": "Get the maximum parking duration for each parking lot number at Ayer Rajah.",
+      "final_content": "Failed to parse pipeline using ast.literal_eval: Missing value for object property, expected \":\"",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "red_car_violations_by_location": [
+    {
+      "original_query": "Find the total number of red cars involved in violations grouped by location.",
+      "final_content": "Failed to parse pipeline using ast.literal_eval: Missing value for object property, expected \":\"",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "violation_count_by_vehicle_color": [
+    {
+      "original_query": "Group all violations by vehicle color and count the number of events in each color group.",
+      "final_content": "Failed to parse pipeline using ast.literal_eval: Missing value for object property, expected \":\"",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "unique_license_plates_overspeeding_jalan_bukit_merah": [
+    {
+      "original_query": "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?",
+      "final_content": "Failed to parse pipeline using ast.literal_eval: Missing value for object property, expected \":\"",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ]
+}

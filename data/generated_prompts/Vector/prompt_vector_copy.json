@@ -1,0 +1,23 @@
+{
+    "vehicle": [
+        "Search for a blue motorcycle with a broken mirror.",
+        "Show all buses with faded paint.",
+        "Show cars with only one tyre.",
+        "Show white cars with broken windshields.",
+        "Show yellow taxis with rooftop luggage."
+    ],
+    "person": [
+        "Show a woman in a red dress crossing the road.",
+        "Get a person carrying two grocery bags.",
+        "Show a child on a bicycle.",
+        "Look for people carrying a kid.",
+        "Find a person wearing a blue raincoat, black pants waiting near a bus stop on 31st October 2024 from  8pm to 9pm."
+    ],
+    "scene": [
+        "Find features with similar color and structure to yellow road markings.",
+        "Search for broken glass and vehicle parts on road.",
+        "Show scenes of rainy weather.",
+        "Get records of crowds near an accident scene.",
+        "Search for objects that resemble traffic signs."
+    ]
+}

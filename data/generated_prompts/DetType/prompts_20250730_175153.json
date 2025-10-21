@@ -1,0 +1,24 @@
+{
+  "Normal": [
+  ],
+  "Person": [
+    "Look up for person loitering events between 4th April 2024 and 15th June 2024."
+  ],
+  "Text": [
+  ],
+  "Illegal_Parking": [
+    "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm"
+  ],
+  "Overspeeding": [
+    " Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024."
+  ],
+  "Beating_Red_Light": [
+    "Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm."
+  ],
+  "Stopped_On_Road": [
+    "Retrieve cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm."
+  ],
+  "Illegal_Uturn": [
+    "Show me illegal uturns."
+  ]
+}

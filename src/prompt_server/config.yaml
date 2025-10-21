@@ -1,0 +1,16 @@
+metadata_service:
+  base_url: "http://192.168.77.109:8785"
+  endpoints:
+    GET_TOKEN_ENDPOINT: "/api/v1/token"
+    GET_DETECTIONS_ENDPOINT: "/api/v1/metadata/detections"
+    GET_PAGE_KEYS_ENDPOINT: "/api/v1/metadata/pages"
+    GET_DETECTIONS_BY_PAGE_KEYS_ENDPOINT: "/api/v1/metadata/pages/{page_key}/detections"
+    GET_CAMERA_LOCATIONS_ENDPOINT: "/api/v1/setting/camera-locations"
+    GET_VIDEO_SOURCES_ENDPOINT: "/api/v1/setting/video-sources"
+    GET_TEXT_EMBEDDING_ENDPOINT: "/api/v1/Embedding/model/{model_id}/embed-text"
+  # Add any other configuration parameters
+  timeout: 30
+  retry_attempts: 3
+credentials:
+  username: "administrator@cynapse.ai"
+  password: "Adm!n!strat0r"

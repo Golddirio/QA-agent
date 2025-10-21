@@ -1,0 +1,308 @@
+{
+  "stats_for_each": {
+    "and": [
+      {
+        "original_feed_prompt": "Find gray bicycles and black trucks involved in illegal parking ",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"$or\\\": [ { \\\"Detection.VType\\\": 5, \\\"Detection.VColor\\\": 2 }, { \\\"Detection.VType\\\": 1, \\\"Detection.VColor\\\": 1 } ] } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "$or": [
+                    {
+                      "Detection.VType": 5,
+                      "Detection.VColor": 2
+                    },
+                    {
+                      "Detection.VType": 1,
+                      "Detection.VColor": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and2": [
+      {
+        "original_feed_prompt": "Search for all instances of vehicles with license plate \"SYN5079C\" having text \"SINGAPORE\" pasted on them ",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.LicensePlate\\\": \\\"SYN5079C\\\" }, { \\\"Detection.Text\\\": \\\"SINGAPORE\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.LicensePlate": "SYN5079C"
+                },
+                {
+                  "Detection.Text": "SINGAPORE"
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and3": [
+      {
+        "original_feed_prompt": "Search for illegal parking incidents for a black SUV with license plate ABC1234.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"Detection.VColor\\\": 1 }, { \\\"Detection.LicensePlate\\\": \\\"ABC1234\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",\n        \"caption\": \"black SUV\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "Detection.VColor": 1
+                },
+                {
+                  "Detection.LicensePlate": "ABC1234"
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and4": [
+      {
+        "original_feed_prompt": "Look for maroon minibuses detected on 2nd August 2024.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 12 }, { \\\"Detection.VType\\\": 2 }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2024-08-02T00:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-08-03T00:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 12
+                },
+                {
+                  "Detection.VType": 2
+                },
+                {
+                  "Timestamp": {
+                    "$gte": "2024-08-02 00:00:00+00:00",
+                    "$lt": "2024-08-03 00:00:00+00:00"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and5": [
+      {
+        "original_feed_prompt": "Find a red bus with license plate LMN9012 recorded on 12th jan 2025 from 8 am to 6 pm.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 5 }, { \\\"Detection.VType\\\": 2 }, { \\\"Detection.LicensePlate\\\": \\\"LMN9012\\\" }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-01-12T08:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-01-12T18:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 5
+                },
+                {
+                  "Detection.VType": 2
+                },
+                {
+                  "Detection.LicensePlate": "LMN9012"
+                },
+                {
+                  "Timestamp": {
+                    "$gte": "2025-01-12 08:00:00+00:00",
+                    "$lt": "2025-01-12 18:00:00+00:00"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and or": [],
+    "not": [],
+    "and or not": [],
+    "Overall model": {
+      "average accuracy": 0.0,
+      "percentage of 100percent accuracy": 0.0,
+      "percentage of above 90percent accuracy": 0.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Find gray bicycles and black trucks involved in illegal parking ",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"$or\\\": [ { \\\"Detection.VType\\\": 5, \\\"Detection.VColor\\\": 2 }, { \\\"Detection.VType\\\": 1, \\\"Detection.VColor\\\": 1 } ] } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "$or": [
+                  {
+                    "Detection.VType": 5,
+                    "Detection.VColor": 2
+                  },
+                  {
+                    "Detection.VType": 1,
+                    "Detection.VColor": 1
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 4,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Search for all instances of vehicles with license plate \"SYN5079C\" having text \"SINGAPORE\" pasted on them ",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.LicensePlate\\\": \\\"SYN5079C\\\" }, { \\\"Detection.Text\\\": \\\"SINGAPORE\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.LicensePlate": "SYN5079C"
+              },
+              {
+                "Detection.Text": "SINGAPORE"
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Search for illegal parking incidents for a black SUV with license plate ABC1234.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"Detection.VColor\\\": 1 }, { \\\"Detection.LicensePlate\\\": \\\"ABC1234\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",\n        \"caption\": \"black SUV\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "Detection.VColor": 1
+              },
+              {
+                "Detection.LicensePlate": "ABC1234"
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Look for maroon minibuses detected on 2nd August 2024.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 12 }, { \\\"Detection.VType\\\": 2 }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2024-08-02T00:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-08-03T00:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 12
+              },
+              {
+                "Detection.VType": 2
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-08-02 00:00:00+00:00",
+                  "$lt": "2024-08-03 00:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Find a red bus with license plate LMN9012 recorded on 12th jan 2025 from 8 am to 6 pm.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 5 }, { \\\"Detection.VType\\\": 2 }, { \\\"Detection.LicensePlate\\\": \\\"LMN9012\\\" }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-01-12T08:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-01-12T18:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 5
+              },
+              {
+                "Detection.VType": 2
+              },
+              {
+                "Detection.LicensePlate": "LMN9012"
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-01-12 08:00:00+00:00",
+                  "$lt": "2025-01-12 18:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

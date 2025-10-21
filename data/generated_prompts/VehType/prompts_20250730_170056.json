@@ -1,0 +1,23 @@
+{
+  "Car": [
+    "Show me cars."
+  ],
+  "Truck": [
+    "Show me trucks."
+  ],
+  "Bus": [
+    "Show me buses."
+  ],
+  "Van": [
+    "Show me vans."
+  ],
+  "Motorcycle": [
+    "Show me motorcycles."
+  ],
+  "Bicycle": [
+    "Show me bicycles."
+  ],
+  "Taxi": [
+    "Show me taxis."
+  ]
+}

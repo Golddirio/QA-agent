@@ -1,0 +1,43 @@
+ # Fields
+ - VideoSourceId // camera source enum
+ - LocationId // physical site enum
+ - Timestamp // ISO 8601 UTC
+ - FrameEmbedding // frame feature vector 
+ - Detection.DetectionType // event category enum
+ - Detection.VType // vehicle type enum
+ - Detection.VColor // vehicle colour enum
+ - Detection.Speed // km/h
+ - Detection.SpeedThreshold // posted speed limit
+ - Detection.LicensePlate // OCR plate string 
+ - Detection.Duration // parking duration (s)
+ - Detection.WarningTime // warning frame time
+ - Detection.LeavingTime // last frame time
+ - Detection.LotType // parking lot string
+ - Detection.LotNumber // parking lot number
+ - Detection.Text // any recognised text 
+ - Detection.LaneDirection // direction string 
+ - Detection.VehicleEmbedding // vehicle feature vector
+ - Detection.PersonEmbedding // person feature vector
+
+ Note: OCR exception: Allow $regex/$exists only on OCR text fields when the user provides a double-quoted literal (e.g."ABC123")
+
+ # Enum-to-index
+ VideoSourceId: ADMIRALTY_ROAD_CAM_1=1, WYOMING_TOWNSQUARE_CAM_1=2, WYOMING_TOWNSQUARE_CAM_2=9, AYALON_HIGHWAY_CAM_1=3, JALAN_BUKIT_MERAH_CAM_1=4, FRIANT_ROAD_CAM_1=5, AYER_RAJAH_CAM_1=6, TUAS_EXPRESSWAY_CAM_1=7
+ LocationId: ADMIRALTY_ROAD=1, WYOMING_TOWNSQUARE=2, AYALON_HIGHWAY=3, JALAN_BUKIT_MERAH=4, FRIANT_ROAD=5, AYER_RAJAH=6, TUAS_EXPRESSWAY=7
+ Detection.DetectionType: NORMAL=0, PERSON=1, TEXT=3, ILLEGAL_PARKING=4, OVERSPEEDING=5, BEATING_RED_LIGHT=7, STOPPED_ON_ROAD=8, ILLEGAL_UTURN=10
+ Detection.VType
+ : CAR=0, TRUCK=1, BUS=2, VAN=3, MOTORCYCLE=4, BICYCLE=5, TAXI=6, OTHER=7, UNKNOWN=8
+ Detection.VColor: WHITE=0, BLACK=1, GRAY=2, SILVER=3, BLUE=4, RED=5, BROWN=6, GREEN=7, YELLOW=8, ORANGE=9, BEIGE=10, GOLD=11, MAROON=12, PURPLE=13, PINK=14, UNCLASSIFIED=-1 
+
+ # Valid Fields for each DetectionType ([Detection.DetectionType]: Detection.[FieldNames])
+ - 0: VType, VColor, Speed, Text, VehicleEmbedding
+ - 1: Text, PersonEmbedding
+ - 3: Text only
+ - 4: VType, VColor, LicensePlate, Duration, StartingTime, WarningTime, LeavingTime, LotType, LotNumber, VehicleEmbedding
+ - 5: VType, VColor, LicensePlate, Text, Speed, SpeedThreshold, VehicleEmbedding
+ - 7: VType, VColor, LicensePlate, Text, VehicleEmbedding
+ - 8: VType, VColor, LicensePlate, Text, VehicleEmbedding
+ - 10: VType, VColor, LicensePlate, LaneDirection, Text, VehicleEmbedding
+
+ # Violation Types
+ **Violation** Enum for Detection.DetectionType: 4,5,7,8,10

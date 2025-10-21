@@ -1,0 +1,60 @@
+{
+  "stats_for_each": {
+    "white": [
+      {
+        "original_feed_prompt": "Show white vehicles.",
+        "content": "{\n    \"query\":\"db.t.find({ \\\"Detection.VColor\\\": 0 })\",\n    \"vector_search\":{\n        \"type\":\"\",\n        \"caption\":\"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 0
+            }
+          }
+        ],
+        "ground_truth_count": 5654,
+        "test_result_count": 5654,
+        "match_count": 5654,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "black": [],
+    "gray": [],
+    "silver": [],
+    "blue": [],
+    "red": [],
+    "brown": [],
+    "green": [],
+    "yellow": [],
+    "orange": [],
+    "beige": [],
+    "gold": [],
+    "maroon": [],
+    "purple": [],
+    "pink": [],
+    "unclassified": [],
+    "Overall model": {
+      "average accuracy": 1.0,
+      "percentage of 100percent accuracy": 1.0,
+      "percentage of above 90percent accuracy": 1.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show white vehicles.",
+      "content": "{\n    \"query\":\"db.t.find({ \\\"Detection.VColor\\\": 0 })\",\n    \"vector_search\":{\n        \"type\":\"\",\n        \"caption\":\"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VColor": 0
+          }
+        }
+      ],
+      "ground_truth_count": 5654,
+      "test_result_count": 5654,
+      "match_count": 5654,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

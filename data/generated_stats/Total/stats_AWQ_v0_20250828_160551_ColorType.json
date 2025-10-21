@@ -1,0 +1,571 @@
+{
+  "stats_for_each": {
+    "white": [
+      {
+        "original_feed_prompt": "Show white vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$in": [
+                  1,
+                  2,
+                  "VSID_WYOMING_TOWNSQUARE_CAM_2",
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 0
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 5654,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "black": [
+      {
+        "original_feed_prompt": "Show black vehicles.",
+        "content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756368314, 1), 'signature': {'hash': b'\\x10i\\xfe\\x03\\x05 \\xf8\\xfdR1\\xd37\\x82\\x9e\\x148\\xa6\\x86\\x18\\xdd', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756368314, 1)}",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 5312,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "gray": [
+      {
+        "original_feed_prompt": "Show gray vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$exists": true
+              },
+              "LocationId": {
+                "$exists": true
+              },
+              "Timestamp": {
+                "$exists": true
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 2
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4221,
+        "test_result_count": 4221,
+        "match_count": 4221,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "silver": [
+      {
+        "original_feed_prompt": "Show silver vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$exists": true
+              },
+              "LocationId": {
+                "$exists": true
+              },
+              "Timestamp": {
+                "$exists": true
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 3
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 2735,
+        "test_result_count": 2735,
+        "match_count": 2735,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "blue": [
+      {
+        "original_feed_prompt": "Show blue vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 4
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 1099,
+        "test_result_count": 1079,
+        "match_count": 1079,
+        "error": 0.018198362147406777,
+        "accuracy": 0.9818016378525932
+      }
+    ],
+    "red": [
+      {
+        "original_feed_prompt": "Show red vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 5
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 200,
+        "test_result_count": 200,
+        "match_count": 200,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "brown": [
+      {
+        "original_feed_prompt": "Show brown vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  9
+                ]
+              },
+              "Detection": {
+                "DetectionType": 0,
+                "VColor": 6
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 203,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "green": [
+      {
+        "original_feed_prompt": "Show green vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  9
+                ]
+              },
+              "Detection": {
+                "$exists": true,
+                "$not": {
+                  "$type": "null"
+                }
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  1,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 4
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 292,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "yellow": [
+      {
+        "original_feed_prompt": "Show yellow vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 565,
+        "test_result_count": 560,
+        "match_count": 560,
+        "error": 0.008849557522123908,
+        "accuracy": 0.9911504424778761
+      }
+    ],
+    "orange": [
+      {
+        "original_feed_prompt": "Show orange vehicles.",
+        "content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756368334, 9), 'signature': {'hash': b'8\\x9bqa\\xa9\\xff\\x10\\xc6\\xa1\\x9cr\\x94_\\xb6R\\x1a{\\xa9\\x9e\\x06', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756368334, 9)}",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 49,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "beige": [
+      {
+        "original_feed_prompt": "Show beige vehicles.",
+        "content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756368337, 26), 'signature': {'hash': b'cQV?\\xe9\\x85\\x97j@\\xcbm\\x86\\x8b\\\\\\xd6\\xf6\\xdcX\\xba\\xf6', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756368337, 26)}",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 29,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "gold": [
+      {
+        "original_feed_prompt": "Show gold vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  9
+                ]
+              },
+              "Detection": {
+                "DetectionType": 0,
+                "VColor": 11
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 272,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "maroon": [
+      {
+        "original_feed_prompt": "Show maroon vehicles.",
+        "content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756368343, 16), 'signature': {'hash': b'^\\xb5\\xfdt<\\x8d\\xb6\\xca>\\x06B\\xca\\xfe\\xf0\\x0e9l\\x80\\xb6D', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756368343, 16)}",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 1042,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "purple": [
+      {
+        "original_feed_prompt": "Show purple vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$exists": true
+              },
+              "LocationId": {
+                "$exists": true
+              },
+              "Timestamp": {
+                "$exists": true
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 13
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 483,
+        "test_result_count": 483,
+        "match_count": 483,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "pink": [
+      {
+        "original_feed_prompt": "Show pink vehicles.",
+        "content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756368349, 9), 'signature': {'hash': b'\\xd3\\x96\\x14\\xcb\\xd6&\\xb3bb\\xba\\xf7\\xe2\\x10qQ\\xc0\\xb9x\\x07\\xf7', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756368349, 9)}",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 343,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "unclassified": []
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show white vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                "VSID_WYOMING_TOWNSQUARE_CAM_2",
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                0,
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VColor": 0
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 5654,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show black vehicles.",
+      "content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756368314, 1), 'signature': {'hash': b'\\x10i\\xfe\\x03\\x05 \\xf8\\xfdR1\\xd37\\x82\\x9e\\x148\\xa6\\x86\\x18\\xdd', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756368314, 1)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 5312,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show brown vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "Detection": {
+              "DetectionType": 0,
+              "VColor": 6
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 203,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show green vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "Detection": {
+              "$exists": true,
+              "$not": {
+                "$type": "null"
+              }
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                0,
+                1,
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VColor": 4
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 292,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show orange vehicles.",
+      "content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756368334, 9), 'signature': {'hash': b'8\\x9bqa\\xa9\\xff\\x10\\xc6\\xa1\\x9cr\\x94_\\xb6R\\x1a{\\xa9\\x9e\\x06', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756368334, 9)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 49,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "white": [
+    "Show white vehicles. ",
+    "Show off white vehicles. ",
+    "Show pure white vehicles. ",
+    "Show snow white vehicles. ",
+    "Show whte vehicles. ",
+    "Show cream white vehicles. "
+  ],
+  "black": [
+    "Show black vehicles. ",
+    "Show jet black vehicles. ",
+    "Show matte black vehicles. ",
+    "Show blk vehicles. ",
+    "Show pitch black vehicles. ",
+    "Show onyx vehicles. "
+  ],
+  "gray": [
+    "Show gray vehicles. ",
+    "Show grey vehicles. ",
+    "Show charcoal gray vehicles. ",
+    "Show light grey vehicles. ",
+    "Show graphite vehicles. ",
+    "Show slate gray vehicles. "
+  ],
+  "silver": [
+    "Show silver vehicles. ",
+    "Show metallic silver vehicles. ",
+    "Show silvr vehicles. ",
+    "Show bright silver vehicles. ",
+    "Show shiny silver vehicles. ",
+    "Show platinum vehicles. "
+  ],
+  "blue": [
+    "Show blue vehicles. ",
+    "Show navy blue vehicles. ",
+    "Show sky blue vehicles. ",
+    "Show blu vehicles. ",
+    "Show royal blue vehicles. ",
+    "Show light blue vehicles. "
+  ],
+  "red": [
+    "Show red vehicles. ",
+    "Show fire engine red vehicles. ",
+    "Show crimson vehicles. ",
+    "Show deep red vehicles. ",
+    "Show scarlet vehicles. ",
+    "Show redd vehicles. "
+  ],
+  "brown": [
+    "Show brown vehicles. ",
+    "Show chocolate brown vehicles. ",
+    "Show brwn vehicles. ",
+    "Show dark brown vehicles. ",
+    "Show light brown vehicles. ",
+    "Show coffee brown vehicles. "
+  ],
+  "green": [
+    "Show green vehicles. ",
+    "Show forest green vehicles. ",
+    "Show grn vehicles. ",
+    "Show lime green vehicles. ",
+    "Show olive green vehicles. ",
+    "Show dark green vehicles. "
+  ],
+  "yellow": [
+    "Show yellow vehicles. ",
+    "Show canary yellow vehicles. ",
+    "Show yelow vehicles. ",
+    "Show lemon yellow vehicles. ",
+    "Show bright yellow vehicles. ",
+    "Show golden yellow vehicles. "
+  ],
+  "orange": [
+    "Show orange vehicles. ",
+    "Show burnt orange vehicles. ",
+    "Show organge vehicles. ",
+    "Show bright orange vehicles. ",
+    "Show pumpkin orange vehicles. ",
+    "Show tangerine vehicles. "
+  ],
+  "beige": [
+    "Show beige vehicles. ",
+    "Show tan vehicles. ",
+    "Show beije vehicles. ",
+    "Show cream beige vehicles. ",
+    "Show light beige vehicles. ",
+    "Show sand vehicles. "
+  ],
+  "gold": [
+    "Show gold vehicles. ",
+    "Show metallic gold vehicles. ",
+    "Show golden vehicles. ",
+    "Show gld vehicles. ",
+    "Show rose gold vehicles. ",
+    "Show shiny gold vehicles. "
+  ],
+  "maroon": [
+    "Show maroon vehicles. ",
+    "Show burgundy vehicles. ",
+    "Show deep maroon vehicles. ",
+    "Show marroon vehicles. ",
+    "Show wine red vehicles. ",
+    "Show dark maroon vehicles. "
+  ],
+  "purple": [
+    "Show purple vehicles. ",
+    "Show violet vehicles. ",
+    "Show deep purple vehicles. ",
+    "Show lavender vehicles. ",
+    "Show purpel vehicles. ",
+    "Show royal purple vehicles. "
+  ],
+  "pink": [
+    "Show pink vehicles. ",
+    "Show hot pink vehicles. ",
+    "Show light pink vehicles. ",
+    "Show pnk vehicles. ",
+    "Show baby pink vehicles. ",
+    "Show rose pink vehicles. "
+  ],
+  "unclassified": [
+    "Show multicolor vehicles. ",
+    "Show rainbow vehicles. ",
+    "Show iridescent vehicles. ",
+    "Show colorful vehicles. ",
+    "Show mixed color vehicles. ",
+    "Show patterned vehicles. "
+  ]
+}

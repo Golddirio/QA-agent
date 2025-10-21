@@ -1,0 +1,47 @@
+{
+  "white": [
+    "Show white vehicles."
+  ],
+  "black": [
+    "Show black vehicles."
+  ],
+  "gray": [
+    "Show gray vehicles."
+  ],
+  "silver": [
+    "Show silver vehicles."
+  ],
+  "blue": [
+    "Show blue vehicles."
+  ],
+  "red": [
+    "Show red vehicles."
+  ],
+  "brown": [
+    "Show brown vehicles."
+  ],
+  "green": [
+    "Show green vehicles."
+  ],
+  "yellow": [
+    "Show yellow vehicles."
+  ],
+  "orange": [
+    "Show orange vehicles."
+  ],
+  "beige": [
+    "Show beige vehicles."
+  ],
+  "gold": [
+    "Show gold vehicles."
+  ],
+  "maroon": [
+    "Show maroon vehicles."
+  ],
+  "purple": [
+    "Show purple vehicles."
+  ],
+  "pink": [
+    "Show pink vehicles."
+  ]
+}

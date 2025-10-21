@@ -1,0 +1,78 @@
+ # Fields
+├─ TimeStamp
+├─ FrameId
+├─ LocationId  // physical site: ADMIRALTY_ROAD=1, WYOMING_TOWNSQUARE=2, AYALON_HIGHWAY=3, JALAN_BUKIT_MERAH=4, FRIANT_ROAD=5, AYER_RAJAH=6, TUAS_EXPRESSWAY=7
+├─ VideoSourceId  // camera source: ADMIRALTY_ROAD_CAM_1=1, WYOMING_TOWNSQUARE_CAM_1=2, WYOMING_TOWNSQUARE_CAM_2=9, AYALON_HIGHWAY_CAM_1=3, JALAN_BUKIT_MERAH_CAM_1=4, FRIANT_ROAD_CAM_1=5, AYER_RAJAH_CAM_1=6, TUAS_EXPRESSWAY_CAM_1=7 
+├─ FrameAttributes[] (dynamic)
+│  ├─ Segmentation Mask
+│  └─ Day/Night
+└─ Detection 
+   └─ Detection Sub-Doc
+      ├─ MetadataId // event category
+      |  ├─ "PERSON"
+      │  ├─ "VEHICLE"
+      │  ├─ "TEXT"
+      │  ├─ "ILLEGALPARKING"
+      │  ├─ "OVERSPEEDING"
+      │  ├─ "STOPPED_ON_ROAD"
+      │  ├─ "ILLEGAL_UTURN"
+      │  └─ "BEATING_RED_LIGHT"
+      ├─ Attributes {} // dictionary 
+      │  ├─ "Text" // OCR text of the detected object
+      │  ├─ "Age" // person's age : numeric, years or category
+      │  ├─ "AgeGroup" // age group of the detected person: UNKNOWN=0, CHILD=1, ADULT=2, ELDERLY=3 
+      │  ├─ "BagColor" // color of bag carried by the detected person: WHITE=0, BLACK=1, GRAY=2, BLUE=4, RED=5, BROWN=6, GREEN=7, YELLOW=8, ORANGE=9, PURPLE=13, PINK=14, UNKNOWN=-1
+      │  ├─ "BagStyle" // style of bag carried by the detected person: UNKNOWN=0, NONE=1, BACKPACK=2, HANDBAG=3
+      │  ├─ "BodyHeight" // estimated body height of the detected person in centimeters
+      │  ├─ "BottomColor" // color of bottom worn by the detected person: WHITE=0, BLACK=1, GRAY=2, BLUE=4, RED=5, BROWN=6, GREEN=7, YELLOW=8, ORANGE=9, PURPLE=13, PINK=14, UNKNOWN=-1
+      │  ├─ "BottomType" // type of bottom worn by the detected person: UNKNOWN=0, TROUSERS=1, SHORTS=2, SKIRT=3
+      │  ├─ "BottomLength" // length of bottom worn by the detected person: UNKNOWN=0, SHORT=1, LONG=2   
+      │  ├─ "ExactAge" // exact age of the detected person
+      │  ├─ "Face" // face of the person
+      │  ├─ "FaceDirection" // direction that detected person is facing: UNKNOWN=0, FACING=1
+      │  ├─ "FacialHair" // facial hair of the detected person: UNKNOWN=0, BEARD=1, NONE=2
+      │  ├─ "Footwear" // type of footwear of the detected person: UNKNOWN=0, NONE=1, SHOES=2, SANDALS=3, HEELS=4
+      │  ├─ "Gender" // gender of the detected person: UNKNOWN=0, MAN=1, WOMAN=2
+      │  ├─ "GlassType" // type of glasses worn by the detected person
+      │  ├─ "HairColor" // color of hair of the detected person: BLACK=1, GRAY=2, BROWN=6, BLONDE=15, UNKNOWN=-1
+      │  ├─ "HairLength" // length of hair of the detected person: UNKNOWN=0, LONG=1, SHORT=2, BALD=3
+      │  ├─ "HasBag" // whether the detected person is carrying a bag
+      │  ├─ "HasHeadDress" // whether the detected person is wearing a head dress
+      │  ├─ "HeadDressColor" // color of head dress of the detected person
+      │  ├─ "HeadDressType" // type of head dress of the detected person
+      │  ├─ "IsUsingPhone" // whether the detected person is using a phone
+      │  ├─ "IsWearingGlass" // whether the detected person is wearing glasses
+      │  ├─ "IsWearingMask" // whether the detected person is wearing a face mask
+      │  ├─ "IsWearingSafetyVest" // whether the detected person is wearing a safety vest
+      │  ├─ "MaskColor" // color of mask worn by the detected person: WHITE=0, BLACK=1, GRAY=2, BLUE=4, RED=5, BROWN=6, GREEN=7, YELLOW=8, ORANGE=9, PURPLE=13, PINK=14, UNKNOWN=-1
+      │  ├─ "Posture" // posture of the detected person: UNKNOWN=0, STANDING=1, SITTING=2, LAYING_DOWN=3
+      │  ├─ "Riding" // riding status of the detected person: UNKNOWN=0, NONE=1, SCOOTER=2, BICYCLE=3, MOTORBIKE=4
+      │  ├─ "SleeveLength" // length of sleeves worn by the detected person: UNKNOWN=0, LONG_SLEEVES=1, SHORT_SLEEVES=2, SLEEVELESS=3
+      │  ├─ "TopColor" // color of top worn by the detected person: WHITE=0, BLACK=1, GRAY=2, BLUE=4, RED=5, BROWN=6, GREEN=7, YELLOW=8, ORANGE=9, PURPLE=13, PINK=14, UNKNOWN=-1
+      │  ├─ "TopPattern" // pattern of top worn by the detected person: UNKNOWN=0, PLAIN_OR_SOLID=1, STRIPED=2, CHECKERED_OR_PLAID=3, FLORAL=4
+      │  ├─ "TopStyle" // style of top worn by the detected person
+      │  ├─ "Uniform" // type of uniform worn by the detected person: UNKNOWN=0, NONE=1, POLICE=2, FIREFIGHTER=3
+      │  ├─ "VehicleColor" // color of the detected vehicle: WHITE=0, BLACK=1, GRAY=2, SILVER=3, BLUE=4, RED=5, BROWN=6, GREEN=7, YELLOW=8, ORANGE=9, BEIGE=10, GOLD=11, MAROON=12, PURPLE=13, PINK=14, UNCLASSIFIED=-1
+      │  ├─ "VType" // type of the detected vehicle: CAR=0, TRUCK=1, BUS=2, VAN=3, MOTORCYCLE=4, BICYCLE=5, TAXI=6, OTHER=7, UNKNOWN=8
+      │  ├─ "LicensePlate" // license plate of the detected vehicle
+      │  ├─ "Duration" // parking duration (s)
+      │  ├─ "StartingTime" // time when parking started
+      │  ├─ "LeavingTime"   // time when vehicle left
+      │  ├─ "WarningTime" // Time when warning was issued 
+      │  ├─ "LotNumber" // parking lot number
+      │  ├─ "LotType"   // type of parking lot：LUB=0
+      │  ├─ "Speed" // detected speed of the vehicle (km/h or mph)
+      │  ├─ "Threshold" // speed limit threshold
+      │  ├─ "LaneDirection" // direction of the lane
+      │  ├─ "nearby" // for vehicles that are close to a person
+      │  |  └─ "time_in_nearby" // duration for staying nearby (s)
+      │  └─ "regions" // regions where people stay
+      │     ├─ "region_name" // name of the region
+      │     └─ "time_in_region" // duration for being in the region (s)
+      ├─ VehicleEmbeddding
+      └─ PersonEmbedding
+               
+ Note: OCR exception: Allow $regex/$exists only on OCR text fields when the user provides a double-quoted literal (e.g."ABC123")
+
+  # Violation Types
+ **Violation** Enum for Detection.MetadataId: "ILLEGALPARKING", "OVERSPEEDING", "BEATING_RED_LIGHT", "STOPPED_ON_ROAD", "ILLEGAL_UTURN"

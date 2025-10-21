@@ -1,0 +1,148 @@
+### The **Database Schema** is as follows:
+{
+    "VideoSourceId": string // camera name
+    "LocationId":  string // camera location
+    "Timestamp":  date_time // string
+    "FrameEmbedding":  // Embed('clip') vector
+    "Detection": { // Only 1 Detection per document
+        "DetectionType":  // string
+        // ... Other attributes based on Detection.DetectionType
+        }
+}
+
+#### Detection Attributes:
+{
+	"DetectionType": DT_VEHICLE
+	"VType": string
+	"VColor": string
+  "Speed": ParseSpeed(value, unit) (value: number, unit: 'km/h' or 'mph')
+	"Text": string
+	"VEmbedding": Embed("clip")
+}
+
+{
+	"DetectionType": DT_PERSON
+	"Text": string
+	"PersonEmbedding": Embed("aptm")
+}
+
+{
+	"DetectionType": DT_TEXT
+	"Text": string
+}
+
+{
+	"DetectionType": DT_VEHICLE_ILLEGAL_PARKING
+	"VType": string
+	"VColor": string
+	"LicensePlate": string
+	"Duration": time_span // hh:mm:ss
+	"StartingTime": date_time // string
+	"WarningTime": date_time // string
+	"LeavingTime": date_time // string
+	"LotType": string
+	"LotNumber": string
+	"Text": string
+	"VEmbedding": Embed("clip")
+}
+
+{
+	"DetectionType": DT_VEHICLE_OVERSPEEDING
+	"VType": string
+	"VColor": string
+	"LicensePlate": string
+	"Text": string
+	"Speed": ParseSpeed(value, unit) (value: number, unit: 'km/h' or 'mph')
+	"SpeedThreshold": ParseSpeed(value, unit) (value: number, unit: 'km/h' or 'mph')
+	"VEmbedding": Embed("clip")
+}
+
+{
+	"DetectionType": DT_VEHICLE_BEATING_RED_LIGHT
+	"VType": string
+	"VColor": string
+	"LicensePlate": string
+	"Text": string
+	"VEmbedding": Embed("clip")
+}
+
+{
+	"DetectionType": DT_VEHICLE_STOPPED_ON_ROAD
+	"VType": string
+	"VColor": string
+	"LicensePlate": string
+	"Text": string
+	"VEmbedding": Embed("clip")
+}
+
+{
+	"DetectionType": DT_VEHICLE_ILLEGAL_UTURN
+	"VType": string
+	"VColor": string
+	"LicensePlate": string
+	"LaneDirection": string
+	"Text": string
+	"VEmbedding": Embed("clip")
+}
+
+### Following detections are considered as violations:
+[DT_VEHICLE_ILLEGAL_PARKING, DT_VEHICLE_OVERSPEEDING, DT_VEHICLE_BEATING_RED_LIGHT, DT_VEHICLE_STOPPED_ON_ROAD, DT_VEHICLE_ILLEGAL_UTURN]
+
+### Allowed (mapped) Values for Database Attributes:
+- **VideoSourceId:**
+  - **VSID_ADMIRALTY_ROAD_CAM_1:** 1
+  - **VSID_WYOMING_TOWNSQUARE_CAM_1:** 2
+  - **VSID_WYOMING_TOWNSQUARE_CAM_2:** 9
+  - **VSID_AYALON_HIGHWAY_CAM_1:** 3
+  - **VSID_JALAN_BUKIT_MERAH_CAM_1:** 4
+  - **VSID_FRIANT_ROAD_CAM_1:** 5
+  - **VSID_AYER_RAJAH_CAM_1:** 6
+  - **VSID_TUAS_EXPRESSWAY_CAM_1:** 7
+
+- **LocationId:**
+  - **LCID_ADMIRALTY_ROAD:** 1
+  - **LCID_WYOMING_TOWNSQUARE:** 2
+  - **LCID_AYALON_HIGHWAY:** 3
+  - **LCID_JALAN_BUKIT_MERAH:** 4
+  - **LCID_FRIANT_ROAD:** 5
+  - **LCID_AYER_RAJAH:** 6
+  - **LCID_TUAS_EXPRESSWAY:** 7
+
+- **Detection.VType:**
+  - **VT_CAR:** 0
+  - **VT_TRUCK:** 1
+  - **VT_BUS:** 2
+  - **VT_VAN:** 3
+  - **VT_MOTORCYCLE:** 4
+  - **VT_BICYCLE:** 5
+  - **VT_TAXI:** 6
+  - **VT_OTHER:** 7
+  - **VT_UNKNOWN:** 8
+
+- **Detection.VColor:**
+  - **VC_WHITE:** 0
+  - **VC_BLACK:** 1
+  - **VC_GRAY:** 2
+  - **VC_SILVER:** 3
+  - **VC_BLUE:** 4
+  - **VC_RED:** 5
+  - **VC_BROWN:** 6
+  - **VC_GREEN:** 7
+  - **VC_YELLOW:** 8
+  - **VC_ORANGE:** 9
+  - **VC_BEIGE:** 10
+  - **VC_GOLD:** 11
+  - **VC_MAROON:** 12
+  - **VC_PURPLE:** 13
+  - **VC_PINK:** 14
+  - **VC_UNCLASSIFIED:** -1
+
+- **Detection.DetectionType:**
+  - **DT_VEHICLE:** 0
+  - **DT_PERSON:** 1
+  - **DT_TEXT:** 3
+  - **DT_VEHICLE_ILLEGAL_PARKING:** 4
+  - **DT_VEHICLE_OVERSPEEDING:** 5
+  - **DT_VEHICLE_BEATING_RED_LIGHT:** 7
+  - **DT_VEHICLE_STOPPED_ON_ROAD:** 8
+  - **DT_VEHICLE_ILLEGAL_UTURN:** 10

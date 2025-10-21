@@ -1,0 +1,83 @@
+{
+    "Example 1": {
+        "user_query": "illegal parkings during traffic jams",
+        "response": {
+            "query": [
+                {
+                    "$match": {
+                        "Detection.DetectionType": "DT_VEHICLE_ILLEGAL_PARKING"
+                    }
+                }
+            ],
+            "vector_search": {
+                "type": "scene",
+                "caption": "traffic jam"
+            },
+            "detections": [
+                "DT_VEHICLE_ILLEGAL_PARKING"
+            ]
+        }
+    },
+    "Example 2": {
+        "user_query": "red cars",
+        "response": {
+            "query": [
+                {
+                    "$match": {
+                        "Detection.DetectionType": "DT_VEHICLE",
+                        "Detection.VehicleType": "VT_CAR",
+                        "Detection.VehicleColor": "VC_RED"
+                    }
+                }
+            ],
+            "vector_search": {
+                "type": "",
+                "caption": ""
+            },
+            "detections": [
+                "DT_VEHICLE"
+            ]
+        }
+    },
+    "Example 3": {
+        "user_query": "cars with broken mirrors",
+        "response": {
+            "query": [
+                {
+                    "$match": {
+                        "Detection.DetectionType": "DT_VEHICLE",
+                        "Detection.VehicleType": "VT_CAR"
+                    }
+                }
+            ],
+            "vector_search": {
+                "type": "vehicle",
+                "caption": "car with broken mirrors"
+            },
+            "detections": [
+                "DT_VEHICLE"
+            ]
+        }
+    },
+    "Example 4": {
+        "user_query": "look for colorful balloons tied on the top of the blue car",
+        "response": {
+            "query": [
+                {
+                    "$match": {
+                        "Detection.DetectionType": "DT_VEHICLE",
+                        "Detection.VehicleType": "VT_CAR",
+                        "Detection.VehicleColor": "VC_BLUE"
+                    }
+                }
+            ],
+            "vector_search": {
+                "type": "scene",
+                "caption": "colorful balloons on the top of a car"
+            },
+            "detections": [
+                "DT_VEHICLE"
+            ]
+        }
+    }
+}

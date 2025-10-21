@@ -1,0 +1,126 @@
+{
+  "stats_for_each": {
+    "1000": [
+      {
+        "original_feed_prompt": "Show me illegal parking between 900 to 1000 seconds.",
+        "content": "",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 11,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me illegal parking shorter than or equal to 1000 seconds",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 4,
+              "Detection.Duration": {
+                "$lte": "00:16:40"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 11,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "1100": [
+      {
+        "original_feed_prompt": "Show me illegal parking between 1000 to 1100 seconds.",
+        "content": "",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "1200": [
+      {
+        "original_feed_prompt": "Show me illegal parking between 1100 to 1200 seconds.",
+        "content": "",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 3,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me illegal parking between 900 to 1000 seconds.",
+      "content": "",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 11,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me illegal parking shorter than or equal to 1000 seconds",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4,
+            "Detection.Duration": {
+              "$lte": "00:16:40"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 11,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me illegal parking between 1000 to 1100 seconds.",
+      "content": "",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me illegal parking between 1100 to 1200 seconds.",
+      "content": "",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 3,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

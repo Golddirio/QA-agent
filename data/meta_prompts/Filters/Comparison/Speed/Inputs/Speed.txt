@@ -1,0 +1,1 @@
+Show me all vehicles with speed lower than 60km/h.

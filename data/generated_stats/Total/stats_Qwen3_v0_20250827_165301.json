@@ -1,0 +1,12 @@
+{
+  "2": [
+    {
+      "original_query": "Look for maroon car. ",
+      "final_content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756284779, 12), 'signature': {'hash': b'Q\\xea\\x94R\\xb1\\n\\xb9\\xfeR\\xf1\\xbaC}=\\xddy\\xc2\\xfe\\xdcW', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756284779, 12)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    }
+  ]
+}

@@ -1,0 +1,1418 @@
+{
+  "1": [
+    {
+      "original_query": "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n      {\"Detection.MetadataId\": \"ILLEGALPARKING\"},\n      {\"TimeStamp\": {\"$gte\": \"2025-02-05T10:00:00+08:00\"}},\n      {\"TimeStamp\": {\"$lte\": \"2025-02-05T20:00:00+08:00\"}}\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\":{\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} illegal parkings on 5th Feb 2025 from 10 am to 8 pm.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "ILLEGALPARKING"
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2025-02-05T10:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2025-02-05T20:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 illegal parkings on 5th Feb 2025 from 10 am to 8 pm.",
+      "query_type": "find",
+      "response_template": "There are {count} illegal parkings on 5th Feb 2025 from 10 am to 8 pm.",
+      "violation_type": "True",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      { \"Detection.MetadataId\": \"ILLEGALPARKING\" },\n      { \"TimeStamp\": { \"$gte\": \"2025-02-05T10:00:00+08:00\", \"$lte\": \"2025-02-05T20:00:00+08:00\" } }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} illegal parking events between 2025-02-05T10:00:00+08:00 and 2025-02-05T20:00:00+08:00.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "2": [
+    {
+      "original_query": "Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"OVERSPEEDING\"},\n        {\"TimeStamp\": {\"$gte\": \"2024-01-06T00:00:00+08:00\"}},\n        {\"TimeStamp\": {\"$lte\": \"2024-11-24T23:59:59+08:00\"}}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.\",\n \"violation_flag\": \"True\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "OVERSPEEDING"
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2024-01-06T00:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2024-11-24T23:59:59+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.",
+      "query_type": "find",
+      "response_template": "There are {count} overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.",
+      "violation_type": "True",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      { \"Detection.MetadataId\": \"OVERSPEEDING\" },\n      { \"TimeStamp\": { \"$gte\": \"2024-01-06T00:00:00+08:00\", \"$lte\": \"2024-11-24T23:59:59+08:00\" } }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} overspeeding incidents from 2024-01-06 to 2024-11-24.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Mostly correct. The mongo_query is logically equivalent (split $gte/$lte vs combined), query_type, vector_search, normal_chat_or_guardrail, response_template (different date format but same meaning), and violation_flag all match. However, 'subject' mismatches: expected 'Vehicle' but found 'None'."
+    }
+  ],
+  "3": [
+    {
+      "original_query": "Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"BEATING_RED_LIGHT\"},\n        {\"TimeStamp\": {\"$gte\": \"2024-03-15T14:00:00+08:00\"}},\n        {\"TimeStamp\": {\"$lte\": \"2024-03-15T18:00:00+08:00\"}}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "BEATING_RED_LIGHT"
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2024-03-15T14:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2024-03-15T18:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.",
+      "query_type": "find",
+      "response_template": "There are {count} vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.",
+      "violation_type": "True",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"BEATING_RED_LIGHT\",\n    \"TimeStamp\": {\n      \"$gte\": \"2024-03-15T14:00:00+08:00\",\n      \"$lte\": \"2024-03-15T18:00:00+08:00\"\n    }\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} vehicles that beat the red light between 2024-03-15T14:00:00+08:00 and 2024-03-15T18:00:00+08:00.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "4": [
+    {
+      "original_query": "Retrieve cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"STOPPED_ON_ROAD\"},\n        {\"TimeStamp\": {\"$gte\": \"2023-07-10T08:00:00+08:00\"}},\n        {\"TimeStamp\": {\"$lte\": \"2023-07-10T17:00:00+08:00\"}}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "STOPPED_ON_ROAD"
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2023-07-10T08:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2023-07-10T17:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.",
+      "query_type": "find",
+      "response_template": "There are {count} cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.",
+      "violation_type": "True",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      {\n        \"Detection.MetadataId\": \"STOPPED_ON_ROAD\"\n      },\n      {\n        \"TimeStamp\": {\n          \"$gte\": \"2023-07-10T08:00:00+08:00\",\n          \"$lte\": \"2023-07-10T17:00:00+08:00\"\n        }\n      }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} cases of vehicles stopped on the road between 2023-07-10T08:00:00+08:00 and 2023-07-10T17:00:00+08:00.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "5": [
+    {
+      "original_query": "Look up for person loitering events between 4th April 2024 and 15th June 2024.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n      {\"Detection.MetadataId\": \"PERSON\"},\n      {\"TimeStamp\": {\"$gte\": \"2024-04-04T00:00:00+08:00\"}},\n      {\"TimeStamp\": {\"$lte\": \"2024-06-15T23:59:59+08:00\"}}\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\":{\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} person loitering events between 4th April 2024 and 15th June 2024.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Person\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "PERSON"
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2024-04-04T00:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2024-06-15T23:59:59+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 person loitering events between 4th April 2024 and 15th June 2024.",
+      "query_type": "find",
+      "response_template": "There are {count} person loitering events between 4th April 2024 and 15th June 2024.",
+      "violation_type": "False",
+      "subject": "Person",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      {\n        \"TimeStamp\": {\n          \"$gte\": \"2024-04-04T00:00:00+08:00\",\n          \"$lte\": \"2024-06-15T23:59:59+08:00\"\n        }\n      },\n      {\n        \"Detection.MetadataId\": \"PERSON\"\n      }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"people loitering\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} person loitering events between 2024-04-04 and 2024-06-15.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Person\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Most fields match or are logically equivalent. The mongo_query is equivalent despite split TimeStamp conditions. The response_template conveys the same info with the same placeholder, just different date formats. However, vector_search mismatches: expected {'type': 'scene', 'caption': 'people loitering'}, but got empty type and caption."
+    }
+  ],
+  "6": [
+    {
+      "original_query": "Show red cars.",
+      "final_content": "{\n \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VehicleColor\": 5\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} red cars.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": "VEHICLE",
+            "Detection.Attributes.VehicleColor": 5
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 red cars.",
+      "query_type": "find",
+      "response_template": "There are {count} red cars.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VType\": 0,\n    \"Detection.Attributes.VehicleColor\": 5\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} red cars.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "The mongo_query in the test response is missing the filter 'Detection.Attributes.VType': 0 present in the ground truth. This means it would return all red vehicles rather than specifically red cars. All other fields match, including query_type, response_template, vector_search, violation_flag, and subject."
+    }
+  ],
+  "7": [
+    {
+      "original_query": "Retrieve green vehicles with the text 'tomhouses' on them.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"VEHICLE\"},\n        {\"Detection.Attributes.VehicleColor\": 7},\n        {\"Detection.Attributes.Text\": \"tomhouses\"}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} green vehicles with the text 'tomhouses' on them.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "VEHICLE"
+              },
+              {
+                "Detection.Attributes.VehicleColor": 7
+              },
+              {
+                "Detection.Attributes.Text": "tomhouses"
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 green vehicles with the text 'tomhouses' on them.",
+      "query_type": "find",
+      "response_template": "There are {count} green vehicles with the text 'tomhouses' on them.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VehicleColor\": 7,\n    \"Detection.Attributes.Text\": {\n      \"$regex\": \"tomhouses\",\n      \"$options\": \"i\"\n    }\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} green vehicles with the text tomhouses on them.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Mismatch in mongo_query: the test response uses exact equality for Detection.Attributes.Text ('tomhouses'), while the ground truth uses a case-insensitive regex match ({$regex: 'tomhouses', $options: 'i'}), which would return a broader set of documents (substring and case-insensitive). All other fields align, and the response_template is semantically equivalent (quotes around the text do not change meaning)."
+    }
+  ],
+  "8": [
+    {
+      "original_query": "Get me red double-decker buses with license plate ending with '789'.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"VEHICLE\"},\n        {\"Detection.Attributes.VType\": 2},\n        {\"Detection.Attributes.VehicleColor\": 5},\n        {\"Detection.Attributes.LicensePlate\": {\"$regex\": \".*789$\"}}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} red double-decker buses with license plate ending with '789'.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "VEHICLE"
+              },
+              {
+                "Detection.Attributes.VType": 2
+              },
+              {
+                "Detection.Attributes.VehicleColor": 5
+              },
+              {
+                "Detection.Attributes.LicensePlate": {
+                  "$regex": ".*789$"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 red double-decker buses with license plate ending with '789'.",
+      "query_type": "find",
+      "response_template": "There are {count} red double-decker buses with license plate ending with '789'.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VType\": 2,\n    \"Detection.Attributes.VehicleColor\": 5,\n    \"Detection.Attributes.LicensePlate\": {\n      \"$regex\": \"789$\"\n    }\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} red buses with license plates ending with 789.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "The mongo_query is logically equivalent to the ground truth (use of $and and '.*789$' vs '789$' produces the same result). However, the response_template introduces an extra constraint by saying 'red double-decker buses' instead of 'red buses', which changes the meaning. Minor wording differences like quoting 789 and singular/plural for 'license plate(s)' are acceptable."
+    }
+  ],
+  "9": [
+    {
+      "original_query": "Find vehicles with the same colour as a pink minibus.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"VEHICLE\"},\n        {\"Detection.Attributes.VType\": {\"$ne\": 2}},\n        {\"Detection.Attributes.VehicleColor\": 14}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} vehicles with the same colour as a pink minibus.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "VEHICLE"
+              },
+              {
+                "Detection.Attributes.VType": {
+                  "$ne": 2
+                }
+              },
+              {
+                "Detection.Attributes.VehicleColor": 14
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [
+        {
+          "_id": "68db8b27ee275e5a07d67492"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d674a6"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d67508"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d675d2"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d675f2"
+        }
+      ],
+      "response": "There are 5 vehicles with the same colour as a pink minibus.",
+      "query_type": "find",
+      "response_template": "There are {count} vehicles with the same colour as a pink minibus.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VehicleColor\": 14\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} vehicles with the same colour as a pink minibus.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Mongo query mismatch: the test response adds {'Detection.Attributes.VType': {'$ne': 2}}, which excludes buses and changes the result set. The ground truth only filters by Detection.MetadataId='VEHICLE' and Detection.Attributes.VehicleColor=14. Other fields (query_type, vector_search, response_template, violation_flag, subject) match."
+    }
+  ],
+  "10": [
+    {
+      "original_query": "Search for all instances of vehicles with license plate 'SYN5079C' having text 'SINGAPORE' pasted on them.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"VEHICLE\"},\n        {\"Detection.Attributes.LicensePlate\": \"SYN5079C\"},\n        {\"Detection.Attributes.Text\": \"SINGAPORE\"}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} instances of vehicles with license plate 'SYN5079C' having text 'SINGAPORE' pasted on them.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "VEHICLE"
+              },
+              {
+                "Detection.Attributes.LicensePlate": "SYN5079C"
+              },
+              {
+                "Detection.Attributes.Text": "SINGAPORE"
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 instances of vehicles with license plate 'SYN5079C' having text 'SINGAPORE' pasted on them.",
+      "query_type": "find",
+      "response_template": "There are {count} instances of vehicles with license plate 'SYN5079C' having text 'SINGAPORE' pasted on them.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.LicensePlate\": \"SYN5079C\"\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"vehicle\",\n    \"caption\": \"SINGAPORE text pasted on vehicle\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} instances of vehicles with license plate SYN5079C that have 'SINGAPORE' text pasted on them.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Two mismatches found. 1) mongo_query: The test response adds an extra filter on Detection.Attributes.Text='SINGAPORE', which narrows results and is not present in the ground truth; the ground truth only filters by Detection.MetadataId and Detection.Attributes.LicensePlate. 2) vector_search: The test response leaves type and caption empty, whereas the ground truth specifies type='vehicle' and caption='SINGAPORE text pasted on vehicle'. Other fields match, and the response_template is semantically equivalent."
+    }
+  ],
+  "11": [
+    {
+      "original_query": "Search for illegal parking incidents for a black SUV with license plate ABC1234.",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "12": [
+    {
+      "original_query": "Find gray bicycles and black trucks involved in illegal parking.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\n            \"Detection.MetadataId\": \"ILLEGALPARKING\"\n        },\n        {\n            \"$or\":[\n                {\n                    \"Detection.Attributes.VType\": 5,\n                    \"Detection.Attributes.VehicleColor\": 2\n                },\n                {\n                    \"Detection.Attributes.VType\": 1,\n                    \"Detection.Attributes.VehicleColor\": 1\n                }\n            ]\n        }\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} gray bicycles and black trucks involved in illegal parking.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "ILLEGALPARKING"
+              },
+              {
+                "$or": [
+                  {
+                    "Detection.Attributes.VType": 5,
+                    "Detection.Attributes.VehicleColor": 2
+                  },
+                  {
+                    "Detection.Attributes.VType": 1,
+                    "Detection.Attributes.VehicleColor": 1
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 gray bicycles and black trucks involved in illegal parking.",
+      "query_type": "find",
+      "response_template": "There are {count} gray bicycles and black trucks involved in illegal parking.",
+      "violation_type": "True",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"ILLEGALPARKING\",\n    \"$or\": [\n      {\n        \"Detection.Attributes.VType\": 5,\n        \"Detection.Attributes.VehicleColor\": 2\n      },\n      {\n        \"Detection.Attributes.VType\": 1,\n        \"Detection.Attributes.VehicleColor\": 1\n      }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} gray bicycles and black trucks involved in illegal parking.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "13": [
+    {
+      "original_query": "Look for maroon minibuses detected on 2nd August 2024.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"VEHICLE\"},\n        {\"Detection.Attributes.VType\": 2},\n        {\"Detection.Attributes.VehicleColor\": 12},\n        {\"TimeStamp\": \"2024-08-02T00:00:00+08:00\"}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} maroon minibuses detected on 2nd August 2024.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "VEHICLE"
+              },
+              {
+                "Detection.Attributes.VType": 2
+              },
+              {
+                "Detection.Attributes.VehicleColor": 12
+              },
+              {
+                "TimeStamp": "2024-08-02T00:00:00+08:00"
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 maroon minibuses detected on 2nd August 2024.",
+      "query_type": "find",
+      "response_template": "There are {count} maroon minibuses detected on 2nd August 2024.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      {\n        \"TimeStamp\": {\n          \"$gte\": \"2024-08-02T00:00:00+08:00\",\n          \"$lt\": \"2024-08-03T00:00:00+08:00\"\n        }\n      },\n      {\n        \"Detection.MetadataId\": \"VEHICLE\"\n      },\n      {\n        \"Detection.Attributes.VType\": 2\n      },\n      {\n        \"Detection.Attributes.VehicleColor\": 12\n      }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"vehicle\",\n    \"caption\": \"minibus\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} maroon minibuses detected on 2024-08-02.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Two mismatches found: (1) mongo_query TimeStamp filter: expected a full-day range with $gte '2024-08-02T00:00:00+08:00' and $lt '2024-08-03T00:00:00+08:00', but the test response uses an exact timestamp equality, which is not equivalent. (2) vector_search: expected {'type': 'vehicle', 'caption': 'minibus'}, but the test response leaves both fields empty. All other fields match, and the response_template is acceptable despite different date formatting."
+    }
+  ],
+  "14": [
+    {
+      "original_query": "Find a red bus with license plate LMN9012 recorded on 12th Jan 2025 from 8 am to 6 pm.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"VEHICLE\"},\n        {\"Detection.Attributes.VType\": 2},\n        {\"Detection.Attributes.VehicleColor\": 5},\n        {\"Detection.Attributes.LicensePlate\": \"LMN9012\"},\n        {\"TimeStamp\": {\"$gte\": \"2025-01-12T08:00:00+08:00\"}},\n        {\"TimeStamp\": {\"$lte\": \"2025-01-12T18:00:00+08:00\"}}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} red buses with license plate LMN9012 recorded on 12th Jan 2025 from 8 am to 6 pm.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "VEHICLE"
+              },
+              {
+                "Detection.Attributes.VType": 2
+              },
+              {
+                "Detection.Attributes.VehicleColor": 5
+              },
+              {
+                "Detection.Attributes.LicensePlate": "LMN9012"
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2025-01-12T08:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2025-01-12T18:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 red buses with license plate LMN9012 recorded on 12th Jan 2025 from 8 am to 6 pm.",
+      "query_type": "find",
+      "response_template": "There are {count} red buses with license plate LMN9012 recorded on 12th Jan 2025 from 8 am to 6 pm.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      { \"Detection.MetadataId\": \"VEHICLE\" },\n      { \"Detection.Attributes.VType\": 2 },\n      { \"Detection.Attributes.VehicleColor\": 5 },\n      { \"Detection.Attributes.LicensePlate\": \"LMN9012\" },\n      { \"TimeStamp\": { \"$gte\": \"2025-01-12T08:00:00+08:00\", \"$lte\": \"2025-01-12T18:00:00+08:00\" } }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} red buses with license plate LMN9012 recorded between 2025-01-12T08:00:00+08:00 and 2025-01-12T18:00:00+08:00.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "15": [
+    {
+      "original_query": "Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024.",
+      "final_content": "Expecting value: line 1 column 1 (char 0)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "16": [
+    {
+      "original_query": "Look for silver vans that beat the red light on 15th Jan 2025 between 2 pm and 6 pm.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": \"BEATING_RED_LIGHT\"},\n        {\"Detection.Attributes.VType\": 3},\n        {\"Detection.Attributes.VehicleColor\": 3},\n        {\"TimeStamp\": {\"$gte\": \"2025-01-15T14:00:00+08:00\"}},\n        {\"TimeStamp\": {\"$lte\": \"2025-01-15T18:00:00+08:00\"}}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} silver vans that beat the red light on 15th Jan 2025 between 2 pm and 6 pm.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": "BEATING_RED_LIGHT"
+              },
+              {
+                "Detection.Attributes.VType": 3
+              },
+              {
+                "Detection.Attributes.VehicleColor": 3
+              },
+              {
+                "TimeStamp": {
+                  "$gte": "2025-01-15T14:00:00+08:00"
+                }
+              },
+              {
+                "TimeStamp": {
+                  "$lte": "2025-01-15T18:00:00+08:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 silver vans that beat the red light on 15th Jan 2025 between 2 pm and 6 pm.",
+      "query_type": "find",
+      "response_template": "There are {count} silver vans that beat the red light on 15th Jan 2025 between 2 pm and 6 pm.",
+      "violation_type": "True",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"$and\": [\n      { \"Detection.MetadataId\": \"BEATING_RED_LIGHT\" },\n      { \"Detection.Attributes.VType\": 3 },\n      { \"Detection.Attributes.VehicleColor\": 3 },\n      { \"TimeStamp\": { \"$gte\": \"2025-01-15T14:00:00+08:00\", \"$lte\": \"2025-01-15T18:00:00+08:00\" } }\n    ]\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} silver vans that beat the red light on 2025-01-15 between 14:00 and 18:00.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "17": [
+    {
+      "original_query": "Get me records of vehicles illegally parked on the road yesterday for more than 5 hours.",
+      "final_content": "Expecting value: line 1 column 1 (char 0)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "18": [
+    {
+      "original_query": "List text detections involving trucks and buses from 11 am to 12 pm.",
+      "final_content": "Expecting value: line 1 column 1 (char 0)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "19": [
+    {
+      "original_query": "Show me individuals carrying backpacks and wearing sunglasses loitering near the entrance of the park last month.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: Path 'Detection.MetadataId' needs to be indexed as token, full error: {'ok': 0.0, 'errmsg': \"PlanExecutor error during aggregation :: caused by :: Path 'Detection.MetadataId' needs to be indexed as token\", 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1759826815, 1), 'signature': {'hash': b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00', 'keyId': 0}}, 'operationTime': Timestamp(1759826815, 1)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "20": [
+    {
+      "original_query": "Find a child riding a bicycle in the park yesterday.",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "21": [
+    {
+      "original_query": "Get records of crowds near an accident scene.",
+      "final_content": "{\n \"mongo_query\": {},\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"crowds near an accident scene\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} scenes of crowds near an accident scene.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "crowds near an accident scene",
+      "results": [
+        {
+          "_id": "68db8b26ee275e5a07d67382"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673ac"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673bc"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67396"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67380"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67388"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67362"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67360"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673c2"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673be"
+        }
+      ],
+      "response": "There are 10 scenes of crowds near an accident scene.",
+      "query_type": "find",
+      "response_template": "There are {count} scenes of crowds near an accident scene.",
+      "violation_type": "False",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": \"PERSON\"\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": {\n          \"FrameId\": \"$FrameId\"\n        },\n        \"peopleCount\": {\n          \"$sum\": 1\n        },\n        \"TimeStamp\": {\n          \"$first\": \"$TimeStamp\"\n        },\n        \"LocationId\": {\n          \"$first\": \"$LocationId\"\n        },\n        \"VideoSourceId\": {\n          \"$first\": \"$VideoSourceId\"\n        }\n      }\n    },\n    {\n      \"$match\": {\n        \"peopleCount\": {\n          \"$gte\": 5\n        }\n      }\n    },\n    {\n      \"$sort\": {\n        \"TimeStamp\": -1\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"traffic accident scene\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} frames with crowds near an accident scene.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Person\"\n}",
+      "checker_flag": "Major mistakes",
+      "discrepancy": "Multiple mismatches found: (1) mongo_query is empty and uses find, whereas it should be an aggregation pipeline that matches PERSON detections, groups by FrameId to compute peopleCount, filters peopleCount >= 5, and sorts by TimeStamp desc. (2) query_type should be 'aggregate', not 'find'. (3) vector_search caption differs; ground truth uses 'traffic accident scene' and relies on the aggregation to impose the 'crowd' condition, while the test folds 'crowds' into the caption, changing semantics. (4) response_template should reference 'frames' with crowds near an accident scene; the test says 'scenes', which is not equivalent. (5) subject should be 'Person', not 'None'. Some fields match (vector_search.type, normal_chat_or_guardrail, violation_flag), but overall the test response does not implement the required logic."
+    }
+  ],
+  "22": [
+    {
+      "original_query": "Show scenes of rainy weather.",
+      "final_content": "{\n \"mongo_query\": {},\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"rainy weather\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} scenes of rainy weather.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "rainy weather",
+      "results": [
+        {
+          "_id": "68db8b26ee275e5a07d673c2"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673a0"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d67556"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d67558"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d67552"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d6754a"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d67548"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d6754e"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d6755c"
+        },
+        {
+          "_id": "68db8b27ee275e5a07d67554"
+        }
+      ],
+      "response": "There are 10 scenes of rainy weather.",
+      "query_type": "find",
+      "response_template": "There are {count} scenes of rainy weather.",
+      "violation_type": "False",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {},\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"rainy weather\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} scenes of rainy weather.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "23": [
+    {
+      "original_query": "Search for broken glass and vehicle parts on road.",
+      "final_content": "{\n \"mongo_query\": {},\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"broken glass and vehicle parts on road\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} scenes for broken glass and vehicle parts on road.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "broken glass and vehicle parts on road",
+      "results": [
+        {
+          "_id": "68db8b26ee275e5a07d673ae"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673b0"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673ac"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673c4"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673a6"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673bc"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d6738e"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67362"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673be"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67360"
+        }
+      ],
+      "response": "There are 10 scenes for broken glass and vehicle parts on road.",
+      "query_type": "find",
+      "response_template": "There are {count} scenes for broken glass and vehicle parts on road.",
+      "violation_type": "False",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {},\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"broken glass and vehicle parts on road\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} scenes with broken glass and vehicle parts on the road.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "24": [
+    {
+      "original_query": "Find features with similar color and structure to yellow road markings.",
+      "final_content": "{\n \"mongo_query\": {},\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"yellow road markings\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} features with similar color and structure to yellow road markings.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "yellow road markings",
+      "results": [
+        {
+          "_id": "68db8b26ee275e5a07d67366"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67354"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d6735a"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67352"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673a6"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d6738c"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673c4"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d6737e"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d6738a"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673ac"
+        }
+      ],
+      "response": "There are 10 features with similar color and structure to yellow road markings.",
+      "query_type": "find",
+      "response_template": "There are {count} features with similar color and structure to yellow road markings.",
+      "violation_type": "False",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {},\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"features similar to yellow road markings (yellow lane lines/stripes on asphalt)\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} scenes with features similar to yellow road markings.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Two minor mismatches: 1) vector_search.caption should be 'features similar to yellow road markings (yellow lane lines/stripes on asphalt)', but the test uses 'yellow road markings' (missing the similarity qualifier and clarifying examples). 2) response_template should reference 'scenes' ('There are {count} scenes with features similar to yellow road markings.'), whereas the test says 'features' and adds extra wording about color/structure. All other fields match."
+    }
+  ],
+  "25": [
+    {
+      "original_query": "Search for objects that resemble traffic signs.",
+      "final_content": "{\n \"mongo_query\": {},\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"objects that resemble traffic signs\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} scenes with objects that resemble traffic signs.\",\n \"violation_flag\": \"False\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "objects that resemble traffic signs",
+      "results": [
+        {
+          "_id": "68db8b26ee275e5a07d673aa"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67388"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67366"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67352"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d67354"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673c6"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d6738c"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673c2"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673c4"
+        },
+        {
+          "_id": "68db8b26ee275e5a07d673b0"
+        }
+      ],
+      "response": "There are 10 scenes with objects that resemble traffic signs.",
+      "query_type": "find",
+      "response_template": "There are {count} scenes with objects that resemble traffic signs.",
+      "violation_type": "False",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {},\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"objects resembling traffic signs\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} scenes with objects resembling traffic signs.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "26": [
+    {
+      "original_query": "Find a purple motorcycle in the rain.",
+      "final_content": "{\n \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VType\": 4,\n    \"FrameAttributes.Day/Night\": \"Night\"\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"vehicle\",\n  \"caption\": \"purple motorcycle in the rain\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} purple motorcycles in the rain.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": "VEHICLE",
+            "Detection.Attributes.VType": 4,
+            "FrameAttributes.Day/Night": "Night"
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "purple motorcycle in the rain",
+      "results": [],
+      "response": "There are 0 purple motorcycles in the rain.",
+      "query_type": "find",
+      "response_template": "There are {count} purple motorcycles in the rain.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VType\": 4,\n    \"Detection.Attributes.VehicleColor\": 13\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"rainy weather\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} purple motorcycles in the rain.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Major mistakes",
+      "discrepancy": "Multiple mismatches found: 1) mongo_query should include Detection.Attributes.VehicleColor: 13 (purple) but the test response omits it and instead adds FrameAttributes.Day/Night: 'Night', which is not in the ground truth. 2) vector_search should be {'type': 'scene', 'caption': 'rainy weather'} but the test response uses {'type': 'vehicle', 'caption': 'purple motorcycle in the rain'}. The rest (query_type, response_template, violation_flag, subject) matches."
+    }
+  ],
+  "27": [
+    {
+      "original_query": "Search for a blue motorcycle with a broken mirror.",
+      "final_content": "{\n \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VType\": 4,\n    \"Detection.Attributes.VehicleColor\": 4\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"vehicle\",\n    \"caption\": \"motorcycle with broken mirror\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} blue motorcycles with broken mirrors.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": "VEHICLE",
+            "Detection.Attributes.VType": 4,
+            "Detection.Attributes.VehicleColor": 4
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "motorcycle with broken mirror",
+      "results": [],
+      "response": "There are 0 blue motorcycles with broken mirrors.",
+      "query_type": "find",
+      "response_template": "There are {count} blue motorcycles with broken mirrors.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": {\n    \"Detection.MetadataId\": \"VEHICLE\",\n    \"Detection.Attributes.VType\": 4,\n    \"Detection.Attributes.VehicleColor\": 4\n  },\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"vehicle\",\n    \"caption\": \"motorcycle with broken mirror\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} blue motorcycles with a broken mirror.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "28": [
+    {
+      "original_query": "Retrieve incident reports on bicycle accidents and people gathering.",
+      "final_content": "{\n \"mongo_query\": {\n    \"$and\":[\n        {\"Detection.MetadataId\": {\"$in\": [\"BEATING_RED_LIGHT\", \"ILLEGAL_UTURN\", \"STOPPED_ON_ROAD\", \"ILLEGALPARKING\", \"OVERSPEEDING\"]}},\n        {\"$or\":[\n            {\"Detection.Attributes.VType\": 5},\n            {\"Detection.Attributes.VType\": {\"$exists\": false}}\n        ]}\n    ]\n  },\n \"query_type\": \"find\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"normal_chat_or_guardrail\": \"No\",\n \"response_template\": \"There are {count} incident reports on bicycle accidents and people gathering.\",\n \"violation_flag\": \"True\",\n \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.MetadataId": {
+                  "$in": [
+                    "BEATING_RED_LIGHT",
+                    "ILLEGAL_UTURN",
+                    "STOPPED_ON_ROAD",
+                    "ILLEGALPARKING",
+                    "OVERSPEEDING"
+                  ]
+                }
+              },
+              {
+                "$or": [
+                  {
+                    "Detection.Attributes.VType": 5
+                  },
+                  {
+                    "Detection.Attributes.VType": {
+                      "$exists": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "There are 0 incident reports on bicycle accidents and people gathering.",
+      "query_type": "find",
+      "response_template": "There are {count} incident reports on bicycle accidents and people gathering.",
+      "violation_type": "True",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": {},\n  \"query_type\": \"find\",\n  \"vector_search\": {\n    \"type\": \"scene\",\n    \"caption\": \"bicycle crash/accident scenes and people crowd gatherings\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} incident reports related to bicycle accidents and people gathering.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "Major mistakes",
+      "discrepancy": "Multiple mismatches found: 1) mongo_query should be empty {} but the test response adds restrictive filters on Detection.MetadataId and VType, which changes the result set. 2) vector_search should specify type 'scene' with caption 'bicycle crash/accident scenes and people crowd gatherings', but the test response leaves both fields empty. 3) violation_flag should be 'False' but is 'True' in the test response. The query_type, normal_chat_or_guardrail, subject match, and the response_template is acceptably equivalent."
+    }
+  ],
+  "29": [
+    {
+      "original_query": "Get black taxi with license plate starting with 'SY' near school areas.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: \"filter.Detection.Attributes.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter.Detection.Attributes.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1759827320, 1), 'signature': {'hash': b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00', 'keyId': 0}}, 'operationTime': Timestamp(1759827320, 1)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "30": [
+    {
+      "original_query": "List all yellow cars with stripes and license plate PQR678 that were speeding on 15th October 2024.",
+      "final_content": "Expecting value: line 1 column 1 (char 0)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "31": [
+    {
+      "original_query": "Show motorcycles illegally parked at 10 pm on 12th Jan 2025 near traffic lights.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: Path 'Detection.MetadataId' needs to be indexed as token, full error: {'ok': 0.0, 'errmsg': \"PlanExecutor error during aggregation :: caused by :: Path 'Detection.MetadataId' needs to be indexed as token\", 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1759827491, 1), 'signature': {'hash': b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00', 'keyId': 0}}, 'operationTime': Timestamp(1759827491, 1)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "32": [
+    {
+      "original_query": "Find a blue sedan with license plate 'GHIJ2345' observed making an illegal U-turn at a pedestrian crossing on March 8th 2025 between 8 am and 3:30 pm with a speed of 75 km/h.",
+      "final_content": "Expecting value: line 1 column 1 (char 0)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "33": [
+    {
+      "original_query": "Identify cases of illegal parking and overspeeding for trucks at a busy intersection from 12 pm to 3 pm today.",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "34": [
+    {
+      "original_query": "Count the number of violations per day in July 2025.",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "35": [
+    {
+      "original_query": "How many vehicles of each type were detected on each location?",
+      "final_content": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": \"VEHICLE\"\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": {\n          \"LocationId\": \"$LocationId\",\n          \"VType\": \"$Detection.Attributes.VType\"\n        },\n        \"count\": { \"$sum\": 1 }\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"At location {_id.LocationId}, there are {count} vehicles of type {_id.VType}.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": "VEHICLE"
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "LocationId": "$LocationId",
+              "VType": "$Detection.Attributes.VType"
+            },
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [
+        {
+          "_id": {
+            "LocationId": 1
+          },
+          "count": 158
+        }
+      ],
+      "response": "At location , there are 158 vehicles of type .",
+      "query_type": "aggregate",
+      "response_template": "At location {_id.LocationId}, there are {count} vehicles of type {_id.VType}.",
+      "violation_type": "False",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": \"VEHICLE\"\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": {\n          \"LocationId\": \"$LocationId\",\n          \"VType\": \"$Detection.Attributes.VType\"\n        },\n        \"count\": {\n          \"$sum\": 1\n        }\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} vehicles of type {_id.VType} at location {_id.LocationId}.\",\n  \"violation_flag\": \"False\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "No mistakes",
+      "discrepancy": "The test response matches the ground truth response exactly. No issues found."
+    }
+  ],
+  "36": [
+    {
+      "original_query": "Count how many illegal U-turns were detected per lane direction.",
+      "final_content": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": \"ILLEGAL_UTURN\"\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": \"$Detection.Attributes.LaneDirection\",\n        \"count\": { \"$sum\": 1 }\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} illegal U-turns detected in {_id: Detection.Attributes.LaneDirection}.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": "ILLEGAL_UTURN"
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.Attributes.LaneDirection",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "No results found.",
+      "query_type": "aggregate",
+      "response_template": "There are {count} illegal U-turns detected in {_id: Detection.Attributes.LaneDirection}.",
+      "violation_type": "True",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": \"ILLEGAL_UTURN\"\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": {\n          \"LaneDirection\": \"$Detection.Attributes.LaneDirection\"\n        },\n        \"count\": {\n          \"$sum\": 1\n        }\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} illegal U-turns for lane direction {_id.LaneDirection}.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Two issues found: (1) In mongo_query, the $group _id differs. The test uses a scalar _id ('$Detection.Attributes.LaneDirection') while the ground truth uses an object {_id: { LaneDirection: '$Detection.Attributes.LaneDirection' }}. Though both group by lane direction, the output schema differs from the expected {_id.LaneDirection}. (2) The response_template placeholder is incorrect. It should reference {_id.LaneDirection}, but the test uses '{_id: Detection.Attributes.LaneDirection}', which is invalid and mismatched with the expected schema. Other fields match."
+    }
+  ],
+  "37": [
+    {
+      "original_query": "Find the total number of red cars involved in violations grouped by location.",
+      "final_content": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": {\n          \"$in\": [\"ILLEGALPARKING\", \"OVERSPEEDING\", \"BEATING_RED_LIGHT\", \"STOPPED_ON_ROAD\", \"ILLEGAL_UTURN\"]\n        },\n        \"Detection.Attributes.VType\": 0,\n        \"Detection.Attributes.VehicleColor\": 5\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": \"$LocationId\",\n        \"count\": { \"$sum\": 1 }\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} red cars involved in violations at {_id: LocationId}.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": {
+              "$in": [
+                "ILLEGALPARKING",
+                "OVERSPEEDING",
+                "BEATING_RED_LIGHT",
+                "STOPPED_ON_ROAD",
+                "ILLEGAL_UTURN"
+              ]
+            },
+            "Detection.Attributes.VType": 0,
+            "Detection.Attributes.VehicleColor": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "No results found.",
+      "query_type": "aggregate",
+      "response_template": "There are {count} red cars involved in violations at {_id: LocationId}.",
+      "violation_type": "True",
+      "subject": "Vehicle",
+      "content_gt": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": {\n          \"$in\": [\n            \"ILLEGALPARKING\",\n            \"OVERSPEEDING\",\n            \"BEATING_RED_LIGHT\",\n            \"STOPPED_ON_ROAD\",\n            \"ILLEGAL_UTURN\"\n          ]\n        },\n        \"Detection.Attributes.VType\": 0,\n        \"Detection.Attributes.VehicleColor\": 5\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": \"$LocationId\",\n        \"count\": {\n          \"$sum\": 1\n        }\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"Location {_id}: {count} red cars involved in violations.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "The mongo_query, query_type, vector_search, normal_chat_or_guardrail, violation_flag, and subject all match. The only mismatch is in the response_template. Expected: 'Location {_id}: {count} red cars involved in violations.' Found: 'There are {count} red cars involved in violations at {_id: LocationId}.' The test template uses a malformed placeholder '{_id: LocationId}' instead of '{_id}', which could break templating, even though the intended meaning is similar."
+    }
+  ],
+  "38": [
+    {
+      "original_query": "Count the number of violations per day in July 2025.",
+      "final_content": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": {\n          \"$in\": [\"ILLEGALPARKING\", \"OVERSPEEDING\", \"BEATING_RED_LIGHT\", \"STOPPED_ON_ROAD\", \"ILLEGAL_UTURN\"]\n        },\n        \"TimeStamp\": {\n          \"$gte\": \"2025-07-01T00:00:00+08:00\",\n          \"$lt\": \"2025-08-01T00:00:00+08:00\"\n        }\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": {\n          \"$dateToString\": {\n            \"format\": \"%Y-%m-%d\",\n            \"date\": \"$TimeStamp\"\n          }\n        },\n        \"count\": { \"$sum\": 1 }\n      }\n    },\n    {\n      \"$sort\": {\n        \"_id\": 1\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"On {Aggregations._id}, there were {Aggregations.count} violations.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": {
+              "$in": [
+                "ILLEGALPARKING",
+                "OVERSPEEDING",
+                "BEATING_RED_LIGHT",
+                "STOPPED_ON_ROAD",
+                "ILLEGAL_UTURN"
+              ]
+            },
+            "TimeStamp": {
+              "$gte": "2025-07-01T00:00:00+08:00",
+              "$lt": "2025-08-01T00:00:00+08:00"
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "$dateToString": {
+                "format": "%Y-%m-%d",
+                "date": "$TimeStamp"
+              }
+            },
+            "count": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "_id": 1
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "No results found.",
+      "query_type": "aggregate",
+      "response_template": "On {Aggregations._id}, there were {Aggregations.count} violations.",
+      "violation_type": "True",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": {\n          \"$in\": [\n            \"ILLEGALPARKING\",\n            \"OVERSPEEDING\",\n            \"BEATING_RED_LIGHT\",\n            \"STOPPED_ON_ROAD\",\n            \"ILLEGAL_UTURN\"\n          ]\n        },\n        \"TimeStamp\": {\n          \"$gte\": \"2025-07-01T00:00:00+08:00\",\n          \"$lt\": \"2025-08-01T00:00:00+08:00\"\n        }\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": {\n          \"$dateToString\": {\n            \"format\": \"%Y-%m-%d\",\n            \"date\": \"$TimeStamp\",\n            \"timezone\": \"+08:00\"\n          }\n        },\n        \"count\": {\n          \"$sum\": 1\n        }\n      }\n    },\n    {\n      \"$sort\": {\n        \"_id\": 1\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"There are {count} violations on {_id}.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "checker_flag": "Small mistakes",
+      "discrepancy": "Two mismatches found: (1) In the $group stage, the test response omits the 'timezone': '+08:00' in $dateToString, which can change date bucketing compared to the ground truth. (2) The response_template uses different placeholder names ('{Aggregations._id}', '{Aggregations.count}') instead of the expected '{_id}' and '{count}'. All other fields match."
+    }
+  ],
+  "39": [
+    {
+      "original_query": "What is the average speed of overspeeding vehicles per camera source?",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "40": [
+    {
+      "original_query": "Get the average speed and speed threshold for overspeeding events per location.",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "41": [
+    {
+      "original_query": "Get the average duration of illegal parking events per day.",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "42": [
+    {
+      "original_query": "Get the maximum parking duration for each parking lot number at Ayer Rajah.",
+      "final_content": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"Detection.MetadataId\": \"ILLEGALPARKING\",\n        \"LocationId\": 6\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": \"$Detection.Attributes.LotNumber\",\n        \"max_duration\": { \"$max\": \"$Detection.Attributes.Duration\" }\n      }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"The maximum parking duration for {_id: Detection.Attributes.LotNumber} is {max_duration} seconds.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"None\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.MetadataId": "ILLEGALPARKING",
+            "LocationId": 6
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.Attributes.LotNumber",
+            "max_duration": {
+              "$max": "$Detection.Attributes.Duration"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [],
+      "response": "No results found.",
+      "query_type": "aggregate",
+      "response_template": "The maximum parking duration for {_id: Detection.Attributes.LotNumber} is {max_duration} seconds.",
+      "violation_type": "True",
+      "subject": "None",
+      "content_gt": "{\n  \"mongo_query\": [\n    {\n      \"$match\": {\n        \"LocationId\": 6,\n        \"Detection.MetadataId\": \"ILLEGALPARKING\",\n        \"Detection.Attributes.LotNumber\": { \"$exists\": true },\n        \"Detection.Attributes.Duration\": { \"$exists\": true }\n      }\n    },\n    {\n      \"$group\": {\n        \"_id\": \"$Detection.Attributes.LotNumber\",\n        \"maxDuration\": { \"$max\": \"$Detection.Attributes.Duration\" }\n      }\n    },\n    {\n      \"$sort\": { \"_id\": 1 }\n    }\n  ],\n  \"query_type\": \"aggregate\",\n  \"vector_search\": {\n    \"type\": \"\",\n    \"caption\": \"\"\n  },\n  \"normal_chat_or_guardrail\": \"No\",\n  \"response_template\": \"Max parking duration per parking lot at Ayer Rajah: Lot {_id} -> {maxDuration} s.\",\n  \"violation_flag\": \"True\",\n  \"subject\": \"Vehicle\"\n}",
+      "checker_flag": "Major mistakes",
+      "discrepancy": "Several mismatches found: (1) The $match stage omits $exists checks for Detection.Attributes.LotNumber and Detection.Attributes.Duration required in the ground truth. (2) The aggregation is missing the final $sort by _id. (3) The $group accumulator field is named max_duration instead of maxDuration. (4) The response_template uses incorrect placeholders ({_id: Detection.Attributes.LotNumber} instead of {_id}) and mismatched field name ({max_duration} vs {maxDuration}); it also omits the Ayer Rajah context present in the ground truth template. (5) The subject is 'None' instead of 'Vehicle'. Core logic (matching ILLEGALPARKING at LocationId 6 and grouping by lot number to get max duration) is present, but multiple details deviate from the ground truth."
+    }
+  ],
+  "43": [
+    {
+      "original_query": "Group all violations by vehicle color and count the number of events in each color group.",
+      "final_content": "Expecting value: line 1 column 1 (char 0)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ],
+  "44": [
+    {
+      "original_query": "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?",
+      "final_content": "Unterminated string starting at: line 3 column 14 (char 41)",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null,
+      "query_type": null,
+      "response_template": null,
+      "violation_type": null,
+      "subject": null,
+      "content_gt": null,
+      "checker_flag": null,
+      "discrepancy": null
+    }
+  ]
+}

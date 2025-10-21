@@ -1,0 +1,908 @@
+{
+  "1": [
+    {
+      "original_query": "Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 5},{\\\"Detection.VType\\\": 4},{\\\"Detection.Speed\\\":{\\\"$gte\\\": 90, \\\"$lte\\\": 100}},{\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2024-10-11T00:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-10-12T00:00:00Z\\\")}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "Detection.VType": 4
+              },
+              {
+                "Detection.Speed": {
+                  "$gte": 90,
+                  "$lte": 100
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-10-11 00:00:00+00:00",
+                  "$lt": "2024-10-12 00:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": null,
+      "response": "There are 0 motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024."
+    }
+  ],
+  "2": [
+    {
+      "original_query": "Identify cases of illegal parking and overspeeding for trucks at a busy intersection from 12pm to 3pm today.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"$or\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Detection.DetectionType\\\": 5}]},{\\\"Detection.VType\\\": 1},{\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2025-07-16T12:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-07-16T15:00:00Z\\\")}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cases of illegal parking and overspeeding for trucks at a busy intersection from 12pm to 3pm today.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "$or": [
+                  {
+                    "Detection.DetectionType": 4
+                  },
+                  {
+                    "Detection.DetectionType": 5
+                  }
+                ]
+              },
+              {
+                "Detection.VType": 1
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-16 12:00:00+00:00",
+                  "$lt": "2025-07-16 15:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": null,
+      "response": "There are 0 cases of illegal parking and overspeeding for trucks at a busy intersection from 12pm to 3pm today."
+    }
+  ],
+  "3": [
+    {
+      "original_query": "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2025-02-05T10:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-02-05T20:00:00Z\\\")}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} illegal parkings on 5th Feb 2025 from 10 am to 8 pm.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-02-05 10:00:00+00:00",
+                  "$lt": "2025-02-05 20:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": null,
+      "response": "There are 0 illegal parkings on 5th Feb 2025 from 10 am to 8 pm."
+    }
+  ],
+  "4": [
+    {
+      "original_query": "Find the total number of red cars involved in violations grouped by location.",
+      "final_content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"$and\\\":[{\\\"Detection.DetectionType\\\":{\\\"$in\\\":[4,5,7,8,10]}},{\\\"Detection.VColor\\\": 5}]}}},{\\\"$group\\\":{\\\"_id\\\":{\\\"location\\\": \\\"$LocationId\\\"}, \\\"count\\\":{\\\"$sum\\\": 1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} red cars involved in violations at location {_id: location}.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": {
+                  "$in": [
+                    4,
+                    5,
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              },
+              {
+                "Detection.VColor": 5
+              }
+            ]
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "location": "$LocationId"
+            },
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [
+        {
+          "_id": {
+            "location": 4
+          },
+          "count": 21
+        }
+      ],
+      "response": "There are 21 red cars involved in violations at location {'location': 4}."
+    }
+  ],
+  "5": [
+    {
+      "original_query": "Get the average speed and speed threshold for overspeeding events per location.",
+      "final_content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\": 5}},{\\\"$group\\\":{\\\"_id\\\": \\\"$LocationId\\\", \\\"avg_speed\\\":{\\\"$avg\\\": \\\"$Detection.Speed\\\"}, \\\"avg_speed_threshold\\\":{\\\"$avg\\\": \\\"$Detection.SpeedThreshold\\\"}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"At location {_id: LocationId}, the average speed for overspeeding events is {avg_speed} km/h and the average speed threshold is {avg_speed_threshold} km/h.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "avg_speed": {
+              "$avg": "$Detection.Speed"
+            },
+            "avg_speed_threshold": {
+              "$avg": "$Detection.SpeedThreshold"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [
+        {
+          "_id": 4,
+          "avg_speed": 63.77777777777778,
+          "avg_speed_threshold": null
+        }
+      ],
+      "response": "At location Jalan Bukit Merah, the average speed for overspeeding events is 63.78 km/h and the average speed threshold is 0 km/h."
+    }
+  ],
+  "6": [
+    {
+      "original_query": "Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 5},{\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2024-01-06T00:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-11-24T00:00:00Z\\\")}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-01-06 00:00:00+00:00",
+                  "$lt": "2024-11-24 00:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": null,
+      "response": "There are 0 overspeeding incidents from 6th Jan 2024 to 24th Nov 2024."
+    }
+  ],
+  "7": [
+    {
+      "original_query": "Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 7},{\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2024-03-15T14:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-03-15T18:00:00Z\\\")}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 7
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-03-15 14:00:00+00:00",
+                  "$lt": "2024-03-15 18:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": null,
+      "response": "There are 0 vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm."
+    }
+  ],
+  "8": [
+    {
+      "original_query": "Retrieve cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 8},{\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2023-07-10T08:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2023-07-10T17:00:00Z\\\")}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm.\",\n \"violation_flag\": \"True\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 8
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2023-07-10 08:00:00+00:00",
+                  "$lt": "2023-07-10 17:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": null,
+      "response": "There are 0 cases of vehicles stopped on the road on 10th July 2023 from 8 am to 5 pm."
+    }
+  ],
+  "9": [
+    {
+      "original_query": "Show red cars.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VColor\\\": 5})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} red cars.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VColor": 5
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [
+        {
+          "_id": "686f83d582186751f8577836"
+        },
+        {
+          "_id": "686f83da82186751f85778bb"
+        },
+        {
+          "_id": "686f83e782186751f85779ff"
+        },
+        {
+          "_id": "686f83f882186751f8577b3b"
+        },
+        {
+          "_id": "686f83f882186751f8577b3f"
+        },
+        {
+          "_id": "686f83f982186751f8577b41"
+        },
+        {
+          "_id": "686f83f882186751f8577b39"
+        },
+        {
+          "_id": "686f841582186751f8577d3a"
+        },
+        {
+          "_id": "686f841382186751f8577d09"
+        },
+        {
+          "_id": "686f841482186751f8577d2b"
+        },
+        {
+          "_id": "686f844682186751f8578004"
+        },
+        {
+          "_id": "686f844782186751f8578011"
+        },
+        {
+          "_id": "686f85d782186751f8578ead"
+        },
+        {
+          "_id": "686f85d982186751f8578eba"
+        },
+        {
+          "_id": "686f85da82186751f8578ec8"
+        },
+        {
+          "_id": "686f8a8a82186751f8578fa8"
+        },
+        {
+          "_id": "686f8a8b82186751f8578fb6"
+        },
+        {
+          "_id": "686f8aa682186751f8579236"
+        },
+        {
+          "_id": "686f8ae782186751f85796ad"
+        },
+        {
+          "_id": "686f8ae982186751f85796bc"
+        },
+        {
+          "_id": "686f8aec82186751f85796e1"
+        },
+        {
+          "_id": "686f8aeb82186751f85796c9"
+        },
+        {
+          "_id": "686f8aed82186751f85796e6"
+        },
+        {
+          "_id": "686f8aeb82186751f85796cf"
+        },
+        {
+          "_id": "686f8aed82186751f85796ea"
+        },
+        {
+          "_id": "686f8aed82186751f85796ec"
+        },
+        {
+          "_id": "686f8aef82186751f8579704"
+        },
+        {
+          "_id": "686f8b1182186751f857982f"
+        },
+        {
+          "_id": "686f8b6a82186751f8579bbc"
+        },
+        {
+          "_id": "686f8bac82186751f8579d5f"
+        },
+        {
+          "_id": "686f8baf82186751f8579d72"
+        },
+        {
+          "_id": "686f8bb182186751f8579d80"
+        },
+        {
+          "_id": "686f8bad82186751f8579d69"
+        },
+        {
+          "_id": "686f8bae82186751f8579d6c"
+        },
+        {
+          "_id": "686f8bb182186751f8579d7c"
+        },
+        {
+          "_id": "686f8bb182186751f8579d85"
+        },
+        {
+          "_id": "686f8bdb82186751f8579e5f"
+        },
+        {
+          "_id": "686f8bdd82186751f8579e69"
+        },
+        {
+          "_id": "686f8bdf82186751f8579e74"
+        },
+        {
+          "_id": "686f8bdd82186751f8579e6d"
+        },
+        {
+          "_id": "686f8c4382186751f857a1b9"
+        },
+        {
+          "_id": "686f8c4382186751f857a1bf"
+        },
+        {
+          "_id": "686f8c4482186751f857a1c3"
+        },
+        {
+          "_id": "686f8c4482186751f857a1c7"
+        },
+        {
+          "_id": "686f8c4182186751f857a1b4"
+        },
+        {
+          "_id": "686f8c4482186751f857a1cc"
+        },
+        {
+          "_id": "686f8c4482186751f857a1ca"
+        },
+        {
+          "_id": "686f8c5a82186751f857a275"
+        },
+        {
+          "_id": "686f8c7882186751f857a3bb"
+        },
+        {
+          "_id": "686f8ca982186751f857a571"
+        },
+        {
+          "_id": "686f8ca882186751f857a56e"
+        },
+        {
+          "_id": "686f8cab82186751f857a58a"
+        },
+        {
+          "_id": "686f8cab82186751f857a58d"
+        },
+        {
+          "_id": "686f8caa82186751f857a581"
+        },
+        {
+          "_id": "686f8cab82186751f857a586"
+        },
+        {
+          "_id": "686f8caa82186751f857a57c"
+        },
+        {
+          "_id": "686f8cc482186751f857a63c"
+        },
+        {
+          "_id": "686f8cc482186751f857a63f"
+        },
+        {
+          "_id": "686f8ce382186751f857a77e"
+        },
+        {
+          "_id": "686f8d1482186751f857a93c"
+        },
+        {
+          "_id": "686f8d1682186751f857a95a"
+        },
+        {
+          "_id": "686f8d1682186751f857a962"
+        },
+        {
+          "_id": "686f8d1582186751f857a94f"
+        },
+        {
+          "_id": "686f8d1482186751f857a940"
+        },
+        {
+          "_id": "686f8d1582186751f857a946"
+        },
+        {
+          "_id": "686f8d1582186751f857a958"
+        },
+        {
+          "_id": "686f8d1582186751f857a94a"
+        },
+        {
+          "_id": "686f8d1582186751f857a954"
+        },
+        {
+          "_id": "686f8d2482186751f857a9ce"
+        },
+        {
+          "_id": "686f8d2f82186751f857aa08"
+        },
+        {
+          "_id": "686f8d4e82186751f857ab57"
+        },
+        {
+          "_id": "686f8da582186751f857ade6"
+        },
+        {
+          "_id": "686f8da882186751f857ae04"
+        },
+        {
+          "_id": "686f8daa82186751f857ae0d"
+        },
+        {
+          "_id": "686f8daa82186751f857ae11"
+        },
+        {
+          "_id": "686f8dab82186751f857ae19"
+        },
+        {
+          "_id": "686f8daa82186751f857ae13"
+        },
+        {
+          "_id": "686f8dd882186751f857af88"
+        },
+        {
+          "_id": "686f8dde82186751f857afa9"
+        },
+        {
+          "_id": "686f8e5d82186751f857b3ed"
+        },
+        {
+          "_id": "686f8e5d82186751f857b3f4"
+        },
+        {
+          "_id": "686f8e5d82186751f857b3fc"
+        },
+        {
+          "_id": "686f8e6182186751f857b422"
+        },
+        {
+          "_id": "686f8e5d82186751f857b3f8"
+        },
+        {
+          "_id": "686f8e6682186751f857b450"
+        },
+        {
+          "_id": "686f8ec282186751f857b796"
+        },
+        {
+          "_id": "686f8ec382186751f857b79f"
+        },
+        {
+          "_id": "686f8ec382186751f857b7a3"
+        },
+        {
+          "_id": "686f8ec382186751f857b7a7"
+        },
+        {
+          "_id": "686f8ec582186751f857b7bb"
+        },
+        {
+          "_id": "686f8ec382186751f857b7ac"
+        },
+        {
+          "_id": "686f8ec482186751f857b7b0"
+        },
+        {
+          "_id": "686f8ec582186751f857b7b7"
+        },
+        {
+          "_id": "686f8ec582186751f857b7bd"
+        },
+        {
+          "_id": "686f8ee082186751f857b866"
+        },
+        {
+          "_id": "686f8efe82186751f857b972"
+        },
+        {
+          "_id": "686f8f0282186751f857b9ae"
+        },
+        {
+          "_id": "686f8f3582186751f857bb8a"
+        },
+        {
+          "_id": "686f8f3482186751f857bb7e"
+        },
+        {
+          "_id": "686f8f3482186751f857bb83"
+        },
+        {
+          "_id": "686f8f3482186751f857bb7b"
+        },
+        {
+          "_id": "686f8f3682186751f857bb8d"
+        },
+        {
+          "_id": "686f8f3682186751f857bb91"
+        },
+        {
+          "_id": "686f8f4e82186751f857bc3e"
+        },
+        {
+          "_id": "686f8f4e82186751f857bc41"
+        },
+        {
+          "_id": "686f8f6782186751f857bd80"
+        },
+        {
+          "_id": "686f8f9e82186751f857bf4f"
+        },
+        {
+          "_id": "686f8f9d82186751f857bf48"
+        },
+        {
+          "_id": "686f8f9d82186751f857bf43"
+        },
+        {
+          "_id": "686f8f9d82186751f857bf4c"
+        },
+        {
+          "_id": "686f8f9c82186751f857bf3e"
+        },
+        {
+          "_id": "686f8f9e82186751f857bf56"
+        },
+        {
+          "_id": "686f8fab82186751f857bfc3"
+        },
+        {
+          "_id": "686f907782186751f857c1bf"
+        },
+        {
+          "_id": "686f90b182186751f857c44a"
+        },
+        {
+          "_id": "686f90d982186751f857c602"
+        },
+        {
+          "_id": "686f916982186751f857cbd8"
+        },
+        {
+          "_id": "686f916c82186751f857cc0a"
+        },
+        {
+          "_id": "686f917082186751f857cc29"
+        },
+        {
+          "_id": "686f920682186751f857d20f"
+        },
+        {
+          "_id": "686f920882186751f857d226"
+        },
+        {
+          "_id": "686f922782186751f857d30e"
+        },
+        {
+          "_id": "686f922a82186751f857d329"
+        },
+        {
+          "_id": "686f922982186751f857d31b"
+        },
+        {
+          "_id": "686f932582186751f857d788"
+        },
+        {
+          "_id": "686f935f82186751f857d93e"
+        },
+        {
+          "_id": "686f98cb82186751f857dfa2"
+        },
+        {
+          "_id": "686f98ed82186751f857e0b4"
+        },
+        {
+          "_id": "686f98ed82186751f857e0b8"
+        },
+        {
+          "_id": "686f98eb82186751f857e0b2"
+        },
+        {
+          "_id": "686f98ed82186751f857e0ba"
+        },
+        {
+          "_id": "686f994982186751f857e1fd"
+        },
+        {
+          "_id": "686f996b82186751f857e30f"
+        },
+        {
+          "_id": "686f996c82186751f857e315"
+        },
+        {
+          "_id": "686f996a82186751f857e30d"
+        },
+        {
+          "_id": "686f996b82186751f857e313"
+        },
+        {
+          "_id": "686f9b9682186751f857e372"
+        },
+        {
+          "_id": "686f9b9682186751f857e375"
+        },
+        {
+          "_id": "686f9ba982186751f857e4b9"
+        },
+        {
+          "_id": "686f9bcd82186751f857e699"
+        },
+        {
+          "_id": "686f9bcd82186751f857e69e"
+        },
+        {
+          "_id": "686f9bcd82186751f857e6a2"
+        },
+        {
+          "_id": "686f9bcb82186751f857e680"
+        },
+        {
+          "_id": "686f9bcd82186751f857e696"
+        },
+        {
+          "_id": "686f9bce82186751f857e6a4"
+        },
+        {
+          "_id": "686f9bce82186751f857e6aa"
+        },
+        {
+          "_id": "686f9bcb82186751f857e68b"
+        },
+        {
+          "_id": "686f9bcc82186751f857e690"
+        },
+        {
+          "_id": "686f9bde82186751f857e755"
+        },
+        {
+          "_id": "686f9c1482186751f857ea42"
+        },
+        {
+          "_id": "686f9c1482186751f857ea4d"
+        },
+        {
+          "_id": "686f9c1582186751f857ea54"
+        },
+        {
+          "_id": "686f9c1582186751f857ea50"
+        },
+        {
+          "_id": "686f9c1682186751f857ea62"
+        },
+        {
+          "_id": "686f9c1682186751f857ea59"
+        },
+        {
+          "_id": "686f9c1682186751f857ea5d"
+        },
+        {
+          "_id": "686f9c6e82186751f857ee14"
+        },
+        {
+          "_id": "686f9c6f82186751f857ee18"
+        },
+        {
+          "_id": "686f9c7182186751f857ee26"
+        },
+        {
+          "_id": "686f9c6f82186751f857ee1f"
+        },
+        {
+          "_id": "686f9c6f82186751f857ee21"
+        },
+        {
+          "_id": "686f9c7182186751f857ee2a"
+        },
+        {
+          "_id": "686f9c7182186751f857ee30"
+        },
+        {
+          "_id": "686f9c8582186751f857eece"
+        },
+        {
+          "_id": "686f9c9f82186751f857f019"
+        },
+        {
+          "_id": "686f9cd082186751f857f1cb"
+        },
+        {
+          "_id": "686f9cd082186751f857f1ce"
+        },
+        {
+          "_id": "686f9cd282186751f857f1d9"
+        },
+        {
+          "_id": "686f9cd282186751f857f1e8"
+        },
+        {
+          "_id": "686f9cd282186751f857f1ea"
+        },
+        {
+          "_id": "686f9cd282186751f857f1e0"
+        },
+        {
+          "_id": "686f9cd282186751f857f1e4"
+        },
+        {
+          "_id": "686f9ceb82186751f857f29c"
+        },
+        {
+          "_id": "686f9ceb82186751f857f299"
+        },
+        {
+          "_id": "686f9d0582186751f857f3e1"
+        },
+        {
+          "_id": "686f9d3782186751f857f599"
+        },
+        {
+          "_id": "686f9d3782186751f857f59c"
+        },
+        {
+          "_id": "686f9d3882186751f857f5a3"
+        },
+        {
+          "_id": "686f9d3882186751f857f5a7"
+        },
+        {
+          "_id": "686f9d3982186751f857f5ac"
+        },
+        {
+          "_id": "686f9d3a82186751f857f5b3"
+        },
+        {
+          "_id": "686f9d3a82186751f857f5bb"
+        },
+        {
+          "_id": "686f9d3a82186751f857f5b7"
+        },
+        {
+          "_id": "686f9d3a82186751f857f5bc"
+        },
+        {
+          "_id": "686f9d4782186751f857f62b"
+        },
+        {
+          "_id": "686f9d5282186751f857f665"
+        },
+        {
+          "_id": "686f9d6d82186751f857f7a7"
+        },
+        {
+          "_id": "686f9d9e82186751f857f95f"
+        },
+        {
+          "_id": "686f9da082186751f857f97a"
+        },
+        {
+          "_id": "686f9d9f82186751f857f96d"
+        },
+        {
+          "_id": "686f9da082186751f857f97c"
+        },
+        {
+          "_id": "686f9da182186751f857f982"
+        },
+        {
+          "_id": "686f9da082186751f857f976"
+        },
+        {
+          "_id": "686f9db982186751f857fa2c"
+        },
+        {
+          "_id": "686f9e0982186751f857fd32"
+        },
+        {
+          "_id": "686f9e0a82186751f857fd3e"
+        },
+        {
+          "_id": "686f9e0b82186751f857fd4c"
+        },
+        {
+          "_id": "686f9e0a82186751f857fd46"
+        },
+        {
+          "_id": "686f9e0982186751f857fd3a"
+        },
+        {
+          "_id": "686f9e0b82186751f857fd48"
+        }
+      ],
+      "response": "There are 200 red cars."
+    }
+  ],
+  "10": [
+    {
+      "original_query": "Show blue bicycles.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VColor\\\": 4},{\\\"Detection.VType\\\": 5}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} blue bicycles.\",\n \"violation_flag\": \"False\",\n \"subject\": \"Vehicle\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 4
+              },
+              {
+                "Detection.VType": 5
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": null,
+      "response": "There are 0 blue bicycles."
+    }
+  ]
+}

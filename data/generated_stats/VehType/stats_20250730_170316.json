@@ -1,0 +1,229 @@
+{
+  "stats_for_each": {
+    "Car": [
+      {
+        "original_feed_prompt": "Show me cars.",
+        "content": "db.t.find({ \"Detection.VType\": 0 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 0
+            }
+          }
+        ],
+        "ground_truth_count": 53623,
+        "test_result_count": 53623,
+        "match_count": 53623,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Truck": [
+      {
+        "original_feed_prompt": "Show me trucks.",
+        "content": "db.t.find({ \"Detection.VType\": 1 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 1
+            }
+          }
+        ],
+        "ground_truth_count": 4707,
+        "test_result_count": 4707,
+        "match_count": 4707,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Bus": [
+      {
+        "original_feed_prompt": "Show me buses.",
+        "content": "db.t.find({ \"Detection.VType\": 2 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 2
+            }
+          }
+        ],
+        "ground_truth_count": 3320,
+        "test_result_count": 3320,
+        "match_count": 3320,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Van": [
+      {
+        "original_feed_prompt": "Show me vans.",
+        "content": "db.t.find({ \"Detection.VType\": 3 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 3
+            }
+          }
+        ],
+        "ground_truth_count": 26,
+        "test_result_count": 26,
+        "match_count": 26,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Motorcycle": [
+      {
+        "original_feed_prompt": "Show me motorcycles.",
+        "content": "db.t.find({ \"Detection.VType\": 4 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 4
+            }
+          }
+        ],
+        "ground_truth_count": 3693,
+        "test_result_count": 3693,
+        "match_count": 3693,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Bicycle": [
+      {
+        "original_feed_prompt": "Show me bicycles.",
+        "content": "db.t.find({ \"Detection.DetectionType\": { \"$in\": [0, 1, 3, 4, 5, 7, 8, 10] }, \"Detection.VType\": 5 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  1,
+                  3,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VType": 5
+            }
+          }
+        ],
+        "ground_truth_count": 687,
+        "test_result_count": 687,
+        "match_count": 687,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Taxi": [
+      {
+        "original_feed_prompt": "Show me taxis.",
+        "content": "db.t.find({ \"Detection.VType\": 6 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 6
+            }
+          }
+        ],
+        "ground_truth_count": 3998,
+        "test_result_count": 3998,
+        "match_count": 3998,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 1.0,
+      "percentage of 100percent accuracy": 1.0,
+      "percentage of above 90percent accuracy": 1.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me cars.",
+      "content": "db.t.find({ \"Detection.VType\": 0 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VType": 0
+          }
+        }
+      ],
+      "ground_truth_count": 53623,
+      "test_result_count": 53623,
+      "match_count": 53623,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me trucks.",
+      "content": "db.t.find({ \"Detection.VType\": 1 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VType": 1
+          }
+        }
+      ],
+      "ground_truth_count": 4707,
+      "test_result_count": 4707,
+      "match_count": 4707,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me buses.",
+      "content": "db.t.find({ \"Detection.VType\": 2 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VType": 2
+          }
+        }
+      ],
+      "ground_truth_count": 3320,
+      "test_result_count": 3320,
+      "match_count": 3320,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me vans.",
+      "content": "db.t.find({ \"Detection.VType\": 3 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VType": 3
+          }
+        }
+      ],
+      "ground_truth_count": 26,
+      "test_result_count": 26,
+      "match_count": 26,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me motorcycles.",
+      "content": "db.t.find({ \"Detection.VType\": 4 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VType": 4
+          }
+        }
+      ],
+      "ground_truth_count": 3693,
+      "test_result_count": 3693,
+      "match_count": 3693,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

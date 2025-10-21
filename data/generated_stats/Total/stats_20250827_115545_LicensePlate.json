@@ -1,0 +1,276 @@
+{
+  "stats_for_each": {
+    "SKR3808S": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": \\\"SKR3808S\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate SKR3808S.\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 5
+                },
+                {
+                  "Detection.LicensePlate": "SKR3808S"
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 5,
+        "test_result_count": 5,
+        "match_count": 5,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SJE6408Z": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": \\\"SJE6408Z\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate SJE6408Z.\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 5
+                },
+                {
+                  "Detection.LicensePlate": "SJE6408Z"
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 4,
+        "match_count": 4,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SKN": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": { \\\"$gte\\\": \\\"SKN\\\", \\\"$lt\\\": \\\"SKO\\\" } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate starting with SKN.\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 5
+                },
+                {
+                  "Detection.LicensePlate": {
+                    "$gte": "SKN",
+                    "$lt": "SKO"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 5,
+        "test_result_count": 5,
+        "match_count": 5,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SDH": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SDH.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": { \\\"$gte\\\": \\\"SDH\\\", \\\"$lt\\\": \\\"SDF\\\" } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate starting with SDH.\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 5
+                },
+                {
+                  "Detection.LicensePlate": {
+                    "$gte": "SDH",
+                    "$lt": "SDF"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "80": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"Detection.DetectionType\\\": 5, \\\"Detection.Speed\\\": { \\\"$gt\\\": 80 } }, { \\\"Detection.LicensePlate\\\": 1, \\\"_id\\\": 0 })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"The license plates of all overspeeding vehicles exceeding 80 km/h are: {plates}.\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.Speed": {
+                "$gt": 80
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 1,
+        "test_result_count": 1,
+        "match_count": 1,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "75": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 75 km/h.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"Detection.DetectionType\\\": 5, \\\"Detection.Speed\\\": { \\\"$gt\\\": 75 } }, { \\\"Detection.LicensePlate\\\": 1, \\\"_id\\\": 0 })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"The license plates of all overspeeding vehicles exceeding 75 km/h are: {plates}.\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.Speed": {
+                "$gt": 75
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 4,
+        "match_count": 4,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.8333333333333334,
+      "percentage of 100percent accuracy": 0.8333333333333334,
+      "percentage of above 90percent accuracy": 0.8333333333333334
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SDH.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": { \\\"$gte\\\": \\\"SDH\\\", \\\"$lt\\\": \\\"SDF\\\" } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate starting with SDH.\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "Detection.LicensePlate": {
+                  "$gte": "SDH",
+                  "$lt": "SDF"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 4,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": \\\"SKR3808S\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate SKR3808S.\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "Detection.LicensePlate": "SKR3808S"
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 5,
+      "test_result_count": 5,
+      "match_count": 5,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": \\\"SJE6408Z\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate SJE6408Z.\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "Detection.LicensePlate": "SJE6408Z"
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 4,
+      "test_result_count": 4,
+      "match_count": 4,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 5 }, { \\\"Detection.LicensePlate\\\": { \\\"$gte\\\": \\\"SKN\\\", \\\"$lt\\\": \\\"SKO\\\" } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"There are {count} overspeeding vehicles with license plate starting with SKN.\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "Detection.LicensePlate": {
+                  "$gte": "SKN",
+                  "$lt": "SKO"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 5,
+      "test_result_count": 5,
+      "match_count": 5,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"Detection.DetectionType\\\": 5, \\\"Detection.Speed\\\": { \\\"$gt\\\": 80 } }, { \\\"Detection.LicensePlate\\\": 1, \\\"_id\\\": 0 })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    },\n    \"response_template\": \"The license plates of all overspeeding vehicles exceeding 80 km/h are: {plates}.\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.Speed": {
+              "$gt": 80
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 1,
+      "test_result_count": 1,
+      "match_count": 1,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

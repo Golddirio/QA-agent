@@ -1,0 +1,211 @@
+{
+  "vehicle": [
+    {
+      "original_feed_prompt": "Search for a blue motorcycle with a broken mirror.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VType": 4,
+            "Detection.VColor": 4
+          }
+        }
+      ],
+      "only in ground truth results": "{'686f842b82186751f8577e8c', '686f91ba82186751f857cf61', '686f842d82186751f8577e9a', '686f917a82186751f857cc9d', '686f9d3b82186751f857f5ca', '686f91b582186751f857cf2f', '686f8d1882186751f857a971', '686f841882186751f8577d75', '686f84e982186751f857834e', '686f93a582186751f857dae8'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show all buses with faded paint.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 2,
+            "Detection.VType": 2,
+            "Detection.VColor": -1
+          }
+        }
+      ],
+      "only in ground truth results": "{'686f8ac582186751f8579511', '686f93ce82186751f857dc70', '686f8a9682186751f857908e', '686f93a782186751f857daf1', '686f8aa782186751f857925e', '686f93c682186751f857dc24', '686f93e482186751f857dd04', '686f8aac82186751f85792cb', '686f93eb82186751f857dd44', '686f8abb82186751f857945e'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show cars with only one tyre.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755510817, 21), 'signature': {'hash': b'(\\x16\\xc5E\\x83\\xd5u\\xdeL5\\x99:\\x03\\xc0\\xa5\\xa9\\x15\\xad\\x04\\xcc', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510817, 21)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'686f8ab882186751f8579423', '686f918682186751f857cd1b', '686f858682186751f8578b2d', '686f91f682186751f857d187', '686f8aa882186751f8579273', '686f90e882186751f857c6b4', '686f9baa82186751f857e4de', '686f93e282186751f857dcf6', '686f83ed82186751f8577a67', '686f844082186751f8577faf'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show white cars with broken windshields.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755510822, 5), 'signature': {'hash': b'\\x8eWD\\x7f\\x13\\x05Sk\\xd2\\xcfl{\\x84\\xb5^5\\xf4\\xbb\\xe5\\x16', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510822, 5)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'686f9cfe82186751f857f375', '686f8b6482186751f8579b66', '686f849382186751f85780f4', '686f8ab282186751f857935a', '686f83db82186751f85778d6', '686f9bfa82186751f857e932', '686f8c5e82186751f857a288', '686f8cda82186751f857a718', '686f8b7e82186751f8579c4d', '686f9c8982186751f857eee3'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show yellow taxis with rooftop luggage.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VType": 6,
+            "Detection.VColor": 8
+          }
+        }
+      ],
+      "only in ground truth results": "{'686f9cac82186751f857f0cd', '686f8cef82186751f857a830', '686f8c8582186751f857a46f', '686f9d1282186751f857f48d', '686f8e3a82186751f857b2c3', '686f8f0d82186751f857ba67', '686f9d1282186751f857f493', '686f8cf082186751f857a836', '686f9de382186751f857fc22', '686f8e9d82186751f857b697'}",
+      "only in test results": "set()"
+    }
+  ],
+  "person": [
+    {
+      "original_feed_prompt": "Show a woman in a red dress crossing the road.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755510834, 1), 'signature': {'hash': b'n\\xda8^U\\xbd\\x1e\\x1e8\\xf0\\xd0\\xe7$\\xbf\\t\\xad\\x87S\\xeb\\x88', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510834, 1)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get a person carrying two grocery bags.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755510838, 2), 'signature': {'hash': b'IE\\x1e\\x11\\xe8pT\\xb4\\xf7\\x0e\\x05\\xd6\\xa3\\x88V\\xd99\\\\\\xb2\\x02', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510838, 2)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show a child on a bicycle.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755510841, 14), 'signature': {'hash': b'\\xf3}/87\\xd6\\x95G4}Z\\xb4\\x18\\xbd_K\\xa1B\\xd5\\x07', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510841, 14)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Look for people carrying a kid.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755510846, 9), 'signature': {'hash': b'a$\\x85\\x9d#\\xeb(\"\\xe3\\xc7\\x8d\\xfb\\xfb@\\x1d\\x1b\\x10\\x0e\\xdd\\xbf', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510846, 9)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Find a person wearing a blue raincoat, black pants waiting near a bus stop on 31st October 2024 from  8pm to 9pm.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 1,
+            "Timestamp": {
+              "$gte": "2024-10-31 20:00:00+05:30",
+              "$lte": "2024-10-31 21:00:00+05:30"
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    }
+  ],
+  "scene": [
+    {
+      "original_feed_prompt": "Find features with similar color and structure to yellow road markings.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755510860, 8), 'signature': {'hash': b'\\xb8h\\xc5\\xdc\\xf7\\x9c\\xadRPvk\\x81\\xce\\x9c\\xfb\\x16\"Q\\xf6\\x13', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510860, 8)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'686f8cbe82186751f857a61e', '686f9ce482186751f857f27b', '686f8f4882186751f857bc22', '686f9ce682186751f857f281', '686f8cbf82186751f857a620', '686f9d4c82186751f857f645', '686f9c0482186751f857e9b2', '686f8b8182186751f8579c55', '686f8ed982186751f857b84a', '686f8d2882186751f857a9ea'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for broken glass and vehicle parts on road.",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f83ec82186751f8577a4f"
+        },
+        {
+          "_id": "686f8bb482186751f8579d93"
+        },
+        {
+          "_id": "686f98df82186751f857e079"
+        },
+        {
+          "_id": "686f995e82186751f857e2d4"
+        },
+        {
+          "_id": "686f83ee82186751f8577a7f"
+        },
+        {
+          "_id": "686f8bbb82186751f8579dbc"
+        },
+        {
+          "_id": "686f98e082186751f857e080"
+        },
+        {
+          "_id": "686f996082186751f857e2db"
+        },
+        {
+          "_id": "686f83e882186751f8577a23"
+        },
+        {
+          "_id": "686f8bab82186751f8579d5b"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "{'686f9d1e82186751f857f4f9', '686f9bb982186751f857e5e8', '686f9cb882186751f857f130', '686f8ac282186751f85794eb', '686f9d8682186751f857f8be', '686f9bb982186751f857e5e7', '686f9d1e82186751f857f4f8', '686f9df182186751f857fc8f', '686f9df182186751f857fc90', '686f8ac282186751f85794ea'}",
+      "only in test results": "{'686f98e082186751f857e080', '686f8bab82186751f8579d5b', '686f8bb482186751f8579d93', '686f996082186751f857e2db', '686f98df82186751f857e079', '686f8bbb82186751f8579dbc', '686f995e82186751f857e2d4', '686f83e882186751f8577a23', '686f83ee82186751f8577a7f', '686f83ec82186751f8577a4f'}"
+    },
+    {
+      "original_feed_prompt": "Show scenes of rainy weather.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755510869, 13), 'signature': {'hash': b'\\x01\\xf5\\x83I.>\\xeb\\xf9\\xddq\\xfb\\xefi\\xd44\\xc1\\xbf\\xea\\xe6\\xce', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510869, 13)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'686f851582186751f8578560', '686f851582186751f857855b', '686f851582186751f857855a', '686f851582186751f857855f', '686f851582186751f8578559', '686f851582186751f857855c', '686f851582186751f857855d', '686f851582186751f8578561', '686f851582186751f857855e', '686f851582186751f8578558'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get records of crowds near an accident scene.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755510873, 6), 'signature': {'hash': b\"2v\\xa7n'\\xc6\\x1a^K\\x15\\xbbB\\xee*\\x99\\xee!\\xfa#\\x16\", 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510873, 6)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'686f859f82186751f8578c8d', '686f859f82186751f8578c90', '686f859f82186751f8578c8f', '686f859f82186751f8578c88', '686f859f82186751f8578c89', '686f859f82186751f8578c8c', '686f859f82186751f8578c8a', '686f859f82186751f8578c87', '686f859f82186751f8578c8b', '686f859f82186751f8578c8e'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for objects that resemble traffic signs.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755510877, 2), 'signature': {'hash': b'\\xa9\\x9ac\\xe8dF.\\x0bnm\\xbb{{\\x8bu\\xb7D\\x1e\\xb7\\xef', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755510877, 2)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'686f9dfc82186751f857fccd', '686f9d2e82186751f857f54a', '686f9c6182186751f857edaa', '686f9cc982186751f857f187', '686f9dff82186751f857fcdd', '686f9dfc82186751f857fccf', '686f9c6582186751f857edc4', '686f8c3482186751f857a14a', '686f9cc682186751f857f179', '686f8c3a82186751f857a168'}",
+      "only in test results": "set()"
+    }
+  ],
+  "Overall accuracy": {
+    "Total number of prompts": 15,
+    "Accuracy": 0.3333333333333333
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "violations_per_day_july_2025": [
+    {
+      "_id": "2025-07-10",
+      "count": 453
+    },
+    {
+      "_id": "2025-07-11",
+      "count": 1060
+    },
+    {
+      "_id": "2025-07-14",
+      "count": 331
+    }
+  ],
+  "avg_speed_per_camera_overspeeding": [
+    {
+      "_id": {
+        "VideoSourceId": 15,
+        "DetectionType": 5
+      },
+      "avgSpeed": 63.78080229226361
+    },
+    {
+      "_id": {
+        "VideoSourceId": 25,
+        "DetectionType": 5
+      },
+      "avgSpeed": 63.451388888888886
+    },
+    {
+      "_id": {
+        "VideoSourceId": 24,
+        "DetectionType": 5
+      },
+      "avgSpeed": 64.46428571428571
+    }
+  ],
+  "max_parking_duration_per_lot_ayer_rajah": [],
+  "vehicle_type_count_per_location": [
+    {
+      "_id": {
+        "LocationId": 7,
+        "VType": 4
+      },
+      "count": 2812
+    },
+    {
+      "_id": {
+        "LocationId": 2,
+        "VType": 2
+      },
+      "count": 51
+    },
+    {
+      "_id": {
+        "LocationId": 5,
+        "VType": 2
+      },
+      "count": 64
+    },
+    {
+      "_id": {
+        "LocationId": 7,
+        "VType": 0
+      },
+      "count": 2740
+    },
+    {
+      "_id": {
+        "LocationId": 3,
+        "VType": 5
+      },
+      "count": 687
+    },
+    {
+      "_id": {
+        "LocationId": 8,
+        "VType": 0
+      },
+      "count": 3082
+    },
+    {
+      "_id": {
+        "LocationId": 5,
+        "VType": 4
+      },
+      "count": 115
+    },
+    {
+      "_id": {
+        "LocationId": 8,
+        "VType": 1
+      },
+      "count": 439
+    },
+    {
+      "_id": {
+        "LocationId": 8,
+        "VType": 6
+      },
+      "count": 60
+    },
+    {
+      "_id": {
+        "LocationId": 3,
+        "VType": 6
+      },
+      "count": 574
+    },
+    {
+      "_id": {
+        "LocationId": 3,
+        "VType": 1
+      },
+      "count": 1499
+    },
+    {
+      "_id": {
+        "LocationId": 4,
+        "VType": 1
+      },
+      "count": 2102
+    },
+    {
+      "_id": {
+        "LocationId": 8,
+        "VType": 4
+      },
+      "count": 19
+    },
+    {
+      "_id": {
+        "LocationId": 3,
+        "VType": 4
+      },
+      "count": 147
+    },
+    {
+      "_id": {
+        "LocationId": 2,
+        "VType": 6
+      },
+      "count": 6
+    },
+    {
+      "_id": {
+        "LocationId": 2,
+        "VType": 1
+      },
+      "count": 253
+    },
+    {
+      "_id": {
+        "LocationId": 7,
+        "VType": 1
+      },
+      "count": 219
+    },
+    {
+      "_id": {
+        "LocationId": 7,
+        "VType": 6
+      },
+      "count": 118
+    },
+    {
+      "_id": {
+        "LocationId": 4,
+        "VType": 6
+      },
+      "count": 3056
+    },
+    {
+      "_id": {
+        "LocationId": 2,
+        "VType": 0
+      },
+      "count": 2159
+    },
+    {
+      "_id": {
+        "LocationId": 7,
+        "VType": 2
+      },
+      "count": 156
+    },
+    {
+      "_id": {
+        "LocationId": 4,
+        "VType": 4
+      },
+      "count": 556
+    },
+    {
+      "_id": {
+        "LocationId": 3,
+        "VType": 2
+      },
+      "count": 788
+    },
+    {
+      "_id": {
+        "LocationId": 4,
+        "VType": 2
+      },
+      "count": 1897
+    },
+    {
+      "_id": {
+        "LocationId": 3,
+        "VType": 0
+      },
+      "count": 4510
+    },
+    {
+      "_id": {
+        "LocationId": 5,
+        "VType": 0
+      },
+      "count": 7413
+    },
+    {
+      "_id": {
+        "LocationId": 2,
+        "VType": 4
+      },
+      "count": 6
+    },
+    {
+      "_id": {
+        "LocationId": 8,
+        "VType": 2
+      },
+      "count": 264
+    },
+    {
+      "_id": {
+        "LocationId": 4,
+        "VType": 0
+      },
+      "count": 32299
+    },
+    {
+      "_id": {
+        "LocationId": 5,
+        "VType": 1
+      },
+      "count": 119
+    }
+  ],
+  "red_car_violations_by_location": [
+    {
+      "_id": 4,
+      "count": 65
+    }
+  ],
+  "avg_speed_threshold_per_location_overspeeding": [
+    {
+      "_id": 4,
+      "avgSpeed": 63.748275862068965,
+      "avgThreshold": null
+    }
+  ],
+  "illegal_uturn_count_per_lane_direction": [],
+  "violation_count_by_vehicle_color": [
+    {
+      "_id": 4,
+      "count": 113
+    },
+    {
+      "_id": 3,
+      "count": 166
+    },
+    {
+      "_id": 11,
+      "count": 14
+    },
+    {
+      "_id": 9,
+      "count": 25
+    },
+    {
+      "_id": 5,
+      "count": 65
+    },
+    {
+      "_id": 6,
+      "count": 35
+    },
+    {
+      "_id": 2,
+      "count": 247
+    },
+    {
+      "_id": 1,
+      "count": 557
+    },
+    {
+      "_id": 8,
+      "count": 26
+    },
+    {
+      "_id": 0,
+      "count": 443
+    },
+    {
+      "_id": 7,
+      "count": 65
+    },
+    {
+      "_id": 13,
+      "count": 5
+    },
+    {
+      "_id": 12,
+      "count": 83
+    }
+  ],
+  "avg_illegal_parking_duration_per_day": [
+    {
+      "_id": "2025-07-10",
+      "avgDuration": 951.4285714285714
+    },
+    {
+      "_id": "2025-07-11",
+      "avgDuration": 970.5882352941177
+    }
+  ],
+  "unique_license_plates_overspeeding_jalan_bukit_merah": [
+    {
+      "uniquePlates": 52
+    }
+  ]
+}

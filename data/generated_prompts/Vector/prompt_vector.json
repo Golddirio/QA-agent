@@ -1,0 +1,19 @@
+{
+    "vehicle": [
+        "Get black taxi with license plate starting with \"SY\" near school areas.",
+        "Retrieve incident reports on bicycle accidents and people gathering.",
+        "Find a purple motorcycle in the rain.",
+        "Show motorcycles illegally parked at 10 pm on 12th Jan 2025 near traffic lights.",
+        "Show me individuals carrying backpacks and wearing sunglasses loitering near the entrance of the park last month.",
+        "Find a child riding a bicycle in the park yesterday."
+    ],
+    "person": [
+    ],
+    "scene": [
+        "Find features with similar color and structure to yellow road markings.",
+        "Search for broken glass and vehicle parts on road.",
+        "Show scenes of rainy weather.",
+        "Get records of crowds near an accident scene.",
+        "Search for objects that resemble traffic signs."
+    ]
+}

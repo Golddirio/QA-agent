@@ -1,0 +1,1243 @@
+{
+  "stats_for_each_color": {
+    "white": [
+      {
+        "original_feed_prompt": "Could you please display white vehicles?",
+        "content": "db.t.find({ \"Detection.VColor\": 0 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 0
+            }
+          }
+        ],
+        "ground_truth_count": 16507,
+        "test_result_count": 16507,
+        "match_count": 16507,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "I wanna see white cars, show me what you got.",
+        "content": "db.t.find({ \"Detection.VColor\": 0, \"Detection.VType\": 0 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 0,
+              "Detection.VType": 0
+            }
+          }
+        ],
+        "ground_truth_count": 16507,
+        "test_result_count": 13352,
+        "match_count": 13352,
+        "error": 0.19113103531834974,
+        "accuracy": 0.8088689646816503
+      },
+      {
+        "original_feed_prompt": "Present all pure white vehicles in the system.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+        "query_mongodb": null,
+        "ground_truth_count": 16507,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "plz show snow white vehicles",
+        "content": "db.t.find({ \"Detection.VColor\": 0 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 0
+            }
+          }
+        ],
+        "ground_truth_count": 16507,
+        "test_result_count": 16507,
+        "match_count": 16507,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "List all white vehicles currently detected.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+        "query_mongodb": null,
+        "ground_truth_count": 16507,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me any cream white vehicles, thanks!",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+        "query_mongodb": null,
+        "ground_truth_count": 16507,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "black": [
+      {
+        "original_feed_prompt": "Show black vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 1 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 1
+            }
+          }
+        ],
+        "ground_truth_count": 15871,
+        "test_result_count": 15871,
+        "match_count": 15871,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Can you pull up jet black vehicles for me?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+        "query_mongodb": null,
+        "ground_truth_count": 15871,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "I need to see all matte black vehicles available.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+        "query_mongodb": null,
+        "ground_truth_count": 15871,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "pls find black vehicles",
+        "content": "db.t.find({ \"Detection.VColor\": 1 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 1
+            }
+          }
+        ],
+        "ground_truth_count": 15871,
+        "test_result_count": 15871,
+        "match_count": 15871,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Display pitch black vehicles that are present.",
+        "content": "db.t.find({\n  \"Detection.DetectionType\": 0,\n  \"Detection.VColor\": 1\n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 1
+            }
+          }
+        ],
+        "ground_truth_count": 15871,
+        "test_result_count": 15314,
+        "match_count": 15314,
+        "error": 0.03509545712305462,
+        "accuracy": 0.9649045428769454
+      },
+      {
+        "original_feed_prompt": "Would you kindly present black vehicles in this feed?",
+        "content": "db.t.find({ \"Detection.VColor\": 1 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 1
+            }
+          }
+        ],
+        "ground_truth_count": 15871,
+        "test_result_count": 15871,
+        "match_count": 15871,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "gray": [
+      {
+        "original_feed_prompt": "Show gray vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 2 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 2
+            }
+          }
+        ],
+        "ground_truth_count": 11062,
+        "test_result_count": 11062,
+        "match_count": 11062,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Can I get a look at gray vehicles?",
+        "content": "db.t.find({ \"Detection.VColor\": 2 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 2
+            }
+          }
+        ],
+        "ground_truth_count": 11062,
+        "test_result_count": 11062,
+        "match_count": 11062,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Display all charcoal gray vehicles now.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 54)",
+        "query_mongodb": null,
+        "ground_truth_count": 11062,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "any light gray vehicles around?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+        "query_mongodb": null,
+        "ground_truth_count": 11062,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Please show me graphite vehicles, if any.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 5 (char 37)",
+        "query_mongodb": null,
+        "ground_truth_count": 11062,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "I'd like to see slate gray vehicles, thanks.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+        "query_mongodb": null,
+        "ground_truth_count": 11062,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "silver": [
+      {
+        "original_feed_prompt": "Show silver vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 3 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 3
+            }
+          }
+        ],
+        "ground_truth_count": 7884,
+        "test_result_count": 7884,
+        "match_count": 7884,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Could you present metallic silver vehicles?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+        "query_mongodb": null,
+        "ground_truth_count": 7884,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me silver vehicles pls.",
+        "content": "db.t.find({ \"Detection.VColor\": 3 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 3
+            }
+          }
+        ],
+        "ground_truth_count": 7884,
+        "test_result_count": 7884,
+        "match_count": 7884,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "List bright silver vehicles on camera.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 3 (char 4)",
+        "query_mongodb": null,
+        "ground_truth_count": 7884,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Display silver vehicles in the vicinity.",
+        "content": "db.t.find({ \"Detection.VColor\": 3 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 3
+            }
+          }
+        ],
+        "ground_truth_count": 7884,
+        "test_result_count": 7884,
+        "match_count": 7884,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "May I see silver vehicles currently visible?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 5 (char 37)",
+        "query_mongodb": null,
+        "ground_truth_count": 7884,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "blue": [
+      {
+        "original_feed_prompt": "Show blue vehicles.",
+        "content": "Connection error.",
+        "query_mongodb": null,
+        "ground_truth_count": 3345,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Hey, can you find navy blue vehicles?",
+        "content": "Connection error.",
+        "query_mongodb": null,
+        "ground_truth_count": 3345,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Display sky blue cars in the footage.",
+        "content": "db.t.find({\n  \"Detection.DetectionType\": 0,\n  \"Detection.VColor\": 4\n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 4
+            }
+          }
+        ],
+        "ground_truth_count": 3345,
+        "test_result_count": 3232,
+        "match_count": 3232,
+        "error": 0.033781763826606914,
+        "accuracy": 0.9662182361733931
+      },
+      {
+        "original_feed_prompt": "blu vehicles plz",
+        "content": "db.t.find({ \"Detection.VColor\": 4 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 4
+            }
+          }
+        ],
+        "ground_truth_count": 3345,
+        "test_result_count": 3345,
+        "match_count": 3345,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me all royal blue vehicles right now.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 3 (char 4)",
+        "query_mongodb": null,
+        "ground_truth_count": 3345,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Please provide a list of light blue vehicles detected.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 5 (char 37)",
+        "query_mongodb": null,
+        "ground_truth_count": 3345,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "red": [
+      {
+        "original_feed_prompt": "Show red vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 5 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 5
+            }
+          }
+        ],
+        "ground_truth_count": 688,
+        "test_result_count": 688,
+        "match_count": 688,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Please locate fire engine red vehicles.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 688,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "red vehicles pls show",
+        "content": "db.t.find({ \"Detection.VColor\": 5 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 5
+            }
+          }
+        ],
+        "ground_truth_count": 688,
+        "test_result_count": 688,
+        "match_count": 688,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me deep red vehicles captured by the cameras.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+        "query_mongodb": null,
+        "ground_truth_count": 688,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Display all scarlet vehicles available.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 688,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Can you list any red vehicles in the area?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 688,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "brown": [
+      {
+        "original_feed_prompt": "Show brown vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 6 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 6
+            }
+          }
+        ],
+        "ground_truth_count": 623,
+        "test_result_count": 623,
+        "match_count": 623,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "I'd like to see all chocolate brown vehicles.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+        "query_mongodb": null,
+        "ground_truth_count": 623,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "pls show brown vehicles",
+        "content": "db.t.find({ \"Detection.VColor\": 6 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 6
+            }
+          }
+        ],
+        "ground_truth_count": 623,
+        "test_result_count": 623,
+        "match_count": 623,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Display dark brown vehicles present in the footage.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 623,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me any light brown vehicles detected.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 58)",
+        "query_mongodb": null,
+        "ground_truth_count": 623,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Could you list coffee brown vehicles for me?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 623,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "green": [
+      {
+        "original_feed_prompt": "Show green vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 7 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 7
+            }
+          }
+        ],
+        "ground_truth_count": 3333,
+        "test_result_count": 3333,
+        "match_count": 3333,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Present forest green vehicles, please.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 3333,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "green vehicles show",
+        "content": "db.t.find({ \"Detection.VColor\": 7 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 7
+            }
+          }
+        ],
+        "ground_truth_count": 3333,
+        "test_result_count": 3333,
+        "match_count": 3333,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Can I see lime green vehicles on the feed?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 54)",
+        "query_mongodb": null,
+        "ground_truth_count": 3333,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Display olive green vehicles in the system.",
+        "content": "db.t.find({ \"Detection.VColor\": 7 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 7
+            }
+          }
+        ],
+        "ground_truth_count": 3333,
+        "test_result_count": 3333,
+        "match_count": 3333,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Please show any dark green vehicles currently visible.",
+        "content": "db.t.find({\n  \"Detection.DetectionType\": 0,\n  \"Detection.VColor\": 7\n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 7
+            }
+          }
+        ],
+        "ground_truth_count": 3333,
+        "test_result_count": 3268,
+        "match_count": 3268,
+        "error": 0.019501950195019546,
+        "accuracy": 0.9804980498049805
+      }
+    ],
+    "yellow": [
+      {
+        "original_feed_prompt": "Show yellow vehicles.",
+        "content": "db.t.find({\n  \"Detection.VColor\": 8\n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "ground_truth_count": 1748,
+        "test_result_count": 1748,
+        "match_count": 1748,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Can you list canary yellow vehicles, thanks?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 58)",
+        "query_mongodb": null,
+        "ground_truth_count": 1748,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me yellow vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 8 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "ground_truth_count": 1748,
+        "test_result_count": 1748,
+        "match_count": 1748,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Display lemon yellow vehicles on the screen.",
+        "content": "db.t.find({ \"Detection.VColor\": 8 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "ground_truth_count": 1748,
+        "test_result_count": 1748,
+        "match_count": 1748,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "I wanna see bright yellow vehicles, show them.",
+        "content": "db.t.find({ \"Detection.VColor\": 8 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "ground_truth_count": 1748,
+        "test_result_count": 1748,
+        "match_count": 1748,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Please present yellow vehicles if available.",
+        "content": "db.t.find({ \"Detection.VColor\": 8 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "ground_truth_count": 1748,
+        "test_result_count": 1748,
+        "match_count": 1748,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "orange": [
+      {
+        "original_feed_prompt": "Show orange vehicles.",
+        "content": "db.t.find({\n  \"Detection.VColor\": 9\n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 9
+            }
+          }
+        ],
+        "ground_truth_count": 164,
+        "test_result_count": 164,
+        "match_count": 164,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Could you display burnt orange vehicles for me?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+        "query_mongodb": null,
+        "ground_truth_count": 164,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "organge vehicles list plz",
+        "content": "db.t.find({ \"Detection.VColor\": 9 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 9
+            }
+          }
+        ],
+        "ground_truth_count": 164,
+        "test_result_count": 164,
+        "match_count": 164,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show all bright orange vehicles you find.",
+        "content": "db.t.find({ \"Detection.VColor\": 9 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 9
+            }
+          }
+        ],
+        "ground_truth_count": 164,
+        "test_result_count": 164,
+        "match_count": 164,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Display pumpkin orange vehicles in the vicinity.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 164,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "May I see tangerine vehicles?",
+        "content": "db.t.find({\"Detection.VColor\": 8})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "ground_truth_count": 164,
+        "test_result_count": 1748,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "beige": [
+      {
+        "original_feed_prompt": "Show beige vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 10 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 10
+            }
+          }
+        ],
+        "ground_truth_count": 107,
+        "test_result_count": 107,
+        "match_count": 107,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Can you get beige vehicles on the screen?",
+        "content": "db.t.find({ \"Detection.VColor\": 10 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 10
+            }
+          }
+        ],
+        "ground_truth_count": 107,
+        "test_result_count": 107,
+        "match_count": 107,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "pls show beige vehicles",
+        "content": "db.t.find({ \"Detection.VColor\": 10 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 10
+            }
+          }
+        ],
+        "ground_truth_count": 107,
+        "test_result_count": 107,
+        "match_count": 107,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Display cream beige vehicles, thanks.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 59)",
+        "query_mongodb": null,
+        "ground_truth_count": 107,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me light beige vehicles now.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 107,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Present beige vehicles if any are available.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 59)",
+        "query_mongodb": null,
+        "ground_truth_count": 107,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "gold": [
+      {
+        "original_feed_prompt": "Show gold vehicles.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 63)",
+        "query_mongodb": null,
+        "ground_truth_count": 840,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Display metallic gold vehicles, please.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 59)",
+        "query_mongodb": null,
+        "ground_truth_count": 840,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me golden vehicles now.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 840,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "gold vehicles pls",
+        "content": "db.t.find({ \"Detection.VColor\": 11 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 11
+            }
+          }
+        ],
+        "ground_truth_count": 840,
+        "test_result_count": 840,
+        "match_count": 840,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Could you find rose gold vehicles?",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 59)",
+        "query_mongodb": null,
+        "ground_truth_count": 840,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Present any shiny gold vehicles in the camera's view.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 840,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "maroon": [
+      {
+        "original_feed_prompt": "Show maroon vehicles.",
+        "content": "db.t.find({ \"Detection.VColor\": 12 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 12
+            }
+          }
+        ],
+        "ground_truth_count": 3443,
+        "test_result_count": 3443,
+        "match_count": 3443,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Find maroon vehicles and display them.",
+        "content": "db.t.find({ \"Detection.VColor\": 12 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 12
+            }
+          }
+        ],
+        "ground_truth_count": 3443,
+        "test_result_count": 3443,
+        "match_count": 3443,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show deep maroon vehicles now.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 59)",
+        "query_mongodb": null,
+        "ground_truth_count": 3443,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "maroon vehicles pls show",
+        "content": "db.t.find({ \"Detection.VColor\": 12 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 12
+            }
+          }
+        ],
+        "ground_truth_count": 3443,
+        "test_result_count": 3443,
+        "match_count": 3443,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Display maroon vehicles captured.",
+        "content": "db.t.find({ \"Detection.VColor\": 12 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 12
+            }
+          }
+        ],
+        "ground_truth_count": 3443,
+        "test_result_count": 3443,
+        "match_count": 3443,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Can you list dark maroon vehicles currently visible?",
+        "content": "db.t.find({\n  \"Detection.DetectionType\": 0,\n  \"Detection.VColor\": 12\n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 12
+            }
+          }
+        ],
+        "ground_truth_count": 3443,
+        "test_result_count": 3360,
+        "match_count": 3360,
+        "error": 0.02410688353180368,
+        "accuracy": 0.9758931164681963
+      }
+    ],
+    "purple": [
+      {
+        "original_feed_prompt": "Show purple vehicles.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 5 (char 37)",
+        "query_mongodb": null,
+        "ground_truth_count": 2691,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Display violet vehicles please.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 59)",
+        "query_mongodb": null,
+        "ground_truth_count": 2691,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show me deep purple vehicles in the footage.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 2691,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "purple vehicles list",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 34 (char 35)",
+        "query_mongodb": null,
+        "ground_truth_count": 2691,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Please present purple vehicles.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 32 (char 59)",
+        "query_mongodb": null,
+        "ground_truth_count": 2691,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "I'd like to see royal purple vehicles on the feed.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 2691,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "pink": [
+      {
+        "original_feed_prompt": "Show pink vehicles.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 5 (char 37)",
+        "query_mongodb": null,
+        "ground_truth_count": 1748,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Can you display hot pink vehicles?",
+        "content": "db.t.find({ \"Detection.VColor\": 14 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 14
+            }
+          }
+        ],
+        "ground_truth_count": 1748,
+        "test_result_count": 1748,
+        "match_count": 1748,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me light pink vehicles detected.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 2 column 32 (char 33)",
+        "query_mongodb": null,
+        "ground_truth_count": 1748,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "pink vehicles pls",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 5 (char 37)",
+        "query_mongodb": null,
+        "ground_truth_count": 1748,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Display any baby pink vehicles.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 5 (char 37)",
+        "query_mongodb": null,
+        "ground_truth_count": 1748,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Please list rose pink vehicles currently in view.",
+        "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 23 (char 82)",
+        "query_mongodb": null,
+        "ground_truth_count": 1748,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "unclassified": [],
+    "Overall model": {
+      "average accuracy": 0.44107092122227964,
+      "percentage of 100percent accuracy": 0.3888888888888889,
+      "percentage of above 90percent accuracy": 0.43333333333333335
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Present all pure white vehicles in the system.",
+      "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+      "query_mongodb": null,
+      "ground_truth_count": 16507,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "List all white vehicles currently detected.",
+      "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 4 column 5 (char 62)",
+      "query_mongodb": null,
+      "ground_truth_count": 16507,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me any cream white vehicles, thanks!",
+      "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+      "query_mongodb": null,
+      "ground_truth_count": 16507,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Can you pull up jet black vehicles for me?",
+      "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+      "query_mongodb": null,
+      "ground_truth_count": 15871,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "I need to see all matte black vehicles available.",
+      "content": "Invalid JSON in query: Expecting property name enclosed in double quotes: line 3 column 24 (char 50)",
+      "query_mongodb": null,
+      "ground_truth_count": 15871,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

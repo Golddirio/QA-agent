@@ -1,0 +1,391 @@
+{
+  "stats_for_each": {
+    "2025-07-10": [
+      {
+        "original_feed_prompt": "Show me all detections on 10th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T00:00:00Z\"), \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-10 00:00:00+00:00",
+                "$lt": "2025-07-11 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 31378,
+        "test_result_count": 31378,
+        "match_count": 31378,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me all detections before 11th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$lt": "2025-07-11 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 31378,
+        "test_result_count": 31378,
+        "match_count": 31378,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "2025-07-11": [
+      {
+        "original_feed_prompt": "Show me all detections on 11th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-11T00:00:00Z\"), \"$lt\": ISODate(\"2025-07-12T00:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-11 00:00:00+00:00",
+                "$lt": "2025-07-12 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 41832,
+        "test_result_count": 41832,
+        "match_count": 41832,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "2025-07-14": [
+      {
+        "original_feed_prompt": "Show me all detections on 14th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-14T00:00:00Z\"), \"$lt\": ISODate(\"2025-07-15T00:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-14 00:00:00+00:00",
+                "$lt": "2025-07-15 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 16769,
+        "test_result_count": 16769,
+        "match_count": 16769,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me all detections after 13th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gt\": ISODate(\"2025-07-13T00:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gt": "2025-07-13 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 16769,
+        "test_result_count": 16769,
+        "match_count": 16769,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me all detections 2 days ago from today.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-14T00:00:00Z\"), \"$lt\": ISODate(\"2025-07-16T00:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-14 00:00:00+00:00",
+                "$lt": "2025-07-16 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 16769,
+        "test_result_count": 16769,
+        "match_count": 16769,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "2025-07-09": [
+      {
+        "original_feed_prompt": "Show me all detections in the past week.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-09T00:00:00Z\"), \"$lte\": ISODate(\"2025-07-16T23:59:59Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-09 00:00:00+00:00",
+                "$lte": "2025-07-16 23:59:59+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 89979,
+        "test_result_count": 89979,
+        "match_count": 89979,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "morning": [
+      {
+        "original_feed_prompt": "Show me all detections in the morning of 10th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T00:00:00Z\"), \"$lt\": ISODate(\"2025-07-10T12:00:00Z\") } } )",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-10 00:00:00+00:00",
+                "$lt": "2025-07-10 12:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 31378,
+        "test_result_count": 31378,
+        "match_count": 31378,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "afternoon": [
+      {
+        "original_feed_prompt": "Show me all detections in the afternoon of 10th July 2025",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T12:00:00Z\"), \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } } )",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-10 12:00:00+00:00",
+                "$lt": "2025-07-11 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "evening": [
+      {
+        "original_feed_prompt": "Show me all detections in the evening of 10th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T18:00:00Z\"), \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-10 18:00:00+00:00",
+                "$lt": "2025-07-11 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "night": [
+      {
+        "original_feed_prompt": "Show me all detections at night of 10th July 2025.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T18:00:00Z\"), \"$lt\": ISODate(\"2025-07-11T06:00:00Z\") } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-10 18:00:00+00:00",
+                "$lt": "2025-07-11 06:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 26756,
+        "test_result_count": 26756,
+        "match_count": 26756,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "2 periods": [
+      {
+        "original_feed_prompt": "Show me all detections on 10th or 14th July this year.",
+        "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T00:00:00Z\"), \"$lt\": ISODate(\"2025-07-15T00:00:00Z\") } } )",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-10 00:00:00+00:00",
+                "$lt": "2025-07-15 00:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 48147,
+        "test_result_count": 89979,
+        "match_count": 48147,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "daytime": [
+      {
+        "original_feed_prompt": "Show me all detections during daytime on 10th July 2025",
+        "content": "db.t.find({ \n  \"Timestamp\": { \n    \"$gte\": ISODate(\"2025-07-10T06:00:00Z\"), \n    \"$lt\": ISODate(\"2025-07-10T18:00:00Z\") \n  } \n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-07-10 06:00:00+00:00",
+                "$lt": "2025-07-10 18:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 31378,
+        "test_result_count": 31378,
+        "match_count": 31378,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "daytime quarter": [
+      {
+        "original_feed_prompt": "Show me all detections during daytime in the last quarter.",
+        "content": "db.t.find({ \n  \"Timestamp\": { \n    \"$gte\": ISODate(\"2025-04-01T06:00:00Z\"), \n    \"$lt\": ISODate(\"2025-07-01T18:00:00Z\") \n  } \n})",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-04-01 06:00:00+00:00",
+                "$lt": "2025-07-01 18:00:00+00:00"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.7857142857142857,
+      "percentage of 100percent accuracy": 0.7857142857142857,
+      "percentage of above 90percent accuracy": 0.7857142857142857
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me all detections in the afternoon of 10th July 2025",
+      "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T12:00:00Z\"), \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } } )",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-10 12:00:00+00:00",
+              "$lt": "2025-07-11 00:00:00+00:00"
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections in the evening of 10th July 2025.",
+      "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T18:00:00Z\"), \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-10 18:00:00+00:00",
+              "$lt": "2025-07-11 00:00:00+00:00"
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections during daytime in the last quarter.",
+      "content": "db.t.find({ \n  \"Timestamp\": { \n    \"$gte\": ISODate(\"2025-04-01T06:00:00Z\"), \n    \"$lt\": ISODate(\"2025-07-01T18:00:00Z\") \n  } \n})",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-04-01 06:00:00+00:00",
+              "$lt": "2025-07-01 18:00:00+00:00"
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections on 10th July 2025.",
+      "content": "db.t.find({ \"Timestamp\": { \"$gte\": ISODate(\"2025-07-10T00:00:00Z\"), \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2025-07-10 00:00:00+00:00",
+              "$lt": "2025-07-11 00:00:00+00:00"
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 31378,
+      "test_result_count": 31378,
+      "match_count": 31378,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections before 11th July 2025.",
+      "content": "db.t.find({ \"Timestamp\": { \"$lt\": ISODate(\"2025-07-11T00:00:00Z\") } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$lt": "2025-07-11 00:00:00+00:00"
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 31378,
+      "test_result_count": 31378,
+      "match_count": 31378,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

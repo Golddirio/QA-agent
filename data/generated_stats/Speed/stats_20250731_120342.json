@@ -1,0 +1,211 @@
+{
+  "stats_for_each": {
+    "50": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 40 to 50 km/h.",
+        "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 40, \"$lte\": 50 } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.Speed": {
+                "$gte": 40,
+                "$lte": 50
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 96,
+        "test_result_count": 96,
+        "match_count": 96,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "60": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 50 to 60 km/h.",
+        "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 50, \"$lte\": 60 } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.Speed": {
+                "$gte": 50,
+                "$lte": 60
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 502,
+        "test_result_count": 502,
+        "match_count": 502,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "70": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 60 to 70 km/h.",
+        "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 60, \"$lte\": 70 } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.Speed": {
+                "$gte": 60,
+                "$lte": 70
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 984,
+        "test_result_count": 984,
+        "match_count": 984,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "80": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 70 to 80 km/h.",
+        "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 70, \"$lte\": 80 } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.Speed": {
+                "$gte": 70,
+                "$lte": 80
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 287,
+        "test_result_count": 287,
+        "match_count": 287,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "90": [
+      {
+        "original_feed_prompt": "Show me all vehicles with speed from 80 to 90 km/h.",
+        "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 80, \"$lte\": 90 } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.Speed": {
+                "$gte": 80,
+                "$lte": 90
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 26,
+        "test_result_count": 26,
+        "match_count": 26,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 1.0,
+      "percentage of 100percent accuracy": 1.0,
+      "percentage of above 90percent accuracy": 1.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 40 to 50 km/h.",
+      "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 40, \"$lte\": 50 } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Speed": {
+              "$gte": 40,
+              "$lte": 50
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 96,
+      "test_result_count": 96,
+      "match_count": 96,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 50 to 60 km/h.",
+      "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 50, \"$lte\": 60 } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Speed": {
+              "$gte": 50,
+              "$lte": 60
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 502,
+      "test_result_count": 502,
+      "match_count": 502,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 60 to 70 km/h.",
+      "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 60, \"$lte\": 70 } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Speed": {
+              "$gte": 60,
+              "$lte": 70
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 984,
+      "test_result_count": 984,
+      "match_count": 984,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 70 to 80 km/h.",
+      "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 70, \"$lte\": 80 } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Speed": {
+              "$gte": 70,
+              "$lte": 80
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 287,
+      "test_result_count": 287,
+      "match_count": 287,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all vehicles with speed from 80 to 90 km/h.",
+      "content": "db.t.find({ \"Detection.Speed\": { \"$gte\": 80, \"$lte\": 90 } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Speed": {
+              "$gte": 80,
+              "$lte": 90
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 26,
+      "test_result_count": 26,
+      "match_count": 26,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

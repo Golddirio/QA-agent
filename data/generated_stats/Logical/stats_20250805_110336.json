@@ -1,0 +1,227 @@
+{
+  "stats_for_each": {
+    "and": [
+      {
+        "original_feed_prompt": "Find all overspeeding where the vehicle is a red car and the speed exceeds 50 km/h.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.VColor\": 5, \"Detection.Speed\": { \"$gt\": 50 } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.VColor": 5,
+              "Detection.Speed": {
+                "$gt": 50
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 65,
+        "test_result_count": 65,
+        "match_count": 65,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "and or": [
+      {
+        "original_feed_prompt": "Find all violations that either involved a white or black vehicle.",
+        "content": "db.t.find({ \"Detection.DetectionType\": { \"$in\": [4,5,7,8,10] }, \"Detection.VColor\": { \"$in\": [0,1] } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": {
+                "$in": [
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 1000,
+        "test_result_count": 1000,
+        "match_count": 1000,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "not": [
+      {
+        "original_feed_prompt": "Find illegal parking events where the vehicle is not a truck.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 4, \"Detection.VType\": { \"$ne\": 1 } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 4,
+              "Detection.VType": {
+                "$ne": 1
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 34,
+        "test_result_count": 34,
+        "match_count": 34,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "and or not": [
+      {
+        "original_feed_prompt": "Find events at Ayalon highway where either the detection type is overspeeding or illegal parking, and the vehicle color is not gray.",
+        "content": "db.t.find({ \"$and\": [ { \"LocationId\": 3 }, { \"$or\": [ { \"Detection.DetectionType\": 5 }, { \"Detection.DetectionType\": 4 } ] }, { \"Detection.VColor\": { \"$ne\": 2 } } ] })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "LocationId": 3
+                },
+                {
+                  "$or": [
+                    {
+                      "Detection.DetectionType": 5
+                    },
+                    {
+                      "Detection.DetectionType": 4
+                    }
+                  ]
+                },
+                {
+                  "Detection.VColor": {
+                    "$ne": 2
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 33,
+        "test_result_count": 33,
+        "match_count": 33,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 1.0,
+      "percentage of 100percent accuracy": 1.0,
+      "percentage of above 90percent accuracy": 1.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Find all overspeeding where the vehicle is a red car and the speed exceeds 50 km/h.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.VColor\": 5, \"Detection.Speed\": { \"$gt\": 50 } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.VColor": 5,
+            "Detection.Speed": {
+              "$gt": 50
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 65,
+      "test_result_count": 65,
+      "match_count": 65,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Find all violations that either involved a white or black vehicle.",
+      "content": "db.t.find({ \"Detection.DetectionType\": { \"$in\": [4,5,7,8,10] }, \"Detection.VColor\": { \"$in\": [0,1] } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VColor": {
+              "$in": [
+                0,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 1000,
+      "test_result_count": 1000,
+      "match_count": 1000,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Find illegal parking events where the vehicle is not a truck.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 4, \"Detection.VType\": { \"$ne\": 1 } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4,
+            "Detection.VType": {
+              "$ne": 1
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 34,
+      "test_result_count": 34,
+      "match_count": 34,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Find events at Ayalon highway where either the detection type is overspeeding or illegal parking, and the vehicle color is not gray.",
+      "content": "db.t.find({ \"$and\": [ { \"LocationId\": 3 }, { \"$or\": [ { \"Detection.DetectionType\": 5 }, { \"Detection.DetectionType\": 4 } ] }, { \"Detection.VColor\": { \"$ne\": 2 } } ] })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "LocationId": 3
+              },
+              {
+                "$or": [
+                  {
+                    "Detection.DetectionType": 5
+                  },
+                  {
+                    "Detection.DetectionType": 4
+                  }
+                ]
+              },
+              {
+                "Detection.VColor": {
+                  "$ne": 2
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 33,
+      "test_result_count": 33,
+      "match_count": 33,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

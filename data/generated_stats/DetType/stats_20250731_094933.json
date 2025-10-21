@@ -1,0 +1,157 @@
+{
+  "stats_for_each": {
+    "Normal": [
+      {
+        "original_feed_prompt": "Show me normal events.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 0 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0
+            }
+          }
+        ],
+        "ground_truth_count": 68210,
+        "test_result_count": 68210,
+        "match_count": 68210,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Person": [
+      {
+        "original_feed_prompt": "Show me persons.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 1 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 1
+            }
+          }
+        ],
+        "ground_truth_count": 5142,
+        "test_result_count": 5142,
+        "match_count": 5142,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Text": [
+      {
+        "original_feed_prompt": "Show me texts.",
+        "content": "db.t.find({ \"Detection.Text\": { \"$exists\": true, \"$ne\": null } })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.Text": {
+                "$exists": true,
+                "$ne": null
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 12637,
+        "test_result_count": 23808,
+        "match_count": 12637,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "IllegalParking": [],
+    "Overspeeding": [
+      {
+        "original_feed_prompt": "Show me overspeedings.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5
+            }
+          }
+        ],
+        "ground_truth_count": 1740,
+        "test_result_count": 1740,
+        "match_count": 1740,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "BeatingRedLight": [],
+    "StoppedOnRoad": [],
+    "IllegalUTurn": [],
+    "Overall model": {
+      "average accuracy": 1.0,
+      "percentage of 100percent accuracy": 1.0,
+      "percentage of above 90percent accuracy": 1.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me normal events.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 0 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0
+          }
+        }
+      ],
+      "ground_truth_count": 68210,
+      "test_result_count": 68210,
+      "match_count": 68210,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me persons.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 1 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 1
+          }
+        }
+      ],
+      "ground_truth_count": 5142,
+      "test_result_count": 5142,
+      "match_count": 5142,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me texts.",
+      "content": "db.t.find({ \"Detection.Text\": { \"$exists\": true, \"$ne\": null } })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.Text": {
+              "$exists": true,
+              "$ne": null
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 12637,
+      "test_result_count": 23808,
+      "match_count": 12637,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeedings.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5
+          }
+        }
+      ],
+      "ground_truth_count": 1740,
+      "test_result_count": 1740,
+      "match_count": 1740,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "violations_per_day_july_2025": [
+    "Count the number of violations per day in July 2025."
+  ],
+  "avg_speed_per_camera_overspeeding": [
+    "What is the average speed of overspeeding vehicles per camera source?"
+  ],
+  "max_parking_duration_per_lot_ayer_rajah": [
+    "Get the maximum parking duration for each parking lot number at Ayer Rajah."
+  ],
+  "vehicle_type_count_per_location": [
+    "How many vehicles of each type were detected on each location?"
+  ],
+  "red_car_violations_by_location": [
+    "Find the total number of red cars involved in violations grouped by location."
+  ],
+  "avg_speed_threshold_per_location_overspeeding": [
+    "Get the average speed and speed threshold for overspeeding events per location."
+  ],
+  "illegal_uturn_count_per_lane_direction": [
+    "Count how many illegal U-turns were detected per lane direction."
+  ],
+  "violation_count_by_vehicle_color": [
+    "Group all violations by vehicle color and count the number of events in each color group."
+  ],
+  "avg_illegal_parking_duration_per_day": [
+    "Get the average duration of illegal parking events per day."
+  ],
+  "unique_license_plates_overspeeding_jalan_bukit_merah": [
+    "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "1000": ["Show me illegal parking between 900 to 1000 seconds.",
+"Show me illegal parking shorter than or equal to 1000 seconds"],
+  "1100": ["Show me illegal parking between 1000 to 1100 seconds."],
+  "1200": ["Show me illegal parking between 1100 to 1200 seconds."]
+}

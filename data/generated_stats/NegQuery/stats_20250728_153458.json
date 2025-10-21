@@ -1,0 +1,50 @@
+{
+  "negative query": [
+    {
+      "original_query": "Show me all detections of transparent motorcycles at Orchard Road last week.",
+      "final_content": "{\"warning\": \"Invalid query: Unsupported vehicle color 'transparent' and location 'Orchard Road' not found in LocationId enum.\"}",
+      "query_mongodb": null,
+      "results": null
+    },
+    {
+      "original_query": "List any incidents involving a spaceship running a red light on Ayer Rajah on July 30, 2035.",
+      "final_content": "{\"warning\": \"Invalid query: Unsupported vehicle types (e.g., 'spaceship') and future dates (e.g., '2035')\"}",
+      "query_mongodb": null,
+      "results": null
+    },
+    {
+      "original_query": "Find all cases where a car was both illegally parked and overspeeding at the same time on Tuas Expressway.",
+      "final_content": "{\"warning\": \"Invalid query: Contradictory logic (e.g., 'parked while speeding')\"}",
+      "query_mongodb": null,
+      "results": null
+    },
+    {
+      "original_query": "Were there any reports of a pink hovercraft on Admiralty Road this morning?",
+      "final_content": "{\"warning\": \"Invalid query: Unsupported vehicle types (e.g., 'hovercraft')\"}",
+      "query_mongodb": null,
+      "results": null
+    },
+    {
+      "original_query": "Search for any illegal U-turns made by invisible vehicles at Wyoming Townsquare.",
+      "final_content": "{\"warning\": \"Invalid query: Unsupported vehicle color 'invisible'.\"}",
+      "query_mongodb": null,
+      "results": null
+    },
+    {
+      "original_query": "Show records of unicorn carts stopped on road at Marina Bay last month.",
+      "final_content": "{\"warning\": \"Invalid query: Unsupported vehicle types (e.g., 'unicorn carts')\"}",
+      "query_mongodb": null,
+      "results": null
+    },
+    {
+      "original_query": "Retrieve any reports where a vehicle exited Tuas Expressway before it was detected entering.",
+      "final_content": "{\"warning\": \"Invalid query: Impossible conditions (e.g., 'exited before entering')\"}",
+      "query_mongodb": null,
+      "results": null
+    }
+  ]
+}
+- Unsupported vehicle types (e.g., "spaceship"), colors (e.g., "invisible"), or locations.
+   - Future dates (e.g., "2035").
+   - Contradictory logic (e.g., "parked while speeding").
+   - Impossible conditions (e.g., "exited before entering").

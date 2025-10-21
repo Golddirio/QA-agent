@@ -1,0 +1,23 @@
+product:
+  copilot_name: CyRoad Copilot
+  violation_name: Road Safety Violations
+  violation_page_key: road-safety-violations
+  default_unit_speed: km/h
+  aliases:
+    truck: 
+      - light goods vehicles (LGV)
+      - heavy goods vehicles (HGV)
+      - very heavy goods vehicles (VHGV)
+    bus: 
+      - minibuses
+      - private buses
+      - public buses
+    car: 
+      - sedans
+      - sport utility vehicles (SUV)
+
+backend_simulator:
+  datetime: <|CURRENT_DATETIME|>
+  database_search_tool_name: <|DATABASE_SEARCH_TOOL_NAME|>
+  database_analysis_tool_name: <|DATABASE_ANALYSIS_TOOL_NAME|>
+

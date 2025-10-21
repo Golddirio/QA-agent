@@ -1,0 +1,452 @@
+{
+  "1": [
+    {
+      "original_query": "Search for Illegal Parkings on 5th Feb 2025 from 10 am to 8 pm",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4,
+            "Timestamp": {
+              "$gte": "2025-02-05 10:00:00+05:30",
+              "$lte": "2025-02-05 20:00:00+05:30"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "2": [
+    {
+      "original_query": "Find overspeeding incidents from 6th Jan 2024 to 24th Nov 2024.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Timestamp": {
+              "$gte": "2024-01-06 00:00:00+05:30",
+              "$lte": "2024-11-24 23:59:59+05:30"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "3": [
+    {
+      "original_query": "Look for vehicles that beat the red light on 15th March 2024 between 2 pm and 6 pm.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2024-03-15 14:00:00+05:30",
+              "$lte": "2024-03-15 18:00:00+05:30"
+            },
+            "Detection.DetectionType": 7,
+            "Detection.VType": {
+              "$in": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "4": [
+    {
+      "original_query": "Retrieve cases of vehicles stopped on the road on 10th July 20a23 from 8 am to 5 pm.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Timestamp": {
+              "$gte": "2023-07-10 08:00:00+05:30",
+              "$lte": "2023-07-10 17:00:00+05:30"
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                8
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "6": [
+    {
+      "original_query": "Show red cars.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "LocationId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection": {
+              "DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "VColor": 5,
+              "VType": 0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "11": [
+    {
+      "original_query": "Search for illegal parking incidents for a black SUV with license plate ABC1234.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": 1,
+            "LocationId": 1,
+            "Detection.DetectionType": 4,
+            "Detection.VColor": 1,
+            "Detection.VType": 0,
+            "Detection.LicensePlate": {
+              "$regex": "ABC1234",
+              "$options": "i"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "12": [
+    {
+      "original_query": "Find gray bicycles and black trucks involved in illegal parking.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "LocationId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                4
+              ]
+            },
+            "Detection.VColor": {
+              "$in": [
+                2
+              ]
+            },
+            "Detection.VType": {
+              "$in": [
+                5
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "Gray bicycles and black trucks involved in illegal parking",
+      "results": []
+    }
+  ],
+  "15": [
+    {
+      "original_query": "Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "LocationId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                5
+              ]
+            },
+            "Detection.VType": 4,
+            "Detection.Speed.value": {
+              "$gte": 90,
+              "$lte": 100
+            },
+            "Detection.Speed.unit": "km/h",
+            "Timestamp": {
+              "$gte": "2024-10-11 00:00:00+05:30",
+              "$lte": "2024-10-11 23:59:59+05:30"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "17": [
+    {
+      "original_query": "Get me records of vehicles illegally parked on the road yesterday for more than 5 hours.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4,
+            "Timestamp": {
+              "$gte": "2025-08-27 00:00:00+05:30",
+              "$lte": "2025-08-27 23:59:59+05:30"
+            },
+            "Detection.Duration": {
+              "$gt": "00:05:00"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": []
+    }
+  ],
+  "18": [
+    {
+      "original_query": "Show me individuals carrying backpacks and wearing sunglasses loitering near the entrance of the park last month.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].LocationId\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].LocationId\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1756367909, 5), 'signature': {'hash': b'\\xe7\\x80\\x18\\x82\\xd4\\xf5\\xd9\\xc7,_0\\xadD*\\x0c\\x0e\\x8e\\x08\\xcc\\xfa', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756367909, 5)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    }
+  ],
+  "22": [
+    {
+      "original_query": "Show scenes of rainy weather.",
+      "final_content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1756367910, 29), 'signature': {'hash': b'i\\x17\\xd2\\x8f,\\x90\\xd9]\\xf9\\x14\\xc0\\xc2@\\xedr&\\xc9\\xce\\x0c1', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756367910, 29)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    }
+  ],
+  "33": [
+    {
+      "original_query": "Identify cases of illegal parking and overspeeding for trucks at a busy intersection from 12pm to 3pm today.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "LocationId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Timestamp": {
+              "$gte": "2025-08-28 12:00:00+05:30",
+              "$lte": "2025-08-28 15:00:00+05:30"
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5
+              ]
+            },
+            "Detection.VType": 1
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "busy intersection",
+      "results": []
+    }
+  ],
+  "34": [
+    {
+      "original_query": "Find the total number of red cars involved in violations grouped by location.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VType": 0,
+            "Detection.VColor": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "totalRedCars": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "vector type": null,
+      "vector caption": null,
+      "results": [
+        {
+          "_id": 4
+        }
+      ]
+    }
+  ],
+  "35": [
+    {
+      "original_query": "Count the number of violations per day in July 2025.",
+      "final_content": "'Timestamp'",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    }
+  ],
+  "36": [
+    {
+      "original_query": "Get the average speed and speed threshold for overspeeding events per location.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "avgSpeed": {
+              "$avg": "$Detection.Speed"
+            },
+            "avgSpeedThreshold": {
+              "$avg": "$Detection.SpeedThreshold"
+            }
+          }
+        }
+      ],
+      "vector type": null,
+      "vector caption": null,
+      "results": [
+        {
+          "_id": 4
+        }
+      ]
+    }
+  ]
+}

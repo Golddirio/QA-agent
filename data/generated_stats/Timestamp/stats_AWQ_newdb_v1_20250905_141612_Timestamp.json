@@ -1,0 +1,172 @@
+{
+  "2025-07-10": [
+    {
+      "original_query": "Show me all detections on 10th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    },
+    {
+      "original_query": "Show me all detections before 11th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "2025-07-11": [
+    {
+      "original_query": "Show me all detections on 11th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "2025-07-14": [
+    {
+      "original_query": "Show me all detections on 14th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    },
+    {
+      "original_query": "Show me all detections after 13th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    },
+    {
+      "original_query": "Show me all detections 2 days ago from today.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "2025-07-09": [
+    {
+      "original_query": "Show me all detections in the past week.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "24h": [
+    {
+      "original_query": "Show me all detections in the last 24 hours.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "morning": [
+    {
+      "original_query": "Show me all detections in the morning of 10th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "afternoon": [
+    {
+      "original_query": "Show me all detections in the afternoon of 10th July 2025",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "evening": [
+    {
+      "original_query": "Show me all detections in the evening of 10th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "night": [
+    {
+      "original_query": "Show me all detections at night of 10th July 2025.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "2 periods": [
+    {
+      "original_query": "Show me all detections on 10th and 14th July this year.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "3 periods": [
+    {
+      "original_query": "Show me all detections on 10th and 14th and 21st July this year.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "daytime": [
+    {
+      "original_query": "Show me all detections during daytime on 10th July 2025",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "daytime quarter": [
+    {
+      "original_query": "Show me all detections during daytime in the last quarter.",
+      "final_content": "Error code: 400 - {'error': {'message': 'Unrecognized request argument supplied: chat_template_kwargs', 'type': 'invalid_request_error', 'param': None, 'code': None}}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "stats_for_each": {
+    "white": [
+      {
+        "original_feed_prompt": "Show white vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\": 0, \\\"Detection.VColor\\\": 0})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} white vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 0
+            }
+          }
+        ],
+        "ground_truth_count": 5654,
+        "test_result_count": 5557,
+        "match_count": 5557,
+        "error": 0.017155995755217535,
+        "accuracy": 0.9828440042447825
+      }
+    ],
+    "black": [
+      {
+        "original_feed_prompt": "Show black vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":1}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} black vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 1
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 5312,
+        "test_result_count": 5208,
+        "match_count": 5208,
+        "error": 0.01957831325301207,
+        "accuracy": 0.9804216867469879
+      }
+    ],
+    "gray": [
+      {
+        "original_feed_prompt": "Show gray vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":2}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} gray vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 2
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 4221,
+        "test_result_count": 4170,
+        "match_count": 4170,
+        "error": 0.012082444918265822,
+        "accuracy": 0.9879175550817342
+      }
+    ],
+    "silver": [
+      {
+        "original_feed_prompt": "Show silver vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VColor\\\": 3},{\\\"Detection.DetectionType\\\": 0}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} silver vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 3
+                },
+                {
+                  "Detection.DetectionType": 0
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 2735,
+        "test_result_count": 2705,
+        "match_count": 2705,
+        "error": 0.010968921389396757,
+        "accuracy": 0.9890310786106032
+      }
+    ],
+    "blue": [
+      {
+        "original_feed_prompt": "Show blue vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":4}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} blue vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 4
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 1099,
+        "test_result_count": 1079,
+        "match_count": 1079,
+        "error": 0.018198362147406777,
+        "accuracy": 0.9818016378525932
+      }
+    ],
+    "red": [
+      {
+        "original_feed_prompt": "Show red vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VColor\\\": 5})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} red vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 5
+            }
+          }
+        ],
+        "ground_truth_count": 200,
+        "test_result_count": 200,
+        "match_count": 200,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "brown": [
+      {
+        "original_feed_prompt": "Show brown vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":6}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} brown vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 6
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 203,
+        "test_result_count": 196,
+        "match_count": 196,
+        "error": 0.03448275862068961,
+        "accuracy": 0.9655172413793104
+      }
+    ],
+    "green": [
+      {
+        "original_feed_prompt": "Show green vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 0},{\\\"Detection.VColor\\\": 7}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} green vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 7
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 292,
+        "test_result_count": 279,
+        "match_count": 279,
+        "error": 0.044520547945205435,
+        "accuracy": 0.9554794520547946
+      }
+    ],
+    "yellow": [
+      {
+        "original_feed_prompt": "Show yellow vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VColor\\\": 8},{\\\"Detection.DetectionType\\\": 0}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} yellow vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 8
+                },
+                {
+                  "Detection.DetectionType": 0
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 565,
+        "test_result_count": 560,
+        "match_count": 560,
+        "error": 0.008849557522123908,
+        "accuracy": 0.9911504424778761
+      }
+    ],
+    "orange": [
+      {
+        "original_feed_prompt": "Show orange vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VColor\\\": 9},{\\\"Detection.DetectionType\\\": 0}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} orange vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VColor": 9
+                },
+                {
+                  "Detection.DetectionType": 0
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 49,
+        "test_result_count": 45,
+        "match_count": 45,
+        "error": 0.08163265306122447,
+        "accuracy": 0.9183673469387755
+      }
+    ],
+    "beige": [
+      {
+        "original_feed_prompt": "Show beige vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VColor\\\": 10})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} beige vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 10
+            }
+          }
+        ],
+        "ground_truth_count": 29,
+        "test_result_count": 29,
+        "match_count": 29,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "gold": [
+      {
+        "original_feed_prompt": "Show gold vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":11}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} gold vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 11
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 272,
+        "test_result_count": 268,
+        "match_count": 268,
+        "error": 0.014705882352941124,
+        "accuracy": 0.9852941176470589
+      }
+    ],
+    "maroon": [
+      {
+        "original_feed_prompt": "Show maroon vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":12}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} maroon vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 12
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 1042,
+        "test_result_count": 1026,
+        "match_count": 1026,
+        "error": 0.015355086372360827,
+        "accuracy": 0.9846449136276392
+      }
+    ],
+    "purple": [
+      {
+        "original_feed_prompt": "Show purple vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 0},{\\\"Detection.VColor\\\": 13}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} purple vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 13
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 483,
+        "test_result_count": 481,
+        "match_count": 481,
+        "error": 0.0041407867494823725,
+        "accuracy": 0.9958592132505176
+      }
+    ],
+    "pink": [
+      {
+        "original_feed_prompt": "Show pink vehicles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":14}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} pink vehicles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VColor": 14
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 343,
+        "test_result_count": 343,
+        "match_count": 343,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "unclassified": [],
+    "Overall model": {
+      "average accuracy": 0.9812219126608449,
+      "percentage of 100percent accuracy": 0.2,
+      "percentage of above 90percent accuracy": 1.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show orange vehicles.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VColor\\\": 9},{\\\"Detection.DetectionType\\\": 0}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} orange vehicles.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 9
+              },
+              {
+                "Detection.DetectionType": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 49,
+      "test_result_count": 45,
+      "match_count": 45,
+      "error": 0.08163265306122447,
+      "accuracy": 0.9183673469387755
+    },
+    {
+      "original_feed_prompt": "Show green vehicles.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 0},{\\\"Detection.VColor\\\": 7}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} green vehicles.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.VColor": 7
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 292,
+      "test_result_count": 279,
+      "match_count": 279,
+      "error": 0.044520547945205435,
+      "accuracy": 0.9554794520547946
+    },
+    {
+      "original_feed_prompt": "Show brown vehicles.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":6}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} brown vehicles.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.VColor": 6
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 203,
+      "test_result_count": 196,
+      "match_count": 196,
+      "error": 0.03448275862068961,
+      "accuracy": 0.9655172413793104
+    },
+    {
+      "original_feed_prompt": "Show black vehicles.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":1}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} black vehicles.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.VColor": 1
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 5312,
+      "test_result_count": 5208,
+      "match_count": 5208,
+      "error": 0.01957831325301207,
+      "accuracy": 0.9804216867469879
+    },
+    {
+      "original_feed_prompt": "Show blue vehicles.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VColor\\\":4}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} blue vehicles.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.VColor": 4
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 1099,
+      "test_result_count": 1079,
+      "match_count": 1079,
+      "error": 0.018198362147406777,
+      "accuracy": 0.9818016378525932
+    }
+  ]
+}

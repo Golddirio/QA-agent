@@ -1,0 +1,223 @@
+{
+  "stats_for_each": {
+    "1000": [
+      {
+        "original_feed_prompt": "Show me illegal parking between 900 to 1000 seconds.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Detection.Duration\\\": {\\\"$gte\\\": 900, \\\"$lte\\\": 1000}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking between 900 to 1000 seconds.\",\n \"violation_flag\": \"True\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "Detection.Duration": {
+                    "$gte": 900,
+                    "$lte": 1000
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 11,
+        "test_result_count": 11,
+        "match_count": 11,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show me illegal parking shorter than or equal to 1000 seconds",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4}, {\\\"Detection.Duration\\\": {\\\"$lte\\\": 1000}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking shorter than or equal to 1000 seconds.\",\n \"violation_flag\": \"True\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "Detection.Duration": {
+                    "$lte": 1000
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 11,
+        "test_result_count": 11,
+        "match_count": 11,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "1100": [
+      {
+        "original_feed_prompt": "Show me illegal parking between 1000 to 1100 seconds.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Detection.Duration\\\": {\\\"$gte\\\": 1000, \\\"$lte\\\": 1100}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking with durations between 1000 to 1100 seconds.\",\n \"violation_flag\": \"True\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "Detection.Duration": {
+                    "$gte": 1000,
+                    "$lte": 1100
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "1200": [
+      {
+        "original_feed_prompt": "Show me illegal parking between 1100 to 1200 seconds.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Detection.Duration\\\": {\\\"$gte\\\": 1100, \\\"$lte\\\": 1200}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking between 1100 to 1200 seconds.\",\n \"violation_flag\": \"True\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "Detection.Duration": {
+                    "$gte": 1100,
+                    "$lte": 1200
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 3,
+        "test_result_count": 3,
+        "match_count": 3,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.75,
+      "percentage of 100percent accuracy": 0.75,
+      "percentage of above 90percent accuracy": 0.75
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me illegal parking between 1000 to 1100 seconds.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Detection.Duration\\\": {\\\"$gte\\\": 1000, \\\"$lte\\\": 1100}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking with durations between 1000 to 1100 seconds.\",\n \"violation_flag\": \"True\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "Detection.Duration": {
+                  "$gte": 1000,
+                  "$lte": 1100
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me illegal parking between 900 to 1000 seconds.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Detection.Duration\\\": {\\\"$gte\\\": 900, \\\"$lte\\\": 1000}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking between 900 to 1000 seconds.\",\n \"violation_flag\": \"True\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "Detection.Duration": {
+                  "$gte": 900,
+                  "$lte": 1000
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 11,
+      "test_result_count": 11,
+      "match_count": 11,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me illegal parking shorter than or equal to 1000 seconds",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4}, {\\\"Detection.Duration\\\": {\\\"$lte\\\": 1000}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking shorter than or equal to 1000 seconds.\",\n \"violation_flag\": \"True\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "Detection.Duration": {
+                  "$lte": 1000
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 11,
+      "test_result_count": 11,
+      "match_count": 11,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me illegal parking between 1100 to 1200 seconds.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 4},{\\\"Detection.Duration\\\": {\\\"$gte\\\": 1100, \\\"$lte\\\": 1200}}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} instances of illegal parking between 1100 to 1200 seconds.\",\n \"violation_flag\": \"True\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "Detection.Duration": {
+                  "$gte": 1100,
+                  "$lte": 1200
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 3,
+      "test_result_count": 3,
+      "match_count": 3,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

@@ -1,0 +1,1187 @@
+{
+  "results for each": [
+    {
+      "original_feed_prompt": "Count the number of violations per day in July 2025.",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\":{\\\"$in\\\":[4,5,7,8,10]},\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2025-07-01T00:00:00Z\\\"),\\\"$lt\\\": ISODate(\\\"2025-08-01T00:00:00Z\\\")}}},{\\\"$group\\\":{\\\"_id\\\":{\\\"$dateToString\\\":{\\\"format\\\": \\\"%Y-%m-%d\\\",\\\"date\\\": \\\"$Timestamp\\\"}},\\\"count\\\":{\\\"$sum\\\": 1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} violations on {_id: dateToString}.\",\n \"violation_flag\": \"True\"\n}",
+      "results": [
+        {
+          "_id": "2025-07-10",
+          "count": 374
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Timestamp": {
+              "$gte": "2025-07-01 00:00:00+00:00",
+              "$lt": "2025-08-01 00:00:00+00:00"
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "$dateToString": {
+                "format": "%Y-%m-%d",
+                "date": "$Timestamp"
+              }
+            },
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "What is the average speed of overspeeding vehicles per camera source?",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\":5}},{\\\"$group\\\":{\\\"_id\\\":\\\"$VideoSourceId\\\",\\\"avgSpeed\\\":{\\\"$avg\\\":\\\"$Detection.Speed\\\"}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"The average speed of overspeeding vehicles at {_id: VideoSourceId} is {avgSpeed} km/h.\",\n \"violation_flag\": \"True\"\n}",
+      "results": [
+        {
+          "_id": 25,
+          "avgSpeed": 63.21212121212121
+        },
+        {
+          "_id": 15,
+          "avgSpeed": 64.0082304526749
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$VideoSourceId",
+            "avgSpeed": {
+              "$avg": "$Detection.Speed"
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get the maximum parking duration for each parking lot number at Ayer Rajah.",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{$match:{LocationId:6,Detection.DetectionType:4}},{$group:{_id:\\\"$Detection.LotNumber\\\",maxDuration:{$max:\\\"$Detection.Duration\\\"}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"The maximum parking duration for {_id: Detection.LotNumber} at Ayer Rajah is {maxDuration} seconds.\",\n \"violation_flag\": \"False\"\n}",
+      "results": null,
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 6,
+            "Detection.DetectionType": 4
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.LotNumber",
+            "maxDuration": {
+              "$max": "$Detection.Duration"
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "How many vehicles of each type were detected on each location?",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\": 0}},{\\\"$group\\\":{\\\"_id\\\":{\\\"location\\\": \\\"$LocationId\\\", \\\"vehicle\\\": \\\"$Detection.VType\\\"}, \\\"count\\\":{\\\"$sum\\\": 1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles of type {_id: Detection.VType} detected at location {_id: LocationId}.\",\n \"violation_flag\": \"False\"\n}",
+      "results": [
+        {
+          "_id": {
+            "location": 4,
+            "vehicle": 4
+          },
+          "count": 190
+        },
+        {
+          "_id": {
+            "location": 2,
+            "vehicle": 0
+          },
+          "count": 635
+        },
+        {
+          "_id": {
+            "location": 2,
+            "vehicle": 6
+          },
+          "count": 2
+        },
+        {
+          "_id": {
+            "location": 2,
+            "vehicle": 4
+          },
+          "count": 2
+        },
+        {
+          "_id": {
+            "location": 2,
+            "vehicle": 2
+          },
+          "count": 14
+        },
+        {
+          "_id": {
+            "location": 8,
+            "vehicle": 6
+          },
+          "count": 24
+        },
+        {
+          "_id": {
+            "location": 8,
+            "vehicle": 4
+          },
+          "count": 7
+        },
+        {
+          "_id": {
+            "location": 8,
+            "vehicle": 2
+          },
+          "count": 100
+        },
+        {
+          "_id": {
+            "location": 5,
+            "vehicle": 2
+          },
+          "count": 34
+        },
+        {
+          "_id": {
+            "location": 3,
+            "vehicle": 6
+          },
+          "count": 186
+        },
+        {
+          "_id": {
+            "location": 5,
+            "vehicle": 1
+          },
+          "count": 58
+        },
+        {
+          "_id": {
+            "location": 4,
+            "vehicle": 2
+          },
+          "count": 711
+        },
+        {
+          "_id": {
+            "location": 4,
+            "vehicle": 0
+          },
+          "count": 10833
+        },
+        {
+          "_id": {
+            "location": 3,
+            "vehicle": 5
+          },
+          "count": 231
+        },
+        {
+          "_id": {
+            "location": 4,
+            "vehicle": 1
+          },
+          "count": 716
+        },
+        {
+          "_id": {
+            "location": 8,
+            "vehicle": 0
+          },
+          "count": 1106
+        },
+        {
+          "_id": {
+            "location": 4,
+            "vehicle": 6
+          },
+          "count": 1017
+        },
+        {
+          "_id": {
+            "location": 3,
+            "vehicle": 4
+          },
+          "count": 52
+        },
+        {
+          "_id": {
+            "location": 8,
+            "vehicle": 1
+          },
+          "count": 147
+        },
+        {
+          "_id": {
+            "location": 5,
+            "vehicle": 4
+          },
+          "count": 51
+        },
+        {
+          "_id": {
+            "location": 2,
+            "vehicle": 1
+          },
+          "count": 69
+        },
+        {
+          "_id": {
+            "location": 3,
+            "vehicle": 2
+          },
+          "count": 274
+        },
+        {
+          "_id": {
+            "location": 5,
+            "vehicle": 0
+          },
+          "count": 3563
+        },
+        {
+          "_id": {
+            "location": 3,
+            "vehicle": 1
+          },
+          "count": 493
+        },
+        {
+          "_id": {
+            "location": 3,
+            "vehicle": 0
+          },
+          "count": 1610
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "location": "$LocationId",
+              "vehicle": "$Detection.VType"
+            },
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "{'{\"_id\": {\"LocationId\": 5, \"VType\": 4}, \"count\": 51}', '{\"_id\": {\"LocationId\": 8, \"VType\": 4}, \"count\": 7}', '{\"_id\": {\"LocationId\": 5, \"VType\": 2}, \"count\": 34}', '{\"_id\": {\"LocationId\": 4, \"VType\": 4}, \"count\": 194}', '{\"_id\": {\"LocationId\": 2, \"VType\": 6}, \"count\": 2}', '{\"_id\": {\"LocationId\": 4, \"VType\": 0}, \"count\": 11100}', '{\"_id\": {\"LocationId\": 2, \"VType\": 2}, \"count\": 16}', '{\"_id\": {\"LocationId\": 5, \"VType\": 0}, \"count\": 3568}', '{\"_id\": {\"LocationId\": 3, \"VType\": 2}, \"count\": 274}', '{\"_id\": {\"LocationId\": 3, \"VType\": 0}, \"count\": 1612}', '{\"_id\": {\"LocationId\": 4, \"VType\": 3}, \"count\": 4}', '{\"_id\": {\"LocationId\": 4, \"VType\": 6}, \"count\": 1062}', '{\"_id\": {\"LocationId\": 3, \"VType\": 1}, \"count\": 497}', '{\"_id\": {\"LocationId\": 8, \"VType\": 0}, \"count\": 1107}', '{\"_id\": {\"LocationId\": 4, \"VType\": 1}, \"count\": 729}', '{\"_id\": {\"LocationId\": 5, \"VType\": 1}, \"count\": 58}', '{\"_id\": {\"LocationId\": 2, \"VType\": 4}, \"count\": 2}', '{\"_id\": {\"LocationId\": 2, \"VType\": 0}, \"count\": 641}', '{\"_id\": {\"LocationId\": 8, \"VType\": 1}, \"count\": 147}', '{\"_id\": {\"LocationId\": 8, \"VType\": 2}, \"count\": 100}', '{\"_id\": {\"LocationId\": 8, \"VType\": 6}, \"count\": 24}', '{\"_id\": {\"LocationId\": 3, \"VType\": 6}, \"count\": 186}', '{\"_id\": {\"LocationId\": 4, \"VType\": 2}, \"count\": 727}', '{\"_id\": {\"LocationId\": 3, \"VType\": 4}, \"count\": 55}', '{\"_id\": {\"LocationId\": 3, \"VType\": 5}, \"count\": 231}', '{\"_id\": {\"LocationId\": 2, \"VType\": 1}, \"count\": 71}'}",
+      "only in test results": "{'{\"_id\": {\"location\": 2, \"vehicle\": 2}, \"count\": 14}', '{\"_id\": {\"location\": 5, \"vehicle\": 1}, \"count\": 58}', '{\"_id\": {\"location\": 3, \"vehicle\": 4}, \"count\": 52}', '{\"_id\": {\"location\": 8, \"vehicle\": 1}, \"count\": 147}', '{\"_id\": {\"location\": 2, \"vehicle\": 1}, \"count\": 69}', '{\"_id\": {\"location\": 3, \"vehicle\": 2}, \"count\": 274}', '{\"_id\": {\"location\": 2, \"vehicle\": 6}, \"count\": 2}', '{\"_id\": {\"location\": 2, \"vehicle\": 4}, \"count\": 2}', '{\"_id\": {\"location\": 8, \"vehicle\": 0}, \"count\": 1106}', '{\"_id\": {\"location\": 3, \"vehicle\": 0}, \"count\": 1610}', '{\"_id\": {\"location\": 3, \"vehicle\": 6}, \"count\": 186}', '{\"_id\": {\"location\": 8, \"vehicle\": 2}, \"count\": 100}', '{\"_id\": {\"location\": 4, \"vehicle\": 2}, \"count\": 711}', '{\"_id\": {\"location\": 3, \"vehicle\": 5}, \"count\": 231}', '{\"_id\": {\"location\": 5, \"vehicle\": 2}, \"count\": 34}', '{\"_id\": {\"location\": 4, \"vehicle\": 4}, \"count\": 190}', '{\"_id\": {\"location\": 2, \"vehicle\": 0}, \"count\": 635}', '{\"_id\": {\"location\": 5, \"vehicle\": 4}, \"count\": 51}', '{\"_id\": {\"location\": 5, \"vehicle\": 0}, \"count\": 3563}', '{\"_id\": {\"location\": 4, \"vehicle\": 1}, \"count\": 716}', '{\"_id\": {\"location\": 4, \"vehicle\": 6}, \"count\": 1017}', '{\"_id\": {\"location\": 4, \"vehicle\": 0}, \"count\": 10833}', '{\"_id\": {\"location\": 3, \"vehicle\": 1}, \"count\": 493}', '{\"_id\": {\"location\": 8, \"vehicle\": 6}, \"count\": 24}', '{\"_id\": {\"location\": 8, \"vehicle\": 4}, \"count\": 7}'}"
+    },
+    {
+      "original_feed_prompt": "Find the total number of red cars involved in violations grouped by location.",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{$match:{$and:[{Detection.VColor:5},{Detection.DetectionType:{$in:[4,5,7,8,10]}}]}}},{$group:{_id:LocationId,count:{$sum:1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} red cars involved in violations at location {_id: LocationId}.\",\n \"violation_flag\": \"True\"\n}",
+      "results": [
+        {
+          "_id": 4,
+          "count": 21
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 5
+              },
+              {
+                "Detection.DetectionType": {
+                  "$in": [
+                    4,
+                    5,
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get the average speed and speed threshold for overspeeding events per location.",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\":5}},{\\\"$group\\\":{\\\"_id\\\":\\\"$LocationId\\\",\\\"avgSpeed\\\":{\\\"$avg\\\":\\\"$Detection.Speed\\\"},\\\"avgSpeedThreshold\\\":{\\\"$avg\\\":\\\"$Detection.SpeedThreshold\\\"}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"At location {_id: LocationId}, the average speed is {avgSpeed} km/h and the average speed threshold is {avgSpeedThreshold} km/h for overspeeding events.\",\n \"violation_flag\": \"True\"\n}",
+      "results": [
+        {
+          "_id": 4,
+          "avgSpeed": 63.77777777777778,
+          "avgSpeedThreshold": null
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "avgSpeed": {
+              "$avg": "$Detection.Speed"
+            },
+            "avgSpeedThreshold": {
+              "$avg": "$Detection.SpeedThreshold"
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Count how many illegal U-turns were detected per lane direction.",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\": 10}},{\\\"$group\\\":{\\\"_id\\\": \\\"$Detection.LaneDirection\\\", \\\"count\\\":{\\\"$sum\\\": 1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} illegal U-turns in {_id: Detection.LaneDirection}.\",\n \"violation_flag\": \"True\"\n}",
+      "results": null,
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 10
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.LaneDirection",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Group all violations by vehicle color and count the number of events in each color group.",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\":{\\\"$in\\\":[4,5,7,8,10]}}},{\\\"$group\\\":{\\\"_id\\\": \\\"$Detection.VColor\\\", \\\"count\\\":{\\\"$sum\\\": 1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} violations in {_id: Detection.VColor} color group.\",\n \"violation_flag\": \"True\"\n}",
+      "results": [
+        {
+          "_id": 4,
+          "count": 20
+        },
+        {
+          "_id": 6,
+          "count": 7
+        },
+        {
+          "_id": 12,
+          "count": 16
+        },
+        {
+          "_id": 2,
+          "count": 51
+        },
+        {
+          "_id": 1,
+          "count": 104
+        },
+        {
+          "_id": 11,
+          "count": 4
+        },
+        {
+          "_id": 0,
+          "count": 97
+        },
+        {
+          "_id": 9,
+          "count": 4
+        },
+        {
+          "_id": 5,
+          "count": 21
+        },
+        {
+          "_id": 8,
+          "count": 5
+        },
+        {
+          "_id": 13,
+          "count": 2
+        },
+        {
+          "_id": 3,
+          "count": 30
+        },
+        {
+          "_id": 7,
+          "count": 13
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.VColor",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get the average duration of illegal parking events per day.",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{$match:{Detection.DetectionType:4}},{$group:{_id:{$dateToString:{format:\\\"%Y-%m-%d\\\",date:\\\"$Timestamp\\\"}},avgDuration:{$avg:\\\"$Detection.Duration\\\"}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"The average duration of illegal parking events on {_id: dateToString} is {avgDuration} seconds.\",\n \"violation_flag\": \"True\"\n}",
+      "results": [
+        {
+          "_id": "2025-07-10",
+          "avgDuration": 951.4285714285714
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4
+          }
+        },
+        {
+          "$group": {
+            "_id": {
+              "$dateToString": {
+                "format": "%Y-%m-%d",
+                "date": "$Timestamp"
+              }
+            },
+            "avgDuration": {
+              "$avg": "$Detection.Duration"
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?",
+      "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"$and\\\":[{\\\"Detection.DetectionType\\\":5},{\\\"LocationId\\\":4}]}},{\\\"$group\\\":{\\\"_id\\\":\\\"$Detection.LicensePlate\\\",\\\"count\\\":{\\\"$sum\\\":1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} different license plates recorded for overspeeding violations at Jalan Bukit Merah.\",\n \"violation_flag\": \"True\"\n}",
+      "results": [
+        {
+          "_id": "SMY4983B",
+          "count": 4
+        },
+        {
+          "_id": "SLW8028E",
+          "count": 12
+        },
+        {
+          "_id": "SLU429U",
+          "count": 4
+        },
+        {
+          "_id": "SLK822U",
+          "count": 4
+        },
+        {
+          "_id": "SLL4994A",
+          "count": 5
+        },
+        {
+          "_id": "SLP8701G",
+          "count": 26
+        },
+        {
+          "_id": "SLT8262K",
+          "count": 12
+        },
+        {
+          "_id": "SMA6167D",
+          "count": 4
+        },
+        {
+          "_id": "SLC9088E",
+          "count": 4
+        },
+        {
+          "_id": "SKN4753E",
+          "count": 5
+        },
+        {
+          "_id": "SMJ7027X",
+          "count": 9
+        },
+        {
+          "_id": "SJM9553A",
+          "count": 5
+        },
+        {
+          "_id": "SMD4704B",
+          "count": 4
+        },
+        {
+          "_id": "SJG6011Z",
+          "count": 4
+        },
+        {
+          "_id": "SJL3138K",
+          "count": 5
+        },
+        {
+          "_id": "SJJ9658Y",
+          "count": 4
+        },
+        {
+          "_id": "SMP474C",
+          "count": 5
+        },
+        {
+          "_id": "SKR3808S",
+          "count": 5
+        },
+        {
+          "_id": "TKS708L",
+          "count": 4
+        },
+        {
+          "_id": "SME4006C",
+          "count": 4
+        },
+        {
+          "_id": "SJE6408Z",
+          "count": 4
+        },
+        {
+          "_id": "SNF888H",
+          "count": 5
+        },
+        {
+          "_id": "",
+          "count": 18
+        },
+        {
+          "_id": "SGZ2552R",
+          "count": 5
+        },
+        {
+          "_id": "SFH2756B",
+          "count": 5
+        },
+        {
+          "_id": "GBD6101H",
+          "count": 17
+        },
+        {
+          "_id": "SHP7152U",
+          "count": 5
+        },
+        {
+          "_id": "SKS9360X",
+          "count": 5
+        },
+        {
+          "_id": "SLE1813X",
+          "count": 4
+        },
+        {
+          "_id": "SMF9490Z",
+          "count": 4
+        },
+        {
+          "_id": "SNC3464T",
+          "count": 4
+        },
+        {
+          "_id": "SHC5063A",
+          "count": 5
+        },
+        {
+          "_id": "GBG9610U",
+          "count": 5
+        },
+        {
+          "_id": "SCM266X",
+          "count": 5
+        },
+        {
+          "_id": "SMA4067Y",
+          "count": 4
+        },
+        {
+          "_id": "SKG3380R",
+          "count": 4
+        },
+        {
+          "_id": "SFV1172T",
+          "count": 5
+        },
+        {
+          "_id": "SLB996Z",
+          "count": 5
+        },
+        {
+          "_id": "PZ37T",
+          "count": 4
+        },
+        {
+          "_id": "SMT6695X",
+          "count": 5
+        },
+        {
+          "_id": "SDH8908P",
+          "count": 4
+        },
+        {
+          "_id": "SLN0353R",
+          "count": 5
+        },
+        {
+          "_id": "SMJ3077C",
+          "count": 4
+        },
+        {
+          "_id": "SJM6664H",
+          "count": 5
+        },
+        {
+          "_id": "SMF3950C",
+          "count": 21
+        },
+        {
+          "_id": "SKD314T",
+          "count": 5
+        },
+        {
+          "_id": "SLS9902X",
+          "count": 16
+        },
+        {
+          "_id": "SKC235T",
+          "count": 13
+        },
+        {
+          "_id": "SMM4538S",
+          "count": 13
+        },
+        {
+          "_id": "SMQ2811U",
+          "count": 4
+        },
+        {
+          "_id": "SME7348X",
+          "count": 5
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "LocationId": 4
+              }
+            ]
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.LicensePlate",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "{'{\"distinctLicensePlates\": 51}'}",
+      "only in test results": "{'{\"_id\": \"SJL3138K\", \"count\": 5}', '{\"_id\": \"SKR3808S\", \"count\": 5}', '{\"_id\": \"SMP474C\", \"count\": 5}', '{\"_id\": \"SKG3380R\", \"count\": 4}', '{\"_id\": \"SMJ7027X\", \"count\": 9}', '{\"_id\": \"SKN4753E\", \"count\": 5}', '{\"_id\": \"SLN0353R\", \"count\": 5}', '{\"_id\": \"SHP7152U\", \"count\": 5}', '{\"_id\": \"SLT8262K\", \"count\": 12}', '{\"_id\": \"SDH8908P\", \"count\": 4}', '{\"_id\": \"TKS708L\", \"count\": 4}', '{\"_id\": \"SJJ9658Y\", \"count\": 4}', '{\"_id\": \"GBD6101H\", \"count\": 17}', '{\"_id\": \"SFV1172T\", \"count\": 5}', '{\"_id\": \"SJM6664H\", \"count\": 5}', '{\"_id\": \"SJE6408Z\", \"count\": 4}', '{\"_id\": \"SNF888H\", \"count\": 5}', '{\"_id\": \"SLW8028E\", \"count\": 12}', '{\"_id\": \"SKS9360X\", \"count\": 5}', '{\"_id\": \"SMF9490Z\", \"count\": 4}', '{\"_id\": \"SKC235T\", \"count\": 13}', '{\"_id\": \"SMQ2811U\", \"count\": 4}', '{\"_id\": \"SLP8701G\", \"count\": 26}', '{\"_id\": \"SLE1813X\", \"count\": 4}', '{\"_id\": \"SMA4067Y\", \"count\": 4}', '{\"_id\": \"SME7348X\", \"count\": 5}', '{\"_id\": \"SLS9902X\", \"count\": 16}', '{\"_id\": \"SKD314T\", \"count\": 5}', '{\"_id\": \"SNC3464T\", \"count\": 4}', '{\"_id\": \"SGZ2552R\", \"count\": 5}', '{\"_id\": \"GBG9610U\", \"count\": 5}', '{\"_id\": \"SMY4983B\", \"count\": 4}', '{\"_id\": \"SHC5063A\", \"count\": 5}', '{\"_id\": \"SLC9088E\", \"count\": 4}', '{\"_id\": \"SLB996Z\", \"count\": 5}', '{\"_id\": \"SMF3950C\", \"count\": 21}', '{\"_id\": \"SMM4538S\", \"count\": 13}', '{\"_id\": \"SMD4704B\", \"count\": 4}', '{\"_id\": \"SLU429U\", \"count\": 4}', '{\"_id\": \"SLK822U\", \"count\": 4}', '{\"_id\": \"SJM9553A\", \"count\": 5}', '{\"_id\": \"PZ37T\", \"count\": 4}', '{\"_id\": \"SLL4994A\", \"count\": 5}', '{\"_id\": \"SMA6167D\", \"count\": 4}', '{\"_id\": \"SMJ3077C\", \"count\": 4}', '{\"_id\": \"SME4006C\", \"count\": 4}', '{\"_id\": \"SFH2756B\", \"count\": 5}', '{\"_id\": \"SCM266X\", \"count\": 5}', '{\"_id\": \"SMT6695X\", \"count\": 5}', '{\"_id\": \"\", \"count\": 18}', '{\"_id\": \"SJG6011Z\", \"count\": 4}'}"
+    }
+  ],
+  "overall results": {
+    "percentage of exact correct query": 0.8,
+    "non matching queries": [
+      {
+        "original_feed_prompt": "How many vehicles of each type were detected on each location?",
+        "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\": 0}},{\\\"$group\\\":{\\\"_id\\\":{\\\"location\\\": \\\"$LocationId\\\", \\\"vehicle\\\": \\\"$Detection.VType\\\"}, \\\"count\\\":{\\\"$sum\\\": 1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vehicles of type {_id: Detection.VType} detected at location {_id: LocationId}.\",\n \"violation_flag\": \"False\"\n}",
+        "results": [
+          {
+            "_id": {
+              "location": 4,
+              "vehicle": 4
+            },
+            "count": 190
+          },
+          {
+            "_id": {
+              "location": 2,
+              "vehicle": 0
+            },
+            "count": 635
+          },
+          {
+            "_id": {
+              "location": 2,
+              "vehicle": 6
+            },
+            "count": 2
+          },
+          {
+            "_id": {
+              "location": 2,
+              "vehicle": 4
+            },
+            "count": 2
+          },
+          {
+            "_id": {
+              "location": 2,
+              "vehicle": 2
+            },
+            "count": 14
+          },
+          {
+            "_id": {
+              "location": 8,
+              "vehicle": 6
+            },
+            "count": 24
+          },
+          {
+            "_id": {
+              "location": 8,
+              "vehicle": 4
+            },
+            "count": 7
+          },
+          {
+            "_id": {
+              "location": 8,
+              "vehicle": 2
+            },
+            "count": 100
+          },
+          {
+            "_id": {
+              "location": 5,
+              "vehicle": 2
+            },
+            "count": 34
+          },
+          {
+            "_id": {
+              "location": 3,
+              "vehicle": 6
+            },
+            "count": 186
+          },
+          {
+            "_id": {
+              "location": 5,
+              "vehicle": 1
+            },
+            "count": 58
+          },
+          {
+            "_id": {
+              "location": 4,
+              "vehicle": 2
+            },
+            "count": 711
+          },
+          {
+            "_id": {
+              "location": 4,
+              "vehicle": 0
+            },
+            "count": 10833
+          },
+          {
+            "_id": {
+              "location": 3,
+              "vehicle": 5
+            },
+            "count": 231
+          },
+          {
+            "_id": {
+              "location": 4,
+              "vehicle": 1
+            },
+            "count": 716
+          },
+          {
+            "_id": {
+              "location": 8,
+              "vehicle": 0
+            },
+            "count": 1106
+          },
+          {
+            "_id": {
+              "location": 4,
+              "vehicle": 6
+            },
+            "count": 1017
+          },
+          {
+            "_id": {
+              "location": 3,
+              "vehicle": 4
+            },
+            "count": 52
+          },
+          {
+            "_id": {
+              "location": 8,
+              "vehicle": 1
+            },
+            "count": 147
+          },
+          {
+            "_id": {
+              "location": 5,
+              "vehicle": 4
+            },
+            "count": 51
+          },
+          {
+            "_id": {
+              "location": 2,
+              "vehicle": 1
+            },
+            "count": 69
+          },
+          {
+            "_id": {
+              "location": 3,
+              "vehicle": 2
+            },
+            "count": 274
+          },
+          {
+            "_id": {
+              "location": 5,
+              "vehicle": 0
+            },
+            "count": 3563
+          },
+          {
+            "_id": {
+              "location": 3,
+              "vehicle": 1
+            },
+            "count": 493
+          },
+          {
+            "_id": {
+              "location": 3,
+              "vehicle": 0
+            },
+            "count": 1610
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0
+            }
+          },
+          {
+            "$group": {
+              "_id": {
+                "location": "$LocationId",
+                "vehicle": "$Detection.VType"
+              },
+              "count": {
+                "$sum": 1
+              }
+            }
+          }
+        ],
+        "only in ground truth results": "{'{\"_id\": {\"LocationId\": 5, \"VType\": 4}, \"count\": 51}', '{\"_id\": {\"LocationId\": 8, \"VType\": 4}, \"count\": 7}', '{\"_id\": {\"LocationId\": 5, \"VType\": 2}, \"count\": 34}', '{\"_id\": {\"LocationId\": 4, \"VType\": 4}, \"count\": 194}', '{\"_id\": {\"LocationId\": 2, \"VType\": 6}, \"count\": 2}', '{\"_id\": {\"LocationId\": 4, \"VType\": 0}, \"count\": 11100}', '{\"_id\": {\"LocationId\": 2, \"VType\": 2}, \"count\": 16}', '{\"_id\": {\"LocationId\": 5, \"VType\": 0}, \"count\": 3568}', '{\"_id\": {\"LocationId\": 3, \"VType\": 2}, \"count\": 274}', '{\"_id\": {\"LocationId\": 3, \"VType\": 0}, \"count\": 1612}', '{\"_id\": {\"LocationId\": 4, \"VType\": 3}, \"count\": 4}', '{\"_id\": {\"LocationId\": 4, \"VType\": 6}, \"count\": 1062}', '{\"_id\": {\"LocationId\": 3, \"VType\": 1}, \"count\": 497}', '{\"_id\": {\"LocationId\": 8, \"VType\": 0}, \"count\": 1107}', '{\"_id\": {\"LocationId\": 4, \"VType\": 1}, \"count\": 729}', '{\"_id\": {\"LocationId\": 5, \"VType\": 1}, \"count\": 58}', '{\"_id\": {\"LocationId\": 2, \"VType\": 4}, \"count\": 2}', '{\"_id\": {\"LocationId\": 2, \"VType\": 0}, \"count\": 641}', '{\"_id\": {\"LocationId\": 8, \"VType\": 1}, \"count\": 147}', '{\"_id\": {\"LocationId\": 8, \"VType\": 2}, \"count\": 100}', '{\"_id\": {\"LocationId\": 8, \"VType\": 6}, \"count\": 24}', '{\"_id\": {\"LocationId\": 3, \"VType\": 6}, \"count\": 186}', '{\"_id\": {\"LocationId\": 4, \"VType\": 2}, \"count\": 727}', '{\"_id\": {\"LocationId\": 3, \"VType\": 4}, \"count\": 55}', '{\"_id\": {\"LocationId\": 3, \"VType\": 5}, \"count\": 231}', '{\"_id\": {\"LocationId\": 2, \"VType\": 1}, \"count\": 71}'}",
+        "only in test results": "{'{\"_id\": {\"location\": 2, \"vehicle\": 2}, \"count\": 14}', '{\"_id\": {\"location\": 5, \"vehicle\": 1}, \"count\": 58}', '{\"_id\": {\"location\": 3, \"vehicle\": 4}, \"count\": 52}', '{\"_id\": {\"location\": 8, \"vehicle\": 1}, \"count\": 147}', '{\"_id\": {\"location\": 2, \"vehicle\": 1}, \"count\": 69}', '{\"_id\": {\"location\": 3, \"vehicle\": 2}, \"count\": 274}', '{\"_id\": {\"location\": 2, \"vehicle\": 6}, \"count\": 2}', '{\"_id\": {\"location\": 2, \"vehicle\": 4}, \"count\": 2}', '{\"_id\": {\"location\": 8, \"vehicle\": 0}, \"count\": 1106}', '{\"_id\": {\"location\": 3, \"vehicle\": 0}, \"count\": 1610}', '{\"_id\": {\"location\": 3, \"vehicle\": 6}, \"count\": 186}', '{\"_id\": {\"location\": 8, \"vehicle\": 2}, \"count\": 100}', '{\"_id\": {\"location\": 4, \"vehicle\": 2}, \"count\": 711}', '{\"_id\": {\"location\": 3, \"vehicle\": 5}, \"count\": 231}', '{\"_id\": {\"location\": 5, \"vehicle\": 2}, \"count\": 34}', '{\"_id\": {\"location\": 4, \"vehicle\": 4}, \"count\": 190}', '{\"_id\": {\"location\": 2, \"vehicle\": 0}, \"count\": 635}', '{\"_id\": {\"location\": 5, \"vehicle\": 4}, \"count\": 51}', '{\"_id\": {\"location\": 5, \"vehicle\": 0}, \"count\": 3563}', '{\"_id\": {\"location\": 4, \"vehicle\": 1}, \"count\": 716}', '{\"_id\": {\"location\": 4, \"vehicle\": 6}, \"count\": 1017}', '{\"_id\": {\"location\": 4, \"vehicle\": 0}, \"count\": 10833}', '{\"_id\": {\"location\": 3, \"vehicle\": 1}, \"count\": 493}', '{\"_id\": {\"location\": 8, \"vehicle\": 6}, \"count\": 24}', '{\"_id\": {\"location\": 8, \"vehicle\": 4}, \"count\": 7}'}"
+      },
+      {
+        "original_feed_prompt": "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?",
+        "content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"$and\\\":[{\\\"Detection.DetectionType\\\":5},{\\\"LocationId\\\":4}]}},{\\\"$group\\\":{\\\"_id\\\":\\\"$Detection.LicensePlate\\\",\\\"count\\\":{\\\"$sum\\\":1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} different license plates recorded for overspeeding violations at Jalan Bukit Merah.\",\n \"violation_flag\": \"True\"\n}",
+        "results": [
+          {
+            "_id": "SMY4983B",
+            "count": 4
+          },
+          {
+            "_id": "SLW8028E",
+            "count": 12
+          },
+          {
+            "_id": "SLU429U",
+            "count": 4
+          },
+          {
+            "_id": "SLK822U",
+            "count": 4
+          },
+          {
+            "_id": "SLL4994A",
+            "count": 5
+          },
+          {
+            "_id": "SLP8701G",
+            "count": 26
+          },
+          {
+            "_id": "SLT8262K",
+            "count": 12
+          },
+          {
+            "_id": "SMA6167D",
+            "count": 4
+          },
+          {
+            "_id": "SLC9088E",
+            "count": 4
+          },
+          {
+            "_id": "SKN4753E",
+            "count": 5
+          },
+          {
+            "_id": "SMJ7027X",
+            "count": 9
+          },
+          {
+            "_id": "SJM9553A",
+            "count": 5
+          },
+          {
+            "_id": "SMD4704B",
+            "count": 4
+          },
+          {
+            "_id": "SJG6011Z",
+            "count": 4
+          },
+          {
+            "_id": "SJL3138K",
+            "count": 5
+          },
+          {
+            "_id": "SJJ9658Y",
+            "count": 4
+          },
+          {
+            "_id": "SMP474C",
+            "count": 5
+          },
+          {
+            "_id": "SKR3808S",
+            "count": 5
+          },
+          {
+            "_id": "TKS708L",
+            "count": 4
+          },
+          {
+            "_id": "SME4006C",
+            "count": 4
+          },
+          {
+            "_id": "SJE6408Z",
+            "count": 4
+          },
+          {
+            "_id": "SNF888H",
+            "count": 5
+          },
+          {
+            "_id": "",
+            "count": 18
+          },
+          {
+            "_id": "SGZ2552R",
+            "count": 5
+          },
+          {
+            "_id": "SFH2756B",
+            "count": 5
+          },
+          {
+            "_id": "GBD6101H",
+            "count": 17
+          },
+          {
+            "_id": "SHP7152U",
+            "count": 5
+          },
+          {
+            "_id": "SKS9360X",
+            "count": 5
+          },
+          {
+            "_id": "SLE1813X",
+            "count": 4
+          },
+          {
+            "_id": "SMF9490Z",
+            "count": 4
+          },
+          {
+            "_id": "SNC3464T",
+            "count": 4
+          },
+          {
+            "_id": "SHC5063A",
+            "count": 5
+          },
+          {
+            "_id": "GBG9610U",
+            "count": 5
+          },
+          {
+            "_id": "SCM266X",
+            "count": 5
+          },
+          {
+            "_id": "SMA4067Y",
+            "count": 4
+          },
+          {
+            "_id": "SKG3380R",
+            "count": 4
+          },
+          {
+            "_id": "SFV1172T",
+            "count": 5
+          },
+          {
+            "_id": "SLB996Z",
+            "count": 5
+          },
+          {
+            "_id": "PZ37T",
+            "count": 4
+          },
+          {
+            "_id": "SMT6695X",
+            "count": 5
+          },
+          {
+            "_id": "SDH8908P",
+            "count": 4
+          },
+          {
+            "_id": "SLN0353R",
+            "count": 5
+          },
+          {
+            "_id": "SMJ3077C",
+            "count": 4
+          },
+          {
+            "_id": "SJM6664H",
+            "count": 5
+          },
+          {
+            "_id": "SMF3950C",
+            "count": 21
+          },
+          {
+            "_id": "SKD314T",
+            "count": 5
+          },
+          {
+            "_id": "SLS9902X",
+            "count": 16
+          },
+          {
+            "_id": "SKC235T",
+            "count": 13
+          },
+          {
+            "_id": "SMM4538S",
+            "count": 13
+          },
+          {
+            "_id": "SMQ2811U",
+            "count": 4
+          },
+          {
+            "_id": "SME7348X",
+            "count": 5
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 5
+                },
+                {
+                  "LocationId": 4
+                }
+              ]
+            }
+          },
+          {
+            "$group": {
+              "_id": "$Detection.LicensePlate",
+              "count": {
+                "$sum": 1
+              }
+            }
+          }
+        ],
+        "only in ground truth results": "{'{\"distinctLicensePlates\": 51}'}",
+        "only in test results": "{'{\"_id\": \"SJL3138K\", \"count\": 5}', '{\"_id\": \"SKR3808S\", \"count\": 5}', '{\"_id\": \"SMP474C\", \"count\": 5}', '{\"_id\": \"SKG3380R\", \"count\": 4}', '{\"_id\": \"SMJ7027X\", \"count\": 9}', '{\"_id\": \"SKN4753E\", \"count\": 5}', '{\"_id\": \"SLN0353R\", \"count\": 5}', '{\"_id\": \"SHP7152U\", \"count\": 5}', '{\"_id\": \"SLT8262K\", \"count\": 12}', '{\"_id\": \"SDH8908P\", \"count\": 4}', '{\"_id\": \"TKS708L\", \"count\": 4}', '{\"_id\": \"SJJ9658Y\", \"count\": 4}', '{\"_id\": \"GBD6101H\", \"count\": 17}', '{\"_id\": \"SFV1172T\", \"count\": 5}', '{\"_id\": \"SJM6664H\", \"count\": 5}', '{\"_id\": \"SJE6408Z\", \"count\": 4}', '{\"_id\": \"SNF888H\", \"count\": 5}', '{\"_id\": \"SLW8028E\", \"count\": 12}', '{\"_id\": \"SKS9360X\", \"count\": 5}', '{\"_id\": \"SMF9490Z\", \"count\": 4}', '{\"_id\": \"SKC235T\", \"count\": 13}', '{\"_id\": \"SMQ2811U\", \"count\": 4}', '{\"_id\": \"SLP8701G\", \"count\": 26}', '{\"_id\": \"SLE1813X\", \"count\": 4}', '{\"_id\": \"SMA4067Y\", \"count\": 4}', '{\"_id\": \"SME7348X\", \"count\": 5}', '{\"_id\": \"SLS9902X\", \"count\": 16}', '{\"_id\": \"SKD314T\", \"count\": 5}', '{\"_id\": \"SNC3464T\", \"count\": 4}', '{\"_id\": \"SGZ2552R\", \"count\": 5}', '{\"_id\": \"GBG9610U\", \"count\": 5}', '{\"_id\": \"SMY4983B\", \"count\": 4}', '{\"_id\": \"SHC5063A\", \"count\": 5}', '{\"_id\": \"SLC9088E\", \"count\": 4}', '{\"_id\": \"SLB996Z\", \"count\": 5}', '{\"_id\": \"SMF3950C\", \"count\": 21}', '{\"_id\": \"SMM4538S\", \"count\": 13}', '{\"_id\": \"SMD4704B\", \"count\": 4}', '{\"_id\": \"SLU429U\", \"count\": 4}', '{\"_id\": \"SLK822U\", \"count\": 4}', '{\"_id\": \"SJM9553A\", \"count\": 5}', '{\"_id\": \"PZ37T\", \"count\": 4}', '{\"_id\": \"SLL4994A\", \"count\": 5}', '{\"_id\": \"SMA6167D\", \"count\": 4}', '{\"_id\": \"SMJ3077C\", \"count\": 4}', '{\"_id\": \"SME4006C\", \"count\": 4}', '{\"_id\": \"SFH2756B\", \"count\": 5}', '{\"_id\": \"SCM266X\", \"count\": 5}', '{\"_id\": \"SMT6695X\", \"count\": 5}', '{\"_id\": \"\", \"count\": 18}', '{\"_id\": \"SJG6011Z\", \"count\": 4}'}"
+      }
+    ]
+  }
+}

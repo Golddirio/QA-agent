@@ -1,0 +1,121 @@
+{
+  "vehicle": [],
+  "person": [],
+  "scene": [
+    {
+      "original_feed_prompt": "Find features with similar color and structure to yellow road markings.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755587986, 34), 'signature': {'hash': b'\\xc8\\xb3\\xc71\\xee\\x99\\xa3\\x80cd\\x9a\\xfb\\x86\\xdd\\x13\\xa2\\x9bF6\\xd9', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755587986, 34)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f9ce482186751f857f27b', '686f8ed982186751f857b84a', '686f8cbe82186751f857a61e', '686f9d4c82186751f857f645', '686f9c0482186751f857e9b2', '686f8d2882186751f857a9ea', '686f9ce682186751f857f281', '686f8cbf82186751f857a620', '686f8b8182186751f8579c55', '686f8f4882186751f857bc22'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for broken glass and vehicle parts on road.",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f83ec82186751f8577a4f"
+        },
+        {
+          "_id": "686f8bb482186751f8579d93"
+        },
+        {
+          "_id": "686f98df82186751f857e079"
+        },
+        {
+          "_id": "686f995e82186751f857e2d4"
+        },
+        {
+          "_id": "686f83ee82186751f8577a7f"
+        },
+        {
+          "_id": "686f8bbb82186751f8579dbc"
+        },
+        {
+          "_id": "686f98e082186751f857e080"
+        },
+        {
+          "_id": "686f996082186751f857e2db"
+        },
+        {
+          "_id": "686f83e882186751f8577a23"
+        },
+        {
+          "_id": "686f8bab82186751f8579d5b"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "broken glass and vehicle parts on road",
+      "only in ground truth results": "{'686f9bb982186751f857e5e8', '686f9df182186751f857fc8f', '686f9cb882186751f857f130', '686f9d8682186751f857f8be', '686f9bb982186751f857e5e7', '686f9d1e82186751f857f4f9', '686f8ac282186751f85794eb', '686f9d1e82186751f857f4f8', '686f9df182186751f857fc90', '686f8ac282186751f85794ea'}",
+      "only in test results": "{'686f8bab82186751f8579d5b', '686f98e082186751f857e080', '686f83e882186751f8577a23', '686f83ec82186751f8577a4f', '686f8bbb82186751f8579dbc', '686f83ee82186751f8577a7f', '686f996082186751f857e2db', '686f995e82186751f857e2d4', '686f8bb482186751f8579d93', '686f98df82186751f857e079'}"
+    },
+    {
+      "original_feed_prompt": "Show scenes of rainy weather.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": {
+              "$in": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7"
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "rainy weather",
+      "only in ground truth results": "{'686f851582186751f8578561', '686f851582186751f857855b', '686f851582186751f857855a', '686f851582186751f8578558', '686f851582186751f8578559', '686f851582186751f857855c', '686f851582186751f857855f', '686f851582186751f857855d', '686f851582186751f8578560', '686f851582186751f857855e'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get records of crowds near an accident scene.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755588004, 13), 'signature': {'hash': b'\\xcciQ\\xfa\\xe4\\x94,hK\\xe4\\x8aV\\xa7\\x0bVL\\x9e\\xb5\\x84Q', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588004, 13)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f859f82186751f8578c88', '686f859f82186751f8578c8d', '686f859f82186751f8578c90', '686f859f82186751f8578c89', '686f859f82186751f8578c87', '686f859f82186751f8578c8a', '686f859f82186751f8578c8f', '686f859f82186751f8578c8b', '686f859f82186751f8578c8c', '686f859f82186751f8578c8e'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for objects that resemble traffic signs.",
+      "content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1755588008, 1), 'signature': {'hash': b'E\\xb9G\\xe2\\xad{\\x88\\xccT%Nj\\x19<]\\xfe=\\xab>\\xc9', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755588008, 1)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "only in ground truth results": "{'686f9cc982186751f857f187', '686f8c3482186751f857a14a', '686f9dfc82186751f857fccf', '686f8c3a82186751f857a168', '686f9dff82186751f857fcdd', '686f9d2e82186751f857f54a', '686f9cc682186751f857f179', '686f9c6582186751f857edc4', '686f9dfc82186751f857fccd', '686f9c6182186751f857edaa'}",
+      "only in test results": "set()"
+    }
+  ],
+  "Overall accuracy": {
+    "Total number of prompts": 5,
+    "Accuracy": 0.0
+  }
+}

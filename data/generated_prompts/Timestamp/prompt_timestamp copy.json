@@ -1,0 +1,18 @@
+{
+  "2025-07-10": ["Show me all detections on 10th July 2025.",
+"Show me all detections before 11th July 2025."],
+  "2025-07-11": ["Show me all detections on 11th July 2025."],
+  "2025-07-14": ["Show me all detections on 14th July 2025.",
+"Show me all detections after 13th July 2025.",
+"Show me all detections 2 days ago from today."],
+  "2025-07-09": ["Show me all detections in the past week."],
+  "24h": ["Show me all detections in the last 24 hours."],
+  "morning": ["Show me all detections in the morning of 10th July 2025."],
+  "afternoon": ["Show me all detections in the afternoon of 10th July 2025"],
+  "evening": ["Show me all detections in the evening of 10th July 2025."],
+  "night": ["Show me all detections at night of 10th July 2025."],
+  "2 periods": ["Show me all detections on 10th and 14th July this year."],
+  "3 periods": ["Show me all detections on 10th and 14th and 21st July this year."],
+  "daytime": ["Show me all detections during daytime on 10th July 2025"],
+  "daytime quarter": ["Show me all detections during daytime in the last quarter."]
+}

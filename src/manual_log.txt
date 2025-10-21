@@ -1,0 +1,3 @@
+1.only include db_info in jinja but return query in final mongodb query
+2.bring in the db_info and response format in jinja, stats are also off but the number of vector search is much fewer. 
+3.remove all VEHICLE in DetectionType for events specific. But does not really solve the problem. But wrong vector search is definitely decreased. 

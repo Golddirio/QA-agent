@@ -1,0 +1,51 @@
+{
+  "stats_for_each": {
+    "Car": [],
+    "Truck": [],
+    "Bus": [],
+    "Van": [],
+    "Motorcycle": [],
+    "Bicycle": [],
+    "Taxi": [
+      {
+        "original_feed_prompt": "Show blue cars.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VColor\\\": 4})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n  },\n \"response_template\": \"There are {count} blue cars.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 4
+            }
+          }
+        ],
+        "ground_truth_count": 1274,
+        "test_result_count": 1099,
+        "match_count": 134,
+        "error": 0.8948194662480377,
+        "accuracy": 0.10518053375196232
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.10518053375196232,
+      "percentage of 100percent accuracy": 0.0,
+      "percentage of above 90percent accuracy": 0.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show blue cars.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VColor\\\": 4})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n  },\n \"response_template\": \"There are {count} blue cars.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VColor": 4
+          }
+        }
+      ],
+      "ground_truth_count": 1274,
+      "test_result_count": 1099,
+      "match_count": 134,
+      "error": 0.8948194662480377,
+      "accuracy": 0.10518053375196232
+    }
+  ]
+}

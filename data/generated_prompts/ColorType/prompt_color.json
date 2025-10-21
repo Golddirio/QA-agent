@@ -1,0 +1,122 @@
+{
+  "white": [
+    "Could you please display white vehicles?",
+    "I wanna see white vehicles, show me what you got.",
+    "Present all white vehicles in the system.",
+    "plz show white vehicles",
+    "List all white vehicles currently detected.",
+    "Show me any white vehicles, thanks!"
+  ],
+  "black": [
+    "Show black vehicles.",
+    "Can you pull up black vehicles for me?",
+    "I need to see all black vehicles available.",
+    "pls find black vehicles",
+    "Display black vehicles that are present.",
+    "Would you kindly present black vehicles in this feed?"
+  ],
+  "gray": [
+    "Show gray vehicles.",
+    "Can I get a look at gray vehicles?",
+    "Display all gray vehicles.",
+    "any gray vehicles around?",
+    "Please show me grey vehicles, if any.",
+    "I'd like to see gray vehicles, thanks."
+  ],
+  "silver": [
+    "Show silver vehicles.",
+    "Could you present silver vehicles?",
+    "Show me silver vehicles pls.",
+    "List silver vehicles on camera.",
+    "Display silver vehicles.",
+    "May I see silver vehicles?"
+  ],
+  "blue": [
+    "Show blue vehicles.",
+    "Hey, can you find blue vehicles?",
+    "Display blue vehicles in the footage.",
+    "blu vehicles plz",
+    "Show me all blue vehicles right.",
+    "Please provide a list of blue vehicles detected."
+  ],
+  "red": [
+    "Show red vehicles.",
+    "Please locate red vehicles.",
+    "red vehicles pls show",
+    "Show me red vehicles captured by the cameras.",
+    "Display all red vehicles available.",
+    "Can you list any red vehicles in the area?"
+  ],
+  "brown": [
+    "Show brown vehicles.",
+    "I'd like to see all brown vehicles.",
+    "pls show brown vehicles",
+    "Display brown vehicles present in the footage.",
+    "Show me any brown vehicles detected.",
+    "Could you list brown vehicles for me?"
+  ],
+  "green": [
+    "Show green vehicles.",
+    "Present green vehicles, please.",
+    "green vehicles show",
+    "Can I see green vehicles on the feed?",
+    "Display green vehicles in the system.",
+    "Please show any green vehicles currently visible."
+  ],
+  "yellow": [
+    "Show yellow vehicles.",
+    "Can you list yellow vehicles, thanks?",
+    "Show me yellow vehicles.",
+    "Display yellow vehicles on the screen.",
+    "I wanna see yellow vehicles, show them.",
+    "Please present yellow vehicles if available."
+  ],
+  "orange": [
+    "Show orange vehicles.",
+    "Could you display orange vehicles for me?",
+    "organge vehicles list plz",
+    "Show all orange vehicles you find.",
+    "Display orange vehicles.",
+    "May I see orange vehicles?"
+  ],
+  "beige": [
+    "Show beige vehicles.",
+    "Can you get beige vehicles on the screen?",
+    "pls show beige vehicles",
+    "Display beige vehicles, thanks.",
+    "Show me beige vehicles.",
+    "Present beige vehicles if any are available."
+  ],
+  "gold": [
+    "Show gold vehicles.",
+    "Display gold vehicles, please.",
+    "Show me gold vehicles.",
+    "gold vehicles pls",
+    "Could you find gold vehicles?",
+    "Present any gold vehicles in the camera's view."
+  ],
+  "maroon": [
+    "Show maroon vehicles.",
+    "Find maroon vehicles and display them.",
+    "Show maroon vehicles.",
+    "maroon vehicles pls show",
+    "Display maroon vehicles captured.",
+    "Can you list maroon vehicles currently visible?"
+  ],
+  "purple": [
+    "Show purple vehicles.",
+    "Display purple vehicles please.",
+    "Show me purple vehicles in the footage.",
+    "purple vehicles list",
+    "Please present purple vehicles.",
+    "I'd like to see purple vehicles on the feed."
+  ],
+  "pink": [
+    "Show pink vehicles.",
+    "Can you display pink vehicles?",
+    "Show me pink vehicles detected.",
+    "pink vehicles pls",
+    "Display any pink vehicles.",
+    "Please list pink vehicles currently in view."
+  ]
+}

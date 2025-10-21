@@ -1,0 +1,318 @@
+// Show cars.
+```
+{
+"mongo_query": {
+    "Detection.MetadataId": "VEHICLE",
+    "Detection.Attributes.VType": 0
+  },
+"query_type": "find",
+"vector_search":{
+    "type": "",
+    "caption": ""
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} red cars at Admiralty Road.",
+"violation_flag": "False",
+"subject": "Vehicle"
+}
+```
+
+// Find white cars and red taxis.
+```
+{
+"mongo_query": {
+    $match: {
+      "Detection.MetadataId": "VEHICLE",
+      $or: [
+        {
+          "Detection.Attributes.VType": 0,
+          "Detection.Attributes.VehicleColor": 0
+        },
+        {
+          "Detection.Attributes.VType": 6,
+          "Detection.Attributes.VehicleColor": 5
+        }
+      ]
+    }
+  },
+"query_type": "find",
+"vector_search":{
+    "type": "",
+    "caption": ""
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} white cars and red taxis.",
+"violation_flag": "False",
+"subject": "Vehicle"
+}
+```
+
+// People wearing long sleeves.
+```
+{
+"mongo_query": {
+    "Detection.MetadataId": "PERSON",
+    "Detection.Attributes.SleeveLength": 1
+  },
+"query_type": "find",
+"vector_search":{
+    "type": "",
+    "caption": ""
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} people wearing long sleeves.",
+"violation_flag": "False",
+"subject": "Person"
+}
+```
+
+// Count by violation type.
+```
+{
+"mongo_query": [
+    {
+      "$match": {
+        "Detection.MetadataId": {
+          "$in": ["ILLEGALPARKING", "OVERSPEEDING", "BEATING_RED_LIGHT", "STOPPED_ON_ROAD", "ILLEGAL_UTURN"]
+        }
+      }
+    },
+    {
+      "$group": {
+        "_id": "$Detection.MetadataId",
+        "count": { "$sum": 1 }
+      }
+    }
+  ],
+"query_type": "aggregate",
+"vector_search":{
+    "type": "",
+    "caption": ""
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} {_id: Detection.MetadataId}.",
+"violation_flag": "True",
+"subject": "None"
+}
+```
+
+// How many vehicles of each type were detected on each location?
+```
+{
+"mongo_query": [
+    {
+      "$match": {
+        "Detection.MetadataId": "VEHICLE"
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "LocationId": "$LocationId",
+          "DetectionAttributesVType": "$Detection.Attributes.VType"
+        },
+        "count": { "$sum": 1 }
+      }
+    }
+  ],
+"query_type": "aggregate",
+"vector_search":{
+    "type": "",
+    "caption": ""
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} vehicles of type {_id: Detection.Attributes.VType} detected at location {_id: LocationId}.",
+"violation_flag": "False",
+"subject": "Vehicle"
+}
+```
+
+// How many vehicles of each type were detected on each vehicle color?
+```
+{
+"mongo_query": [
+  {
+    "$match": {
+      "Detection.MetadataId": "VEHICLE"
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "DetectionAttributesVType": "$Detection.Attributes.VType",
+        "DetectionAttributesVehicleColor": "$Detection.Attributes.VehicleColor"
+      },
+      "count": { "$sum": 1 }
+    }
+  }
+],
+"query_type": "aggregate",
+"vector_search": {
+  "type": "",
+  "caption": ""
+},
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} vehicles of type {_id: Detection.Attributes.VType} with color {_id: Detection.Attributes.VehicleColor}.",
+"violation_flag": "False",
+"subject": "Vehicle"
+}
+```
+
+// How many vehicles of each type were detected on each day last year?
+```
+{
+"mongo_query": [
+  {
+    "$match": {
+      "Detection.MetadataId": "VEHICLE",
+      "Timestamp": {
+        "$gte": "2024-01-01T00:00:00{utc_offset}",
+        "$lt": "2024-12-31T00:00:00{utc_offset}"
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": {
+        "dateToString": {
+          "$dateToString": {
+            "format": "%Y-%m-%d",
+            "date": "$TimeStamp"
+          }
+        },
+        "DetectionAttributesVType": "$Detection.Attributes.VType"
+      },
+      "count": { "$sum": 1 }
+    }
+  }
+],
+"query_type": "aggregate",
+"vector_search": {
+  "type": "",
+  "caption": ""
+},
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} vehicles of type {_id: Detection.Attributes.VType} detected on {_id: dateToString}.",
+"violation_flag": "False",
+"subject": "Vehicle"
+}
+```
+
+// What is the max speed of all overspeeding cars?
+```
+{
+"mongo_query": [
+  {
+    "$match": {
+      "Detection.MetadataId": "OVERSPEEDING",
+      "Detection.Attributes.VType": 0
+    }
+  },
+  {
+    "$group": {
+      "_id": null,
+      "maxSpeed": { "$max": "$Detection.Attributes.Speed" }
+    }
+  }
+],
+"query_type": "aggregate",
+"vector_search": {
+  "type": "",
+  "caption": ""
+},
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "The maximum speed of all overspeeding cars is {maxSpeed} km/h.",
+"violation_flag": "True",
+"subject": "Vehicle"
+}
+```
+
+// Red cars at intersection.
+```
+{
+"mongo_query": {
+    "Detection.MetadataId": "VEHICLE",
+    "Detection.Attributes.VType": 0,
+    "Detection.Attributes.Color": 5
+  },
+"query_type": "find",
+"vector_search":{
+    "type": "vehicle",
+    "caption": "at intersection"
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} red cars at intersection.",
+"violation_flag": "False",
+"subject": "Vehicle"
+}
+```
+
+// Show white cars with broken windshields.
+```
+{
+"mongo_query": {
+    "Detection.MetadataId": "VEHICLE",
+    "Detection.Attributes.VType": 0,
+    "Detection.Attributes.VehicleColor": 0
+  },
+"query_type": "find",
+"vector_search":{
+    "type": "vehicle",
+    "caption": "cars with broken windshields"
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} white cars with broken windshields.",
+"violation_flag": "False",
+"subject": "Vehicle"
+}
+```
+// Reason: hybrid - white cars in db_schema, broken windshields not in db_schema
+
+// Search for broken glass on road.
+```
+{
+"mongo_query": {},
+"query_type": "find",
+"vector_search":{
+    "type": "scene",
+    "caption": "broken glass on road"
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} scenes for broken glass on road.",
+"violation_flag": "False",
+"subject": "None"
+}
+```
+// Reason: vector only - broken glass not in db_schema
+
+// Show all person on footpath for 2 seconds.
+```
+{
+"mongo_query": {
+    "Detection.MetadataId": "PERSON",
+    "Detection.Attributes.regions.region_name": 0,
+    "Detection.Attributes.regions.time_in_region": 2
+  },
+"query_type": "find",
+"vector_search":{
+    "type": "",
+    "caption": ""
+  },
+"post_query": {},
+"normal_chat_or_guardrail": "No",
+"response_template": "There are {count} persons on footpath for 2 seconds.",
+"violation_flag": "False",
+"subject": "Person"
+}
+```

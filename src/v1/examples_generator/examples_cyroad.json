@@ -1,0 +1,87 @@
+{
+    "Example 1": {
+        "user_query": "Show red vehicles.",
+        "response": {
+            "mongo_query": {
+                "Detection.VColor": 5
+            },
+            "query_type": "find",
+            "vector_search": {
+                "type": "",
+                "caption": ""
+            },
+            "response_template": "There are {count} red vehicles.",
+            "violation_flag": "False",
+            "subject": "Vehicle"
+        }
+    },
+    "Example 2": {
+        "user_query": "Red cars at Admiralty Road.",
+        "response": {
+            "mongo_query": {
+                "$and": [
+                    { "Detection.VColor": 5 },
+                    { "Detection.VType": 0 },
+                    { "LocationId": 1 }
+                ] 
+            },
+            "query_type": "find",
+            "vector_search": {
+                "type": "",
+                "caption": ""
+            },
+            "response_template": "There are {count} red cars at Admiralty Road.",
+            "violation_flag": "False",
+            "subject": "Vehicle"
+        }
+    },
+    "Example 3": {
+        "user_query": "Count by violation type.",
+        "response": {
+            "mongo_query": [
+                {
+                    "$match": {
+                    "Detection.DetectionType": {
+                        "$in": [4, 5, 7, 8, 10]
+                    }
+                    }
+                },
+                {
+                    "$group": {
+                    "_id": "$Detection.DetectionType",
+                    "count": { "$sum": 1 }
+                    }
+                }
+            ],
+            "query_type": "aggregate",
+            "vector_search":{
+                "type": "",
+                "caption": ""
+            },
+            "response_template": "There are {count} {_id: Detection.DetectionType}.",
+            "violation_flag": "True",
+            "subject": "None"
+        }
+    },
+    "Example 4": {
+        "user_query": "All events on July 11 or July 18, 2025.",
+        "response": {
+            "mongo_query": [
+                {
+                    "$match": {
+                        "Detection.DetectionType": "DT_VEHICLE",
+                        "Detection.VehicleType": "VT_CAR",
+                        "Detection.VehicleColor": "VC_BLUE"
+                    }
+                }
+            ],
+            "vector_search": {
+                "type": "scene",
+                "caption": "colorful balloons on the top of a car"
+            },
+            "detections": [
+                "DT_VEHICLE"
+            ]
+        }
+    }
+}

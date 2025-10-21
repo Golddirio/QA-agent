@@ -1,0 +1,588 @@
+{
+  "vehicle": [
+    {
+      "original_query": "Search for a blue motorcycle with a broken mirror.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VColor\\\": 4},{\\\"Detection.VType\\\": 4}]})\",\n \"vector_search\":{\n  \"type\": \"vehicle\",\n  \"caption\": \"motorcycle with a broken mirror\"\n },\n \"response_template\": \"There are {count} blue motorcycles with broken mirrors.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 4
+              },
+              {
+                "Detection.VType": 4
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "motorcycle with a broken mirror",
+      "results": [
+        {
+          "_id": "686f842b82186751f8577e8c"
+        },
+        {
+          "_id": "686f91b582186751f857cf2f"
+        },
+        {
+          "_id": "686f842d82186751f8577e9a"
+        },
+        {
+          "_id": "686f91ba82186751f857cf61"
+        },
+        {
+          "_id": "686f84e982186751f857834e"
+        },
+        {
+          "_id": "686f93a582186751f857dae8"
+        },
+        {
+          "_id": "686f841882186751f8577d75"
+        },
+        {
+          "_id": "686f917a82186751f857cc9d"
+        },
+        {
+          "_id": "686f8d1882186751f857a971"
+        },
+        {
+          "_id": "686f9d3b82186751f857f5ca"
+        }
+      ],
+      "response": "There are 10 blue motorcycles with broken mirrors."
+    },
+    {
+      "original_query": "Show all buses with faded paint.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VType\\\": 2}]})\",\n \"vector_search\":{\n  \"type\": \"vehicle\",\n  \"caption\": \"buses with faded paint\"\n },\n \"response_template\": \"There are {count} buses with faded paint.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 2
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "buses with faded paint",
+      "results": [
+        {
+          "_id": "686f8ac582186751f8579511"
+        },
+        {
+          "_id": "686f93eb82186751f857dd44"
+        },
+        {
+          "_id": "686f8aa782186751f857925e"
+        },
+        {
+          "_id": "686f93c682186751f857dc24"
+        },
+        {
+          "_id": "686f8aac82186751f85792cb"
+        },
+        {
+          "_id": "686f93ce82186751f857dc70"
+        },
+        {
+          "_id": "686f8abb82186751f857945e"
+        },
+        {
+          "_id": "686f93e482186751f857dd04"
+        },
+        {
+          "_id": "686f8a9682186751f857908e"
+        },
+        {
+          "_id": "686f93a782186751f857daf1"
+        }
+      ],
+      "response": "There are 10 buses with faded paint."
+    },
+    {
+      "original_query": "Show cars with only one tyre.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VType\\\": 0}]})\",\n \"vector_search\":{\n  \"type\": \"vehicle\",\n  \"caption\": \"cars with only one tyre\"\n },\n \"response_template\": \"There are {count} cars with only one tyre.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 0
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "cars with only one tyre",
+      "results": [
+        {
+          "_id": "686f844082186751f8577faf"
+        },
+        {
+          "_id": "686f91f682186751f857d187"
+        },
+        {
+          "_id": "686f8ab882186751f8579423"
+        },
+        {
+          "_id": "686f93e282186751f857dcf6"
+        },
+        {
+          "_id": "686f8aa882186751f8579273"
+        },
+        {
+          "_id": "686f9baa82186751f857e4de"
+        },
+        {
+          "_id": "686f83ed82186751f8577a67"
+        },
+        {
+          "_id": "686f90e882186751f857c6b4"
+        },
+        {
+          "_id": "686f858682186751f8578b2d"
+        },
+        {
+          "_id": "686f918682186751f857cd1b"
+        }
+      ],
+      "response": "There are 10 cars with only one tyre."
+    },
+    {
+      "original_query": "Show white cars with broken windshields.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VType\\\": 0},{\\\"Detection.VColor\\\": 0}]})\",\n \"vector_search\":{\n  \"type\": \"vehicle\",\n  \"caption\": \"cars with broken windshields\"\n },\n \"response_template\": \"There are {count} white cars with broken windshields.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 0
+              },
+              {
+                "Detection.VColor": 0
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "cars with broken windshields",
+      "results": [
+        {
+          "_id": "686f858682186751f8578b2d"
+        },
+        {
+          "_id": "686f918682186751f857cd1b"
+        },
+        {
+          "_id": "686f8cda82186751f857a718"
+        },
+        {
+          "_id": "686f9cfe82186751f857f375"
+        },
+        {
+          "_id": "686f8ef882186751f857b911"
+        },
+        {
+          "_id": "686f8f6082186751f857bd16"
+        },
+        {
+          "_id": "686f8ccd82186751f857a684"
+        },
+        {
+          "_id": "686f9cf482186751f857f2dc"
+        },
+        {
+          "_id": "686f8c7082186751f857a353"
+        },
+        {
+          "_id": "686f9c9982186751f857efb0"
+        }
+      ],
+      "response": "There are 10 white cars with broken windshields."
+    },
+    {
+      "original_query": "Show yellow taxis with rooftop luggage.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VType\\\": 6},{\\\"Detection.VColor\\\": 8}]})\",\n \"vector_search\":{\n  \"type\": \"vehicle\",\n  \"caption\": \"taxis with rooftop luggage\"\n },\n \"response_template\": \"There are {count} yellow taxis with rooftop luggage.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 6
+              },
+              {
+                "Detection.VColor": 8
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "taxis with rooftop luggage",
+      "results": [
+        {
+          "_id": "686f8c8582186751f857a46f"
+        },
+        {
+          "_id": "686f9cac82186751f857f0cd"
+        },
+        {
+          "_id": "686f8cef82186751f857a830"
+        },
+        {
+          "_id": "686f9d1282186751f857f48d"
+        },
+        {
+          "_id": "686f8f0d82186751f857ba67"
+        },
+        {
+          "_id": "686f840782186751f8577c1e"
+        },
+        {
+          "_id": "686f913582186751f857c9b0"
+        },
+        {
+          "_id": "686f8cef82186751f857a829"
+        },
+        {
+          "_id": "686f9d1182186751f857f486"
+        },
+        {
+          "_id": "686f8cf082186751f857a836"
+        }
+      ],
+      "response": "There are 10 yellow taxis with rooftop luggage."
+    }
+  ],
+  "person": [
+    {
+      "original_query": "Show a woman in a red dress crossing the road.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 1}]})\",\n \"vector_search\":{\n  \"type\": \"person\",\n  \"caption\": \"a woman in a red dress crossing the road\"\n },\n \"response_template\": \"There are {count} instances of a woman in a red dress crossing the road.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "a woman in a red dress crossing the road",
+      "results": null,
+      "response": "There are 0 instances of a woman in a red dress crossing the road."
+    },
+    {
+      "original_query": "Get a person carrying two grocery bags.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 1}]})\",\n \"vector_search\":{\n  \"type\": \"person\",\n  \"caption\": \"person carrying two grocery bags\"\n },\n \"response_template\": \"There are {count} persons carrying two grocery bags.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "person carrying two grocery bags",
+      "results": null,
+      "response": "There are 0 persons carrying two grocery bags."
+    },
+    {
+      "original_query": "Show a child on a bicycle.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 1}]})\",\n \"vector_search\":{\n  \"type\": \"person\",\n  \"caption\": \"child on a bicycle\"\n },\n \"response_template\": \"There are {count} children on bicycles.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "child on a bicycle",
+      "results": null,
+      "response": "There are 0 children on bicycles."
+    },
+    {
+      "original_query": "Look for people carrying a kid.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 1}]})\",\n \"vector_search\":{\n  \"type\": \"person\",\n  \"caption\": \"people carrying a kid\"\n },\n \"response_template\": \"There are {count} people carrying a kid.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "people carrying a kid",
+      "results": null,
+      "response": "There are 0 people carrying a kid."
+    },
+    {
+      "original_query": "Find a person wearing a blue raincoat, black pants waiting near a bus stop on 31st October 2024 from  8pm to 9pm.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\": 1},{\\\"Timestamp\\\":{\\\"$gte\\\": ISODate(\\\"2024-10-31T20:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-10-31T21:00:00Z\\\")}}]})\",\n \"vector_search\":{\n  \"type\": \"person\",\n  \"caption\": \"person wearing a blue raincoat, black pants waiting near a bus stop\"\n },\n \"response_template\": \"There are {count} persons wearing a blue raincoat, black pants waiting near a bus stop between 8pm and 9pm on 31st October 2024.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-10-31 20:00:00+00:00",
+                  "$lt": "2024-10-31 21:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "person wearing a blue raincoat, black pants waiting near a bus stop",
+      "results": null,
+      "response": "There are 0 persons wearing a blue raincoat, black pants waiting near a bus stop between 8pm and 9pm on 31st October 2024."
+    }
+  ],
+  "scene": [
+    {
+      "original_query": "Find features with similar color and structure to yellow road markings.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({})\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"yellow road markings\"\n },\n \"response_template\": \"There are {count} scenes with features similar to yellow road markings.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "yellow road markings",
+      "results": [
+        {
+          "_id": "686f8f4882186751f857bc22"
+        },
+        {
+          "_id": "686f8d2882186751f857a9ea"
+        },
+        {
+          "_id": "686f9d4c82186751f857f645"
+        },
+        {
+          "_id": "686f8cbf82186751f857a620"
+        },
+        {
+          "_id": "686f9ce482186751f857f27b"
+        },
+        {
+          "_id": "686f8ed982186751f857b84a"
+        },
+        {
+          "_id": "686f8cbe82186751f857a61e"
+        },
+        {
+          "_id": "686f9ce682186751f857f281"
+        },
+        {
+          "_id": "686f8b8182186751f8579c55"
+        },
+        {
+          "_id": "686f9c0482186751f857e9b2"
+        }
+      ],
+      "response": "There are 10 scenes with features similar to yellow road markings."
+    },
+    {
+      "original_query": "Search for broken glass and vehicle parts on road.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({})\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"broken glass and vehicle parts on road\"\n },\n \"response_template\": \"There are {count} scenes for broken glass and vehicle parts on road.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "broken glass and vehicle parts on road",
+      "results": [
+        {
+          "_id": "686f9df182186751f857fc8f"
+        },
+        {
+          "_id": "686f9df182186751f857fc90"
+        },
+        {
+          "_id": "686f9d1e82186751f857f4f8"
+        },
+        {
+          "_id": "686f9d1e82186751f857f4f9"
+        },
+        {
+          "_id": "686f9cb882186751f857f130"
+        },
+        {
+          "_id": "686f8ac282186751f85794ea"
+        },
+        {
+          "_id": "686f8ac282186751f85794eb"
+        },
+        {
+          "_id": "686f9bb982186751f857e5e7"
+        },
+        {
+          "_id": "686f9bb982186751f857e5e8"
+        },
+        {
+          "_id": "686f9d8682186751f857f8be"
+        }
+      ],
+      "response": "There are 10 scenes for broken glass and vehicle parts on road."
+    },
+    {
+      "original_query": "Show scenes of rainy weather.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({})\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"rainy weather\"\n },\n \"response_template\": \"There are {count} scenes of rainy weather.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "rainy weather",
+      "results": [
+        {
+          "_id": "686f851582186751f8578558"
+        },
+        {
+          "_id": "686f851582186751f8578559"
+        },
+        {
+          "_id": "686f851582186751f857855a"
+        },
+        {
+          "_id": "686f851582186751f857855b"
+        },
+        {
+          "_id": "686f851582186751f857855c"
+        },
+        {
+          "_id": "686f851582186751f857855d"
+        },
+        {
+          "_id": "686f851582186751f857855e"
+        },
+        {
+          "_id": "686f851582186751f857855f"
+        },
+        {
+          "_id": "686f851582186751f8578560"
+        },
+        {
+          "_id": "686f851582186751f8578561"
+        }
+      ],
+      "response": "There are 10 scenes of rainy weather."
+    },
+    {
+      "original_query": "Get records of crowds near an accident scene.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({})\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"crowds near an accident scene\"\n },\n \"response_template\": \"There are {count} scenes for crowds near an accident scene.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "crowds near an accident scene",
+      "results": [
+        {
+          "_id": "686f859f82186751f8578c87"
+        },
+        {
+          "_id": "686f859f82186751f8578c88"
+        },
+        {
+          "_id": "686f859f82186751f8578c89"
+        },
+        {
+          "_id": "686f859f82186751f8578c8a"
+        },
+        {
+          "_id": "686f859f82186751f8578c8b"
+        },
+        {
+          "_id": "686f859f82186751f8578c8c"
+        },
+        {
+          "_id": "686f859f82186751f8578c8d"
+        },
+        {
+          "_id": "686f859f82186751f8578c8e"
+        },
+        {
+          "_id": "686f859f82186751f8578c8f"
+        },
+        {
+          "_id": "686f859f82186751f8578c90"
+        }
+      ],
+      "response": "There are 10 scenes for crowds near an accident scene."
+    },
+    {
+      "original_query": "Search for objects that resemble traffic signs.",
+      "final_content": "{\n \"mongo_query\": \"db.t.find({})\",\n \"vector_search\":{\n  \"type\": \"scene\",\n  \"caption\": \"objects that resemble traffic signs\"\n },\n \"response_template\": \"There are {count} scenes for objects that resemble traffic signs.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "objects that resemble traffic signs",
+      "results": [
+        {
+          "_id": "686f9dff82186751f857fcdd"
+        },
+        {
+          "_id": "686f9cc982186751f857f187"
+        },
+        {
+          "_id": "686f9dfc82186751f857fccd"
+        },
+        {
+          "_id": "686f8c3a82186751f857a168"
+        },
+        {
+          "_id": "686f9c6582186751f857edc4"
+        },
+        {
+          "_id": "686f9cc682186751f857f179"
+        },
+        {
+          "_id": "686f8c3482186751f857a14a"
+        },
+        {
+          "_id": "686f9c6182186751f857edaa"
+        },
+        {
+          "_id": "686f9dfc82186751f857fccf"
+        },
+        {
+          "_id": "686f9d2e82186751f857f54a"
+        }
+      ],
+      "response": "There are 10 scenes for objects that resemble traffic signs."
+    }
+  ]
+}

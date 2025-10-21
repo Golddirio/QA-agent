@@ -1,0 +1,63 @@
+{
+  "Car": [
+    "Show cars.",
+    "Show automobiles.",
+    "Show sports cars.",
+    "Show caars.",
+    "Show compact cars."
+  ],
+  "Truck": [
+    "Show trucks.",
+    "Show lorries.",
+    "Show truckk.",
+    "Show big rigs.",
+    "Show truks.",
+    "Show freight trucks."
+  ],
+  "Bus": [
+    "Show buses.",
+    "Show bus.",
+    "Show city buses.",
+    "Show school buses.",
+    "Show busses.",
+    "Show double decker buses.",
+    "Show charter buses."
+  ],
+  "Van": [
+    "Show vans.",
+    "Show minivans.",
+    "Show cargo vans.",
+    "Show big vans.",
+    "Show small vans.",
+    "Show vaans.",
+    "Show van."
+  ],
+  "Motorcycle": [
+    "Show motorcycles.",
+    "Show motorbikes.",
+    "Show Motorcycle.",
+    "Show scooters.",
+    "Show motor cycles.",
+    "Show motos.",
+    "Show Harleys."
+  ],
+  "Bicycle": [
+    "Show bicycles.",
+    "Show bikes.",
+    "Show bicycls.",
+    "Show pedal bikes."
+  ],
+  "Taxi": [
+    "Show taxis.",
+    "Show cabs.",
+    "Show taxicabs.",
+    "Show hackney carriages.",
+    "Show cabbies.",
+    "Show taxies.",
+    "Show Ubers."
+  ],
+  "Other": [
+  ],
+  "Unknown": [
+  ]
+}

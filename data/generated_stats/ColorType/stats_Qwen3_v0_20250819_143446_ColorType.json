@@ -1,0 +1,133 @@
+{
+  "stats_for_each": {
+    "white": [],
+    "black": [],
+    "gray": [],
+    "silver": [],
+    "blue": [],
+    "red": [
+      {
+        "original_feed_prompt": "Get me red double-decker buses with license plate ending with \"789\"",
+        "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755585271, 7), 'signature': {'hash': b'\\xbf?Nbd\\xa1\\xfe\\xd7\\x9e\\x85Z!\\xa1\\xfe=\\\\#\\xb3\\x8f\\xd6', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755585271, 7)}",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 200,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "brown": [],
+    "green": [
+      {
+        "original_feed_prompt": "Retrieve  green vehicles with the text \"tomhouses\" on them",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 7,
+              "Detection.Text": {
+                "$regex": "tomhouses",
+                "$options": "i"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 292,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "yellow": [],
+    "orange": [],
+    "beige": [],
+    "gold": [],
+    "maroon": [],
+    "purple": [],
+    "pink": [
+      {
+        "original_feed_prompt": "Find vehicles with the same colour as a  pink minibus.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 14
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 343,
+        "test_result_count": 343,
+        "match_count": 343,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "unclassified": []
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Get me red double-decker buses with license plate ending with \"789\"",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755585271, 7), 'signature': {'hash': b'\\xbf?Nbd\\xa1\\xfe\\xd7\\x9e\\x85Z!\\xa1\\xfe=\\\\#\\xb3\\x8f\\xd6', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755585271, 7)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 200,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Retrieve  green vehicles with the text \"tomhouses\" on them",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VColor": 7,
+            "Detection.Text": {
+              "$regex": "tomhouses",
+              "$options": "i"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 292,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Find vehicles with the same colour as a  pink minibus.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VColor": 14
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 343,
+      "test_result_count": 343,
+      "match_count": 343,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

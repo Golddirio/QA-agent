@@ -1,0 +1,542 @@
+{
+  "stats_for_each": {
+    "and": [
+      {
+        "original_feed_prompt": "Find gray bicycles and black trucks involved in illegal parking ",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  4
+                ]
+              },
+              "$or": [
+                {
+                  "Detection.VType": 5,
+                  "Detection.VColor": 2
+                },
+                {
+                  "Detection.VType": 1,
+                  "Detection.VColor": 1
+                }
+              ]
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and2": [
+      {
+        "original_feed_prompt": "Search for all instances of vehicles with license plate \"SYN5079C\" having text \"SINGAPORE\" pasted on them ",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.LicensePlate": {
+                "$regex": "SYN5079C",
+                "$options": "i"
+              },
+              "Detection.Text": {
+                "$regex": "SINGAPORE",
+                "$options": "i"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and3": [
+      {
+        "original_feed_prompt": "Search for illegal parking incidents for a black SUV with license plate ABC1234.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 4,
+              "Detection.VColor": 1,
+              "Detection.VType": 0,
+              "Detection.LicensePlate": {
+                "$regex": "ABC1234",
+                "$options": "i"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and4": [
+      {
+        "original_feed_prompt": "Look for maroon minibuses detected on 2nd August 2024.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 2,
+              "Timestamp": {
+                "$gte": "2024-08-02 00:00:00+05:30",
+                "$lte": "2024-08-02 23:59:59+05:30"
+              },
+              "Detection.DetectionType": 0,
+              "Detection.VType": 1,
+              "Detection.VColor": 12
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and5": [
+      {
+        "original_feed_prompt": "Find a red bus with license plate LMN9012 recorded on 12th jan 2025 from 8 am to 6 pm.",
+        "content": "unknown operator: $and, full error: {'ok': 0.0, 'errmsg': 'unknown operator: $and', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1755585931, 11), 'signature': {'hash': b'\\xbe^\\x8aa$\\xef\\x88\\x9a\\xdeB\\xd8\\xfd\\x8eR\\xeb\\x07\\x04\\xb7\\xcb\\x14', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755585931, 11)}",
+        "results": null,
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and6": [
+      {
+        "original_feed_prompt": " Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  9
+                ]
+              },
+              "LocationId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "Timestamp": {
+                "$gte": "2024-10-11 00:00:00+05:30",
+                "$lte": "2024-10-11 23:59:59+05:30"
+              },
+              "Detection.DetectionType": 5,
+              "Detection.VType": 4,
+              "Detection.Speed": {
+                "$gte": 90.0,
+                "$lte": 100.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and7": [
+      {
+        "original_feed_prompt": "Look for silver vans that beat the red light  on 15th Jan 2025 between 2 pm and 6 pm.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$in": [
+                  1,
+                  2,
+                  "VSID_WYOMING_TOWNSQUARE_CAM_2",
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "LocationId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "Timestamp": {
+                "$gte": "2025-01-15 14:00:00+05:30",
+                "$lte": "2025-01-15 18:00:00+05:30"
+              },
+              "Detection.DetectionType": 7,
+              "Detection.VType": 3,
+              "Detection.VColor": 3
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and8": [
+      {
+        "original_feed_prompt": "Get me records of vehicles illegally parked on the road yesterday for more than 5 hours.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "Detection.DetectionType": 4,
+              "Detection.Duration": {
+                "$gt": "05:00:00"
+              },
+              "Timestamp": {
+                "$gte": "2025-08-18 00:00:00+05:30",
+                "$lte": "2025-08-18 23:59:59+05:30"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and or": [
+      {
+        "original_feed_prompt": "List text detections involving trucks and buses from 11am to 12pm.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Timestamp": {
+                "$gte": "2025-08-19 11:00:00+05:30",
+                "$lte": "2025-08-19 12:00:00+05:30"
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  2
+                ]
+              },
+              "Detection.VType": {
+                "$in": [
+                  1,
+                  2
+                ]
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 201,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "not": [
+      {
+        "original_feed_prompt": "Find a blue sedan with license plate 'GHIJ2345' observed making an illegal U-turn at a pedestrian crossing on March 8th 2025 between 8 am and 3:30 pm with a speed of 75 km/h.",
+        "content": "unknown operator: $and, full error: {'ok': 0.0, 'errmsg': 'unknown operator: $and', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1755585978, 21), 'signature': {'hash': b'K\\xe6/3)\\x18\\x1cV\\xa7Mq\\x85\\x0c#\\xf2~\\xcf5\\x04\\xad', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755585978, 21)}",
+        "results": null,
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 10,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and or not": [
+      {
+        "original_feed_prompt": "Show motorcycles illegally parked at 10 pm on 12th Jan 2025 near traffic lights.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": 1,
+              "LocationId": 1,
+              "Timestamp": {
+                "$gte": "2025-01-12 22:00:00+05:30",
+                "$lte": "2025-01-12 22:05:00+05:30"
+              },
+              "Detection.DetectionType": 4,
+              "Detection.VType": 4
+            }
+          }
+        ],
+        "vector type": "scene",
+        "vector caption": "motorcycle illegally parked near traffic lights",
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and9": [
+      {
+        "original_feed_prompt": "List all yellow cars with stripes and license plate PQR678 that were speeding on 15th October 2024.",
+        "content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.LicensePlate\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755585998, 14), 'signature': {'hash': b'\\xdb\\xa4H\\x1b+\\x17sf\\xcd\\xc6\\xb6]\\x91\\xe4\\xaa\\x18\\xf6\" \\x00', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755585998, 14)}",
+        "results": null,
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and10": [
+      {
+        "original_feed_prompt": "    Identify cases of illegal parking and overspeeding for trucks at a busy intersection from 12pm to 3pm today.",
+        "content": "",
+        "results": [],
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": {
+                "$in": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "Timestamp": {
+                "$gte": "2025-08-19 12:00:00+05:30",
+                "$lte": "2025-08-19 15:00:00+05:30"
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  4,
+                  5
+                ]
+              },
+              "Detection.VType": 1
+            }
+          }
+        ],
+        "vector type": "scene",
+        "vector caption": "busy intersection",
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Find gray bicycles and black trucks involved in illegal parking ",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4
+              ]
+            },
+            "$or": [
+              {
+                "Detection.VType": 5,
+                "Detection.VColor": 2
+              },
+              {
+                "Detection.VType": 1,
+                "Detection.VColor": 1
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 4,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Search for all instances of vehicles with license plate \"SYN5079C\" having text \"SINGAPORE\" pasted on them ",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.LicensePlate": {
+              "$regex": "SYN5079C",
+              "$options": "i"
+            },
+            "Detection.Text": {
+              "$regex": "SINGAPORE",
+              "$options": "i"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Search for illegal parking incidents for a black SUV with license plate ABC1234.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4,
+            "Detection.VColor": 1,
+            "Detection.VType": 0,
+            "Detection.LicensePlate": {
+              "$regex": "ABC1234",
+              "$options": "i"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Look for maroon minibuses detected on 2nd August 2024.",
+      "content": "",
+      "results": [],
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 2,
+            "Timestamp": {
+              "$gte": "2024-08-02 00:00:00+05:30",
+              "$lte": "2024-08-02 23:59:59+05:30"
+            },
+            "Detection.DetectionType": 0,
+            "Detection.VType": 1,
+            "Detection.VColor": 12
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Find a red bus with license plate LMN9012 recorded on 12th jan 2025 from 8 am to 6 pm.",
+      "content": "unknown operator: $and, full error: {'ok': 0.0, 'errmsg': 'unknown operator: $and', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1755585931, 11), 'signature': {'hash': b'\\xbe^\\x8aa$\\xef\\x88\\x9a\\xdeB\\xd8\\xfd\\x8eR\\xeb\\x07\\x04\\xb7\\xcb\\x14', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755585931, 11)}",
+      "results": null,
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

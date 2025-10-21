@@ -1,0 +1,347 @@
+{
+  "max_parking_duration_per_lot_ayer_rajah": [
+    {
+      "original_query": "Get the maximum parking duration for each parking lot number at Ayer Rajah.",
+      "final_content": "Failed to parse pipeline using ast.literal_eval: Missing value for object property, expected \":\"",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "red_car_violations_by_location": [
+    {
+      "original_query": "Find the total number of red cars involved in violations grouped by location.",
+      "final_content": "Failed to parse pipeline using ast.literal_eval: Missing value for object property, expected \":\"",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null,
+      "response": null
+    }
+  ],
+  "violation_count_by_vehicle_color": [
+    {
+      "original_query": "Group all violations by vehicle color and count the number of events in each color group.",
+      "final_content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"Detection.DetectionType\\\":{\\\"$in\\\":[4,5,7,8,10]}}},{\\\"$group\\\":{\\\"_id\\\": \\\"$Detection.VColor\\\", \\\"count\\\":{\\\"$sum\\\": 1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} violations in {_id: Detection.VColor} color group.\",\n \"violation_flag\": \"True\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            }
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.VColor",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [
+        {
+          "_id": 4,
+          "count": 20
+        },
+        {
+          "_id": 1,
+          "count": 104
+        },
+        {
+          "_id": 3,
+          "count": 30
+        },
+        {
+          "_id": 6,
+          "count": 7
+        },
+        {
+          "_id": 9,
+          "count": 4
+        },
+        {
+          "_id": 8,
+          "count": 5
+        },
+        {
+          "_id": 7,
+          "count": 13
+        },
+        {
+          "_id": 5,
+          "count": 21
+        },
+        {
+          "_id": 13,
+          "count": 2
+        },
+        {
+          "_id": 11,
+          "count": 4
+        },
+        {
+          "_id": 2,
+          "count": 51
+        },
+        {
+          "_id": 0,
+          "count": 97
+        },
+        {
+          "_id": 12,
+          "count": 16
+        }
+      ],
+      "response": "There are 20 violations in Blue color group.; There are 104 violations in Black color group.; There are 30 violations in Silver color group.; There are 7 violations in Brown color group.; There are 4 violations in Orange color group.; There are 5 violations in Yellow color group.; There are 13 violations in Green color group.; There are 21 violations in Red color group.; There are 2 violations in Purple color group.; There are 4 violations in Gold color group.; There are 51 violations in Gray color group.; There are 97 violations in White color group.; There are 16 violations in Maroon color group."
+    }
+  ],
+  "unique_license_plates_overspeeding_jalan_bukit_merah": [
+    {
+      "original_query": "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?",
+      "final_content": "{\n \"mongo_query\": \"db.t.aggregate([{\\\"$match\\\":{\\\"$and\\\":[{\\\"Detection.DetectionType\\\":5},{\\\"LocationId\\\":4}]}},{\\\"$group\\\":{\\\"_id\\\":\\\"$Detection.LicensePlate\\\",\\\"count\\\":{\\\"$sum\\\":1}}}])\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} different license plates recorded for overspeeding violations at Jalan Bukit Merah.\",\n \"violation_flag\": \"True\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "LocationId": 4
+              }
+            ]
+          }
+        },
+        {
+          "$group": {
+            "_id": "$Detection.LicensePlate",
+            "count": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "results": [
+        {
+          "_id": "SHP7152U",
+          "count": 5
+        },
+        {
+          "_id": "SGZ2552R",
+          "count": 5
+        },
+        {
+          "_id": "SKS9360X",
+          "count": 5
+        },
+        {
+          "_id": "SLE1813X",
+          "count": 4
+        },
+        {
+          "_id": "SMF9490Z",
+          "count": 4
+        },
+        {
+          "_id": "TKS708L",
+          "count": 4
+        },
+        {
+          "_id": "SJJ9658Y",
+          "count": 4
+        },
+        {
+          "_id": "SKR3808S",
+          "count": 5
+        },
+        {
+          "_id": "SFH2756B",
+          "count": 5
+        },
+        {
+          "_id": "",
+          "count": 18
+        },
+        {
+          "_id": "SNF888H",
+          "count": 5
+        },
+        {
+          "_id": "SMP474C",
+          "count": 5
+        },
+        {
+          "_id": "SNC3464T",
+          "count": 4
+        },
+        {
+          "_id": "SJM9553A",
+          "count": 5
+        },
+        {
+          "_id": "SME4006C",
+          "count": 4
+        },
+        {
+          "_id": "SKN4753E",
+          "count": 5
+        },
+        {
+          "_id": "GBD6101H",
+          "count": 17
+        },
+        {
+          "_id": "SJL3138K",
+          "count": 5
+        },
+        {
+          "_id": "SJE6408Z",
+          "count": 4
+        },
+        {
+          "_id": "SLU429U",
+          "count": 4
+        },
+        {
+          "_id": "SLK822U",
+          "count": 4
+        },
+        {
+          "_id": "SLP8701G",
+          "count": 26
+        },
+        {
+          "_id": "SLW8028E",
+          "count": 12
+        },
+        {
+          "_id": "SMA6167D",
+          "count": 4
+        },
+        {
+          "_id": "SLC9088E",
+          "count": 4
+        },
+        {
+          "_id": "SLL4994A",
+          "count": 5
+        },
+        {
+          "_id": "SMD4704B",
+          "count": 4
+        },
+        {
+          "_id": "SJG6011Z",
+          "count": 4
+        },
+        {
+          "_id": "SKC235T",
+          "count": 13
+        },
+        {
+          "_id": "SMQ2811U",
+          "count": 4
+        },
+        {
+          "_id": "SKD314T",
+          "count": 5
+        },
+        {
+          "_id": "SME7348X",
+          "count": 5
+        },
+        {
+          "_id": "SMY4983B",
+          "count": 4
+        },
+        {
+          "_id": "SMM4538S",
+          "count": 13
+        },
+        {
+          "_id": "SLT8262K",
+          "count": 12
+        },
+        {
+          "_id": "SLS9902X",
+          "count": 16
+        },
+        {
+          "_id": "SMJ7027X",
+          "count": 9
+        },
+        {
+          "_id": "SDH8908P",
+          "count": 4
+        },
+        {
+          "_id": "SLN0353R",
+          "count": 5
+        },
+        {
+          "_id": "SMJ3077C",
+          "count": 4
+        },
+        {
+          "_id": "SJM6664H",
+          "count": 5
+        },
+        {
+          "_id": "SMF3950C",
+          "count": 21
+        },
+        {
+          "_id": "SKG3380R",
+          "count": 4
+        },
+        {
+          "_id": "SMA4067Y",
+          "count": 4
+        },
+        {
+          "_id": "PZ37T",
+          "count": 4
+        },
+        {
+          "_id": "SMT6695X",
+          "count": 5
+        },
+        {
+          "_id": "SFV1172T",
+          "count": 5
+        },
+        {
+          "_id": "SLB996Z",
+          "count": 5
+        },
+        {
+          "_id": "GBG9610U",
+          "count": 5
+        },
+        {
+          "_id": "SHC5063A",
+          "count": 5
+        },
+        {
+          "_id": "SCM266X",
+          "count": 5
+        }
+      ],
+      "response": "There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 18 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 17 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 26 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 12 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 13 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 13 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 12 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 16 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 9 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 21 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 4 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah.; There are 5 different license plates recorded for overspeeding violations at Jalan Bukit Merah."
+    }
+  ]
+}

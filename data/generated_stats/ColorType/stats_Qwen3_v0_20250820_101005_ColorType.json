@@ -1,0 +1,395 @@
+{
+  "stats_for_each": {
+    "white": [
+      {
+        "original_feed_prompt": "Show white vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 0
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 5654,
+        "test_result_count": 5557,
+        "match_count": 5557,
+        "error": 0.017155995755217535,
+        "accuracy": 0.9828440042447825
+      }
+    ],
+    "black": [
+      {
+        "original_feed_prompt": "Show black vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 1,
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 5312,
+        "test_result_count": 5312,
+        "match_count": 5312,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "gray": [
+      {
+        "original_feed_prompt": "Show gray vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "VideoSourceId": {
+                "$in": [
+                  1,
+                  2,
+                  "VSID_WYOMING_TOWNSQUARE_CAM_2",
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 2
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4221,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "silver": [
+      {
+        "original_feed_prompt": "Show silver vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 3
+            }
+          }
+        ],
+        "vector type": "vehicle",
+        "vector caption": "silver vehicles",
+        "ground_truth_count": 2735,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "blue": [
+      {
+        "original_feed_prompt": "Show blue vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 4
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 1099,
+        "test_result_count": 1099,
+        "match_count": 1099,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "red": [
+      {
+        "original_feed_prompt": "Show red vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  0,
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VColor": 5
+            }
+          }
+        ],
+        "vector type": "vehicle",
+        "vector caption": "red vehicles",
+        "ground_truth_count": 200,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "brown": [
+      {
+        "original_feed_prompt": "Show brown vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 6
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 203,
+        "test_result_count": 196,
+        "match_count": 196,
+        "error": 0.03448275862068961,
+        "accuracy": 0.9655172413793104
+      }
+    ],
+    "green": [
+      {
+        "original_feed_prompt": "Show green vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VColor": 4,
+              "Detection.DetectionType": 0
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 292,
+        "test_result_count": 1079,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "yellow": [
+      {
+        "original_feed_prompt": "Show yellow vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 8
+            }
+          }
+        ],
+        "vector type": "vehicle",
+        "vector caption": "yellow vehicles",
+        "ground_truth_count": 565,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "orange": [
+      {
+        "original_feed_prompt": "Show orange vehicles.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VColor": 9
+            }
+          }
+        ],
+        "vector type": "vehicle",
+        "vector caption": "orange vehicles",
+        "ground_truth_count": 49,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "beige": [],
+    "gold": [],
+    "maroon": [],
+    "purple": [],
+    "pink": [],
+    "unclassified": []
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show gray vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                "VSID_WYOMING_TOWNSQUARE_CAM_2",
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                0,
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VColor": 2
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 4221,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show silver vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VColor": 3
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "silver vehicles",
+      "ground_truth_count": 2735,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show red vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                0,
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VColor": 5
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "red vehicles",
+      "ground_truth_count": 200,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show green vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.VColor": 4,
+            "Detection.DetectionType": 0
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 292,
+      "test_result_count": 1079,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show yellow vehicles.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VColor": 8
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "yellow vehicles",
+      "ground_truth_count": 565,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

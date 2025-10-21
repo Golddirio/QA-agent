@@ -1,0 +1,217 @@
+{
+  "stats_for_each": {
+    "Admiralty_Road": [
+      {
+        "original_feed_prompt": "Show me all detections at admiralty road.",
+        "content": "db.t.find({ \"LocationId\": 1 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 1
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Wyoming_Townsquare": [
+      {
+        "original_feed_prompt": "Show me all detections at wyoming townsquare.",
+        "content": "db.t.find({ \"LocationId\": 2 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 2
+            }
+          }
+        ],
+        "ground_truth_count": 3507,
+        "test_result_count": 3507,
+        "match_count": 3507,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Ayalon_Highway": [
+      {
+        "original_feed_prompt": "Show me all detections at ayalon highway.",
+        "content": "db.t.find({ \"LocationId\": 3 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 3
+            }
+          }
+        ],
+        "ground_truth_count": 14186,
+        "test_result_count": 14186,
+        "match_count": 14186,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Jalan_Bukit_Merah": [
+      {
+        "original_feed_prompt": "Show me all detections at jalan bukit merah.",
+        "content": "db.t.find({ \"LocationId\": 4 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 4
+            }
+          }
+        ],
+        "ground_truth_count": 45231,
+        "test_result_count": 45231,
+        "match_count": 45231,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Friant_Road": [
+      {
+        "original_feed_prompt": "Show me all detections at friant road.",
+        "content": "db.t.find({ \"LocationId\": 5 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 5
+            }
+          }
+        ],
+        "ground_truth_count": 12875,
+        "test_result_count": 12875,
+        "match_count": 12875,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Ayer_Rajah": [
+      {
+        "original_feed_prompt": "Show me all detections at ayer rajah.",
+        "content": "db.t.find({ \"LocationId\": 6 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 6
+            }
+          }
+        ],
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Tuas_Expressway": [
+      {
+        "original_feed_prompt": "Show me all detections at tuas expressway.",
+        "content": "db.t.find({ \"LocationId\": 7 })",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 7
+            }
+          }
+        ],
+        "ground_truth_count": 9794,
+        "test_result_count": 9794,
+        "match_count": 9794,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.7142857142857143,
+      "percentage of 100percent accuracy": 0.7142857142857143,
+      "percentage of above 90percent accuracy": 0.7142857142857143
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me all detections at admiralty road.",
+      "content": "db.t.find({ \"LocationId\": 1 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 1
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at ayer rajah.",
+      "content": "db.t.find({ \"LocationId\": 6 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 6
+          }
+        }
+      ],
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at wyoming townsquare.",
+      "content": "db.t.find({ \"LocationId\": 2 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 2
+          }
+        }
+      ],
+      "ground_truth_count": 3507,
+      "test_result_count": 3507,
+      "match_count": 3507,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at ayalon highway.",
+      "content": "db.t.find({ \"LocationId\": 3 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 3
+          }
+        }
+      ],
+      "ground_truth_count": 14186,
+      "test_result_count": 14186,
+      "match_count": 14186,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at jalan bukit merah.",
+      "content": "db.t.find({ \"LocationId\": 4 })",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 4
+          }
+        }
+      ],
+      "ground_truth_count": 45231,
+      "test_result_count": 45231,
+      "match_count": 45231,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

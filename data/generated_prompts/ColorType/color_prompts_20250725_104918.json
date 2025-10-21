@@ -1,0 +1,130 @@
+{
+  "white": [
+    "white",
+    "off white",
+    "pure white",
+    "snow white",
+    "whte",
+    "cream white"
+  ],
+  "black": [
+    "black",
+    "jet black",
+    "matte black",
+    "blk",
+    "pitch black",
+    "onyx"
+  ],
+  "gray": [
+    "gray",
+    "grey",
+    "charcoal gray",
+    "light grey",
+    "graphite",
+    "slate gray"
+  ],
+  "silver": [
+    "silver",
+    "metallic silver",
+    "silvr",
+    "bright silver",
+    "shiny silver",
+    "platinum"
+  ],
+  "blue": [
+    "blue",
+    "navy blue",
+    "sky blue",
+    "blu",
+    "royal blue",
+    "light blue"
+  ],
+  "red": [
+    "red",
+    "fire engine red",
+    "crimson",
+    "deep red",
+    "scarlet",
+    "redd"
+  ],
+  "brown": [
+    "brown",
+    "chocolate brown",
+    "brwn",
+    "dark brown",
+    "light brown",
+    "coffee brown"
+  ],
+  "green": [
+    "green",
+    "forest green",
+    "grn",
+    "lime green",
+    "olive green",
+    "dark green"
+  ],
+  "yellow": [
+    "yellow",
+    "canary yellow",
+    "yelow",
+    "lemon yellow",
+    "bright yellow",
+    "golden yellow"
+  ],
+  "orange": [
+    "orange",
+    "burnt orange",
+    "organge",
+    "bright orange",
+    "pumpkin orange",
+    "tangerine"
+  ],
+  "beige": [
+    "beige",
+    "tan",
+    "beije",
+    "cream beige",
+    "light beige",
+    "sand"
+  ],
+  "gold": [
+    "gold",
+    "metallic gold",
+    "golden",
+    "gld",
+    "rose gold",
+    "shiny gold"
+  ],
+  "maroon": [
+    "maroon",
+    "burgundy",
+    "deep maroon",
+    "marroon",
+    "wine red",
+    "dark maroon"
+  ],
+  "purple": [
+    "purple",
+    "violet",
+    "deep purple",
+    "lavender",
+    "purpel",
+    "royal purple"
+  ],
+  "pink": [
+    "pink",
+    "hot pink",
+    "light pink",
+    "pnk",
+    "baby pink",
+    "rose pink"
+  ],
+  "unclassified": [
+    "multicolor",
+    "rainbow",
+    "iridescent",
+    "colorful",
+    "mixed color",
+    "patterned"
+  ]
+}

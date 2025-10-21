@@ -1,0 +1,26 @@
+{
+  "Normal": [
+    "Show me normal events."
+  ],
+  "Person": [
+    "Show me people."
+  ],
+  "Text": [
+    "Show me texts."
+  ],
+  "Illegal_Parking": [
+    "Show me illegal parkings."
+  ],
+  "Overspeeding": [
+    "Show me overspeedings."
+  ],
+  "Beating_Red_Light": [
+    "Show me beating red lights."
+  ],
+  "Stopped_On_Road": [
+    "Show me stoppings on road."
+  ],
+  "Illegal_Uturn": [
+    "Show me illegal uturns."
+  ]
+}

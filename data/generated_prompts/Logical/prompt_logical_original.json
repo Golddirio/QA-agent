@@ -1,0 +1,7 @@
+{
+    "and": ["Find all overspeeding where the vehicle is a red car and the speed exceeds 50 km/h."],
+    "and or": ["Find all violations that either involved a white or black vehicle."],
+    "not": ["Find illegal parking events where the vehicle is not a truck."],
+    "and or not": ["Find events at Ayalon highway where either the detection type is overspeeding or illegal parking, and the vehicle color is not gray."]
+
+}

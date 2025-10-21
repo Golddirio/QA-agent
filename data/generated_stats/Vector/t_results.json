@@ -1,0 +1,389 @@
+{
+  "vehicle": [
+    {
+      "original_query": "Search for a blue motorcycle with a broken mirror.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VType\\\": 4 }, { \\\"Detection.VColor\\\": 4 }, { \\\"Detection.Text\\\": { \\\"$in\\\": [\\\"broken mirror\\\"] } } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",\n        \"caption\": \"blue motorcycle with a broken mirror\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 4
+              },
+              {
+                "Detection.VColor": 4
+              },
+              {
+                "Detection.Text": {
+                  "$in": [
+                    "broken mirror"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "blue motorcycle with a broken mirror",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    },
+    {
+      "original_query": "Show all buses near a school.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VType\\\": 2 }, { \\\"LocationId\\\": { \\\"$in\\\": [2, 4, 5, 6] } } ] })\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"Buses near a school\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 2
+              },
+              {
+                "LocationId": {
+                  "$in": [
+                    2,
+                    4,
+                    5,
+                    6
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "Buses near a school",
+      "count": [
+        {
+          "count": 777
+        }
+      ]
+    },
+    {
+      "original_query": "Show cars stuck in traffic jam.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"Detection.DetectionType\\\": 0, \\\"Detection.VType\\\": 0 })\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"cars stuck in traffic jam\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VType": 0
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "cars stuck in traffic jam",
+      "count": [
+        {
+          "count": 10000
+        }
+      ]
+    },
+    {
+      "original_query": "Show white cars with broken windshields.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 0 }, { \\\"Detection.Text\\\": { \\\"$in\\\": [\\\"broken windshield\\\", \\\"broken windshields\\\"] } } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",\n        \"caption\": \"white cars with broken windshields\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 0
+              },
+              {
+                "Detection.Text": {
+                  "$in": [
+                    "broken windshield",
+                    "broken windshields"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "white cars with broken windshields",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    },
+    {
+      "original_query": "Show yellow taxis with rooftop luggage.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VColor\\\": 8 }, { \\\"Detection.VType\\\": 6 }, { \\\"Detection.Text\\\": { \\\"$in\\\": [\\\"roof\\\", \\\"luggage\\\", \\\"baggage\\\", \\\"trunk\\\"] } } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",\n        \"caption\": \"yellow taxis with rooftop luggage\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VColor": 8
+              },
+              {
+                "Detection.VType": 6
+              },
+              {
+                "Detection.Text": {
+                  "$in": [
+                    "roof",
+                    "luggage",
+                    "baggage",
+                    "trunk"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "yellow taxis with rooftop luggage",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "person": [
+    {
+      "original_query": "Show a woman in a red dress crossing the road.",
+      "final_content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"person\",\n        \"caption\": \"a woman in a red dress crossing the road\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "a woman in a red dress crossing the road",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    },
+    {
+      "original_query": "Get a person carrying two grocery bags.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"Detection.DetectionType\\\": 1, \\\"Detection.Text\\\": { \\\"$in\\\": [\\\"grocery\\\", \\\"bag\\\"] } })\",\n    \"vector_search\": {\n        \"type\": \"person\",\n        \"caption\": \"a person carrying two grocery bags\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 1,
+            "Detection.Text": {
+              "$in": [
+                "grocery",
+                "bag"
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "a person carrying two grocery bags",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    },
+    {
+      "original_query": "Show a child on a bicycle.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: Path 'Detection.VType' needs to be indexed as filter, full error: {'ok': 0.0, 'errmsg': \"PlanExecutor error during aggregation :: caused by :: Path 'Detection.VType' needs to be indexed as filter\", 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1754982083, 2), 'signature': {'hash': b'\\xbc1\\xafH\\xb7\\xcd[\\x94\\x12\\x9e\\x01\\xb2%\\xda\\xe7\\xfcX\\xf4[\\xcf', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1754982083, 2)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "count": null
+    },
+    {
+      "original_query": "Look for people loitering close to the traffic light at noon.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 1 }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-07-16T12:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-07-16T13:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"people loitering close to the traffic light\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-16 12:00:00+00:00",
+                  "$lt": "2025-07-16 13:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "people loitering close to the traffic light",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    },
+    {
+      "original_query": "Find a person wearing a blue raincoat, black pants waiting near a bus stop on 31st October 2024 from  8pm to 9pm.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 1 }, { \\\"Detection.Text\\\": { \\\"$in\\\": [\\\"blue raincoat\\\", \\\"black pants\\\"] } }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2024-10-31T20:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-10-31T21:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"person\",\n        \"caption\": \"a person wearing a blue raincoat, black pants waiting near a bus stop\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              },
+              {
+                "Detection.Text": {
+                  "$in": [
+                    "blue raincoat",
+                    "black pants"
+                  ]
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-10-31 20:00:00+00:00",
+                  "$lt": "2024-10-31 21:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "person",
+      "vector caption": "a person wearing a blue raincoat, black pants waiting near a bus stop",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "scene": [
+    {
+      "original_query": "Find features with similar color and structure to yellow road markings.",
+      "final_content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"yellow road markings\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "yellow road markings",
+      "count": [
+        {
+          "count": 10000
+        }
+      ]
+    },
+    {
+      "original_query": "Search for broken glass and vehicle parts on road.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.Text\\\": { \\\"$in\\\": [\\\"broken glass\\\", \\\"vehicle parts\\\"] } }, { \\\"Detection.DetectionType\\\": 3 } ] })\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"broken glass and vehicle parts on road\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.Text": {
+                  "$in": [
+                    "broken glass",
+                    "vehicle parts"
+                  ]
+                }
+              },
+              {
+                "Detection.DetectionType": 3
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "broken glass and vehicle parts on road",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    },
+    {
+      "original_query": "Show scenes of rainy weather.",
+      "final_content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"rainy weather\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "rainy weather",
+      "count": [
+        {
+          "count": 10000
+        }
+      ]
+    },
+    {
+      "original_query": "Get records of crowds near an accident scene.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 3 }, { \\\"Detection.Text\\\": { \\\"$in\\\": [\\\"accident\\\",\\\"crash\\\",\\\"collision\\\",\\\"wreck\\\"] } } ] })\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"crowds near an accident scene\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 3
+              },
+              {
+                "Detection.Text": {
+                  "$in": [
+                    "accident",
+                    "crash",
+                    "collision",
+                    "wreck"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "crowds near an accident scene",
+      "count": [
+        {
+          "count": 0
+        }
+      ]
+    },
+    {
+      "original_query": "Search for objects that resemble traffic signs.",
+      "final_content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 3 }, { \\\"Detection.Text\\\": { \\\"$ne\\\": null } } ] })\",\n    \"vector_search\": {\n        \"type\": \"scene\",\n        \"caption\": \"objects that resemble traffic signs\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 3
+              },
+              {
+                "Detection.Text": {
+                  "$ne": ""
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "objects that resemble traffic signs",
+      "count": [
+        {
+          "count": 3370
+        }
+      ]
+    }
+  ]
+}

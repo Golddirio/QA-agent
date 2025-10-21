@@ -1,0 +1,305 @@
+{
+  "stats_for_each": {
+    "and6": [
+      {
+        "original_feed_prompt": " Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024.",
+        "content": "{\n    \"query\":\"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":5},{\\\"Detection.VType\\\":4},{\\\"Detection.Speed\\\":{\\\"$gte\\\":90,\\\"$lte\\\":100}},{\\\"Timestamp\\\":{\\\"$gte\\\":ISODate(\\\"2024-10-11T00:00:00Z\\\"),\\\"$lt\\\":ISODate(\\\"2024-10-12T00:00:00Z\\\")}}]})\",\n    \"vector_search\":{\"type\":\"\",\"caption\":\"\"}\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 5
+                },
+                {
+                  "Detection.VType": 4
+                },
+                {
+                  "Detection.Speed": {
+                    "$gte": 90,
+                    "$lte": 100
+                  }
+                },
+                {
+                  "Timestamp": {
+                    "$gte": "2024-10-11 00:00:00+00:00",
+                    "$lt": "2024-10-12 00:00:00+00:00"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and7": [
+      {
+        "original_feed_prompt": "Look for silver vans that beat the red light  on 15th Jan 2025 between 2 pm and 6 pm.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 7 }, { \\\"Detection.VType\\\": 3 }, { \\\"Detection.VColor\\\": 3 }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-01-15T14:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-01-15T18:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 7
+                },
+                {
+                  "Detection.VType": 3
+                },
+                {
+                  "Detection.VColor": 3
+                },
+                {
+                  "Timestamp": {
+                    "$gte": "2025-01-15 14:00:00+00:00",
+                    "$lt": "2025-01-15 18:00:00+00:00"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and8": [
+      {
+        "original_feed_prompt": "Get me records of vehicles illegally parked on the road yesterday for more than 5 hours.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"Detection.Duration\\\": { \\\"$gt\\\": 18000 } }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-07-15T00:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-07-16T00:00:00Z\\\") } }, { \\\"Detection.LotType\\\": \\\"road\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 4
+                },
+                {
+                  "Detection.Duration": {
+                    "$gt": 18000
+                  }
+                },
+                {
+                  "Timestamp": {
+                    "$gte": "2025-07-15 00:00:00+00:00",
+                    "$lt": "2025-07-16 00:00:00+00:00"
+                  }
+                },
+                {
+                  "Detection.LotType": "road"
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 9,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "and or": [
+      {
+        "original_feed_prompt": "List text detections involving trucks and buses from 11am to 12pm.",
+        "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": { \\\"$in\\\": [5,7,8,10] } }, { \\\"Detection.VType\\\": { \\\"$in\\\": [1,2] } }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-07-16T11:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-07-16T12:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": {
+                    "$in": [
+                      5,
+                      7,
+                      8,
+                      10
+                    ]
+                  }
+                },
+                {
+                  "Detection.VType": {
+                    "$in": [
+                      1,
+                      2
+                    ]
+                  }
+                },
+                {
+                  "Timestamp": {
+                    "$gte": "2025-07-16 11:00:00+00:00",
+                    "$lt": "2025-07-16 12:00:00+00:00"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 201,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "not": [],
+    "and or not": [],
+    "Overall model": {
+      "average accuracy": 0.0,
+      "percentage of 100percent accuracy": 0.0,
+      "percentage of above 90percent accuracy": 0.0
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": " Search for motorcycles recorded overspeeding between 90 and 100 km/h on 11th October 2024.",
+      "content": "{\n    \"query\":\"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":5},{\\\"Detection.VType\\\":4},{\\\"Detection.Speed\\\":{\\\"$gte\\\":90,\\\"$lte\\\":100}},{\\\"Timestamp\\\":{\\\"$gte\\\":ISODate(\\\"2024-10-11T00:00:00Z\\\"),\\\"$lt\\\":ISODate(\\\"2024-10-12T00:00:00Z\\\")}}]})\",\n    \"vector_search\":{\"type\":\"\",\"caption\":\"\"}\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 5
+              },
+              {
+                "Detection.VType": 4
+              },
+              {
+                "Detection.Speed": {
+                  "$gte": 90,
+                  "$lte": 100
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-10-11 00:00:00+00:00",
+                  "$lt": "2024-10-12 00:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 9,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Look for silver vans that beat the red light  on 15th Jan 2025 between 2 pm and 6 pm.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 7 }, { \\\"Detection.VType\\\": 3 }, { \\\"Detection.VColor\\\": 3 }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-01-15T14:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-01-15T18:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 7
+              },
+              {
+                "Detection.VType": 3
+              },
+              {
+                "Detection.VColor": 3
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-01-15 14:00:00+00:00",
+                  "$lt": "2025-01-15 18:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 9,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Get me records of vehicles illegally parked on the road yesterday for more than 5 hours.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 4 }, { \\\"Detection.Duration\\\": { \\\"$gt\\\": 18000 } }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-07-15T00:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-07-16T00:00:00Z\\\") } }, { \\\"Detection.LotType\\\": \\\"road\\\" } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 4
+              },
+              {
+                "Detection.Duration": {
+                  "$gt": 18000
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-15 00:00:00+00:00",
+                  "$lt": "2025-07-16 00:00:00+00:00"
+                }
+              },
+              {
+                "Detection.LotType": "road"
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 9,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "List text detections involving trucks and buses from 11am to 12pm.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": { \\\"$in\\\": [5,7,8,10] } }, { \\\"Detection.VType\\\": { \\\"$in\\\": [1,2] } }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2025-07-16T11:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2025-07-16T12:00:00Z\\\") } } ] })\",\n    \"vector_search\": {\n        \"type\": \"\",\n        \"caption\": \"\"\n    }\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": {
+                  "$in": [
+                    5,
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              },
+              {
+                "Detection.VType": {
+                  "$in": [
+                    1,
+                    2
+                  ]
+                }
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2025-07-16 11:00:00+00:00",
+                  "$lt": "2025-07-16 12:00:00+00:00"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 201,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

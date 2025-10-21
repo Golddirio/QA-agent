@@ -1,0 +1,8 @@
+{
+  "SKR3808S": ["Show me overspeeding vehicles with license plate SKR3808S."],
+  "SJE6408Z": ["Show me overspeeding vehicles with license plate SJE6408Z"],
+  "SKN": ["Show me overspeeding vehicles with license plate starting with SKN."],
+  "SDH": ["Show me overspeeding vehicles with license plate starting with SDH."],
+  "80": ["Give me the license plates of all overspeeding vehicles exceeding 80 km/h."],
+  "75": ["Give me the license plates of all overspeeding vehicles exceeding 75 km/h."]
+}

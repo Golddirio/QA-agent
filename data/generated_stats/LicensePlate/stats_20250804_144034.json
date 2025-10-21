@@ -1,0 +1,2067 @@
+{
+  "stats_for_each": {
+    "SKR3808S": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SKR3808S\" })",
+        "results": [
+          {
+            "_id": "686f83c182186751f857761e"
+          },
+          {
+            "_id": "686f8b3282186751f8579959"
+          },
+          {
+            "_id": "686f950c82186751f857ddc0"
+          },
+          {
+            "_id": "686f98bb82186751f857debd"
+          },
+          {
+            "_id": "686f993a82186751f857e11b"
+          },
+          {
+            "_id": "686fa2cb82186751f8580946"
+          },
+          {
+            "_id": "686fa8ff82186751f8580984"
+          },
+          {
+            "_id": "6870682182186751f8581f24"
+          },
+          {
+            "_id": "6870716182186751f8582c8c"
+          },
+          {
+            "_id": "68708a344a7c6b3791aac3d2"
+          },
+          {
+            "_id": "68708a34224e57df5fc65959"
+          },
+          {
+            "_id": "68708d4e4a7c6b3791aacdb7"
+          },
+          {
+            "_id": "68708d50224e57df5fc6598e"
+          },
+          {
+            "_id": "68709c234a7c6b3791aad45b"
+          },
+          {
+            "_id": "68709c24224e57df5fc659c5"
+          },
+          {
+            "_id": "6870a9944a7c6b3791ab1eb1"
+          },
+          {
+            "_id": "6870a9cf224e57df5fc65a33"
+          },
+          {
+            "_id": "6870aad64a7c6b3791ab2822"
+          },
+          {
+            "_id": "6870aad7224e57df5fc65a72"
+          },
+          {
+            "_id": "6870cf7a4a7c6b3791ab2ecd"
+          },
+          {
+            "_id": "6870cf7a9e299eccc1da06fa"
+          },
+          {
+            "_id": "6870d5224a7c6b3791ab3128"
+          },
+          {
+            "_id": "6870d5239e299eccc1da0742"
+          },
+          {
+            "_id": "687458cb4a7c6b3791ab5922"
+          },
+          {
+            "_id": "687458cb125af5d8d2c77d89"
+          },
+          {
+            "_id": "68746b8f4a7c6b3791ab5b7d"
+          },
+          {
+            "_id": "68746b8f125af5d8d2c77e0a"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": "SKR3808S"
+            }
+          }
+        ],
+        "ground_truth_count": 27,
+        "test_result_count": 27,
+        "match_count": 27,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SJE6408Z": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SJE6408Z\" })",
+        "results": [
+          {
+            "_id": "686f83fb82186751f8577b8c"
+          },
+          {
+            "_id": "686f8be482186751f8579e9b"
+          },
+          {
+            "_id": "686f98ee82186751f857e0d2"
+          },
+          {
+            "_id": "686f996e82186751f857e32d"
+          },
+          {
+            "_id": "686fa93982186751f8580b99"
+          },
+          {
+            "_id": "6870685782186751f8582139"
+          },
+          {
+            "_id": "687071e782186751f85832d4"
+          },
+          {
+            "_id": "68708b134a7c6b3791aac855"
+          },
+          {
+            "_id": "68708b15224e57df5fc6598a"
+          },
+          {
+            "_id": "68708d944a7c6b3791aacfcb"
+          },
+          {
+            "_id": "68708d95224e57df5fc659c1"
+          },
+          {
+            "_id": "68709c594a7c6b3791aad66e"
+          },
+          {
+            "_id": "68709c5a224e57df5fc659f8"
+          },
+          {
+            "_id": "6870aa654a7c6b3791ab24b5"
+          },
+          {
+            "_id": "6870aa65224e57df5fc65a6e"
+          },
+          {
+            "_id": "6870abb24a7c6b3791ab2e86"
+          },
+          {
+            "_id": "6870abb3224e57df5fc65aa9"
+          },
+          {
+            "_id": "6870cfae4a7c6b3791ab30e1"
+          },
+          {
+            "_id": "6870cfaf9e299eccc1da0733"
+          },
+          {
+            "_id": "6870d5564a7c6b3791ab333c"
+          },
+          {
+            "_id": "6870d5579e299eccc1da0775"
+          },
+          {
+            "_id": "687458ff4a7c6b3791ab5b34"
+          },
+          {
+            "_id": "68745900125af5d8d2c77dbc"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": "SJE6408Z"
+            }
+          }
+        ],
+        "ground_truth_count": 23,
+        "test_result_count": 23,
+        "match_count": 23,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SKN": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": { \"$regex\": \"^SKN\" } })",
+        "results": [
+          {
+            "_id": "686f83d082186751f8577782"
+          },
+          {
+            "_id": "686f8b5c82186751f8579b01"
+          },
+          {
+            "_id": "686f951782186751f857de5f"
+          },
+          {
+            "_id": "686f98c682186751f857df5c"
+          },
+          {
+            "_id": "686f994582186751f857e1b7"
+          },
+          {
+            "_id": "686fa90b82186751f8580a24"
+          },
+          {
+            "_id": "6870682e82186751f8581fc9"
+          },
+          {
+            "_id": "6870717a82186751f8582e0f"
+          },
+          {
+            "_id": "68708a604a7c6b3791aac516"
+          },
+          {
+            "_id": "68708a60224e57df5fc6596a"
+          },
+          {
+            "_id": "68708d5f4a7c6b3791aace55"
+          },
+          {
+            "_id": "68708d62224e57df5fc6599f"
+          },
+          {
+            "_id": "68709c304a7c6b3791aad4f8"
+          },
+          {
+            "_id": "68709c33224e57df5fc659d6"
+          },
+          {
+            "_id": "6870a9cf4a7c6b3791ab20a2"
+          },
+          {
+            "_id": "6870aa1d224e57df5fc65a4a"
+          },
+          {
+            "_id": "6870ab0c4a7c6b3791ab2a40"
+          },
+          {
+            "_id": "6870ab0c224e57df5fc65a85"
+          },
+          {
+            "_id": "6870cf834a7c6b3791ab2f6b"
+          },
+          {
+            "_id": "6870cf849e299eccc1da070b"
+          },
+          {
+            "_id": "6870d52c4a7c6b3791ab31c6"
+          },
+          {
+            "_id": "6870d52d9e299eccc1da0753"
+          },
+          {
+            "_id": "687458d54a7c6b3791ab59bf"
+          },
+          {
+            "_id": "687458d6125af5d8d2c77d9a"
+          },
+          {
+            "_id": "68746ba64a7c6b3791ab5c1d"
+          },
+          {
+            "_id": "68746ba9125af5d8d2c77e1b"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "^SKN"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 26,
+        "test_result_count": 26,
+        "match_count": 26,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SDH": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SDH.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": { \"$regex\": \"^SDH\" } })",
+        "results": [
+          {
+            "_id": "686f83da82186751f85778d1"
+          },
+          {
+            "_id": "686f8b7e82186751f8579c48"
+          },
+          {
+            "_id": "686f98cf82186751f857dfeb"
+          },
+          {
+            "_id": "686f994f82186751f857e246"
+          },
+          {
+            "_id": "686fa91582186751f8580ab3"
+          },
+          {
+            "_id": "6870683982186751f8582052"
+          },
+          {
+            "_id": "6870719582186751f8582f7e"
+          },
+          {
+            "_id": "68708a8f4a7c6b3791aac639"
+          },
+          {
+            "_id": "68708a90224e57df5fc65977"
+          },
+          {
+            "_id": "68708d6d4a7c6b3791aacee5"
+          },
+          {
+            "_id": "68708d6e224e57df5fc659ac"
+          },
+          {
+            "_id": "68709c3b4a7c6b3791aad586"
+          },
+          {
+            "_id": "68709c42224e57df5fc659e3"
+          },
+          {
+            "_id": "6870a9f54a7c6b3791ab21a3"
+          },
+          {
+            "_id": "6870aa28224e57df5fc65a57"
+          },
+          {
+            "_id": "6870ab394a7c6b3791ab2b89"
+          },
+          {
+            "_id": "6870ab39224e57df5fc65a92"
+          },
+          {
+            "_id": "6870cf8b4a7c6b3791ab2ffa"
+          },
+          {
+            "_id": "6870cf8d9e299eccc1da0718"
+          },
+          {
+            "_id": "6870d5344a7c6b3791ab3255"
+          },
+          {
+            "_id": "6870d5359e299eccc1da0760"
+          },
+          {
+            "_id": "687458dd4a7c6b3791ab5a4d"
+          },
+          {
+            "_id": "687458dd125af5d8d2c77da7"
+          },
+          {
+            "_id": "68746ba84a7c6b3791ab5c6c"
+          },
+          {
+            "_id": "68746bae125af5d8d2c77e22"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "^SDH"
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 25,
+        "test_result_count": 25,
+        "match_count": 25,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "80": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.Speed\": { \"$gt\": 80 } }, { \"Detection.LicensePlate\": 1, \"_id\": 0 })",
+        "results": [
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.Speed": {
+                "$gt": 80
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 1640,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "75": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 75 km/h.",
+        "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.Speed\": { \"$gt\": 75 } }, { \"Detection.LicensePlate\": 1, \"_id\": 0 })",
+        "results": [
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMJ3077C"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SNF888H"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SLN0353R"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          },
+          {
+            "Detection": {
+              "LicensePlate": "SMQ2811U"
+            }
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.Speed": {
+                "$gt": 75
+              }
+            }
+          }
+        ],
+        "ground_truth_count": 103,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.6666666666666666,
+      "percentage of 100percent accuracy": 0.6666666666666666,
+      "percentage of above 90percent accuracy": 0.6666666666666666
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.Speed\": { \"$gt\": 80 } }, { \"Detection.LicensePlate\": 1, \"_id\": 0 })",
+      "results": [
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.Speed": {
+              "$gt": 80
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 1640,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 75 km/h.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.Speed\": { \"$gt\": 75 } }, { \"Detection.LicensePlate\": 1, \"_id\": 0 })",
+      "results": [
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMJ3077C"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SNF888H"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SLN0353R"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        },
+        {
+          "Detection": {
+            "LicensePlate": "SMQ2811U"
+          }
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.Speed": {
+              "$gt": 75
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 103,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SKR3808S\" })",
+      "results": [
+        {
+          "_id": "686f83c182186751f857761e"
+        },
+        {
+          "_id": "686f8b3282186751f8579959"
+        },
+        {
+          "_id": "686f950c82186751f857ddc0"
+        },
+        {
+          "_id": "686f98bb82186751f857debd"
+        },
+        {
+          "_id": "686f993a82186751f857e11b"
+        },
+        {
+          "_id": "686fa2cb82186751f8580946"
+        },
+        {
+          "_id": "686fa8ff82186751f8580984"
+        },
+        {
+          "_id": "6870682182186751f8581f24"
+        },
+        {
+          "_id": "6870716182186751f8582c8c"
+        },
+        {
+          "_id": "68708a344a7c6b3791aac3d2"
+        },
+        {
+          "_id": "68708a34224e57df5fc65959"
+        },
+        {
+          "_id": "68708d4e4a7c6b3791aacdb7"
+        },
+        {
+          "_id": "68708d50224e57df5fc6598e"
+        },
+        {
+          "_id": "68709c234a7c6b3791aad45b"
+        },
+        {
+          "_id": "68709c24224e57df5fc659c5"
+        },
+        {
+          "_id": "6870a9944a7c6b3791ab1eb1"
+        },
+        {
+          "_id": "6870a9cf224e57df5fc65a33"
+        },
+        {
+          "_id": "6870aad64a7c6b3791ab2822"
+        },
+        {
+          "_id": "6870aad7224e57df5fc65a72"
+        },
+        {
+          "_id": "6870cf7a4a7c6b3791ab2ecd"
+        },
+        {
+          "_id": "6870cf7a9e299eccc1da06fa"
+        },
+        {
+          "_id": "6870d5224a7c6b3791ab3128"
+        },
+        {
+          "_id": "6870d5239e299eccc1da0742"
+        },
+        {
+          "_id": "687458cb4a7c6b3791ab5922"
+        },
+        {
+          "_id": "687458cb125af5d8d2c77d89"
+        },
+        {
+          "_id": "68746b8f4a7c6b3791ab5b7d"
+        },
+        {
+          "_id": "68746b8f125af5d8d2c77e0a"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": "SKR3808S"
+          }
+        }
+      ],
+      "ground_truth_count": 27,
+      "test_result_count": 27,
+      "match_count": 27,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": \"SJE6408Z\" })",
+      "results": [
+        {
+          "_id": "686f83fb82186751f8577b8c"
+        },
+        {
+          "_id": "686f8be482186751f8579e9b"
+        },
+        {
+          "_id": "686f98ee82186751f857e0d2"
+        },
+        {
+          "_id": "686f996e82186751f857e32d"
+        },
+        {
+          "_id": "686fa93982186751f8580b99"
+        },
+        {
+          "_id": "6870685782186751f8582139"
+        },
+        {
+          "_id": "687071e782186751f85832d4"
+        },
+        {
+          "_id": "68708b134a7c6b3791aac855"
+        },
+        {
+          "_id": "68708b15224e57df5fc6598a"
+        },
+        {
+          "_id": "68708d944a7c6b3791aacfcb"
+        },
+        {
+          "_id": "68708d95224e57df5fc659c1"
+        },
+        {
+          "_id": "68709c594a7c6b3791aad66e"
+        },
+        {
+          "_id": "68709c5a224e57df5fc659f8"
+        },
+        {
+          "_id": "6870aa654a7c6b3791ab24b5"
+        },
+        {
+          "_id": "6870aa65224e57df5fc65a6e"
+        },
+        {
+          "_id": "6870abb24a7c6b3791ab2e86"
+        },
+        {
+          "_id": "6870abb3224e57df5fc65aa9"
+        },
+        {
+          "_id": "6870cfae4a7c6b3791ab30e1"
+        },
+        {
+          "_id": "6870cfaf9e299eccc1da0733"
+        },
+        {
+          "_id": "6870d5564a7c6b3791ab333c"
+        },
+        {
+          "_id": "6870d5579e299eccc1da0775"
+        },
+        {
+          "_id": "687458ff4a7c6b3791ab5b34"
+        },
+        {
+          "_id": "68745900125af5d8d2c77dbc"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": "SJE6408Z"
+          }
+        }
+      ],
+      "ground_truth_count": 23,
+      "test_result_count": 23,
+      "match_count": 23,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+      "content": "db.t.find({ \"Detection.DetectionType\": 5, \"Detection.LicensePlate\": { \"$regex\": \"^SKN\" } })",
+      "results": [
+        {
+          "_id": "686f83d082186751f8577782"
+        },
+        {
+          "_id": "686f8b5c82186751f8579b01"
+        },
+        {
+          "_id": "686f951782186751f857de5f"
+        },
+        {
+          "_id": "686f98c682186751f857df5c"
+        },
+        {
+          "_id": "686f994582186751f857e1b7"
+        },
+        {
+          "_id": "686fa90b82186751f8580a24"
+        },
+        {
+          "_id": "6870682e82186751f8581fc9"
+        },
+        {
+          "_id": "6870717a82186751f8582e0f"
+        },
+        {
+          "_id": "68708a604a7c6b3791aac516"
+        },
+        {
+          "_id": "68708a60224e57df5fc6596a"
+        },
+        {
+          "_id": "68708d5f4a7c6b3791aace55"
+        },
+        {
+          "_id": "68708d62224e57df5fc6599f"
+        },
+        {
+          "_id": "68709c304a7c6b3791aad4f8"
+        },
+        {
+          "_id": "68709c33224e57df5fc659d6"
+        },
+        {
+          "_id": "6870a9cf4a7c6b3791ab20a2"
+        },
+        {
+          "_id": "6870aa1d224e57df5fc65a4a"
+        },
+        {
+          "_id": "6870ab0c4a7c6b3791ab2a40"
+        },
+        {
+          "_id": "6870ab0c224e57df5fc65a85"
+        },
+        {
+          "_id": "6870cf834a7c6b3791ab2f6b"
+        },
+        {
+          "_id": "6870cf849e299eccc1da070b"
+        },
+        {
+          "_id": "6870d52c4a7c6b3791ab31c6"
+        },
+        {
+          "_id": "6870d52d9e299eccc1da0753"
+        },
+        {
+          "_id": "687458d54a7c6b3791ab59bf"
+        },
+        {
+          "_id": "687458d6125af5d8d2c77d9a"
+        },
+        {
+          "_id": "68746ba64a7c6b3791ab5c1d"
+        },
+        {
+          "_id": "68746ba9125af5d8d2c77e1b"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": {
+              "$regex": "^SKN"
+            }
+          }
+        }
+      ],
+      "ground_truth_count": 26,
+      "test_result_count": 26,
+      "match_count": 26,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "vehicle": [
+    {
+      "original_feed_prompt": "Search for a blue motorcycle with a broken mirror.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VType\\\": 4 }, { \\\"Detection.VColor\\\": 4 } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",\n        \"caption\": \"blue motorcycle with a broken mirror\"\n    }\n}",
+      "results": [
+        {
+          "_id": "686f842b82186751f8577e8c"
+        },
+        {
+          "_id": "686f91b582186751f857cf2f"
+        },
+        {
+          "_id": "686f842d82186751f8577e9a"
+        },
+        {
+          "_id": "686f91ba82186751f857cf61"
+        },
+        {
+          "_id": "686f841882186751f8577d75"
+        },
+        {
+          "_id": "686f917a82186751f857cc9d"
+        },
+        {
+          "_id": "686f84e982186751f857834e"
+        },
+        {
+          "_id": "686f93a582186751f857dae8"
+        },
+        {
+          "_id": "686f8d1882186751f857a971"
+        },
+        {
+          "_id": "686f9d3b82186751f857f5ca"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 4
+              },
+              {
+                "Detection.VColor": 4
+              }
+            ]
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show all buses with faded paint.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VType\\\": 2 }, { \\\"Detection.VColor\\\": -1 } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",  \n        \"caption\": \"buses with faded paint\"  \n    }\n}",
+      "results": null,
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 2
+              },
+              {
+                "Detection.VColor": -1
+              }
+            ]
+          }
+        }
+      ],
+      "only in ground truth results": "{'686f93a782186751f857daf1', '686f93ce82186751f857dc70', '686f93e482186751f857dd04', '686f8aac82186751f85792cb', '686f8abb82186751f857945e', '686f93c682186751f857dc24', '686f8a9682186751f857908e', '686f93eb82186751f857dd44', '686f8ac582186751f8579511', '686f8aa782186751f857925e'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show cars with only one tyre.",
+      "content": "PlanExecutor error during aggregation :: caused by :: \"filter[1].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[1].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755507847, 3), 'signature': {'hash': b'\\xd9\\xe2\\xca\\x85Dd+\\x02\\x17\\xaal\\xec\\xee\\xa0\\x05\\xd8J\\xfd+Q', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755507847, 3)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'686f9baa82186751f857e4de', '686f918682186751f857cd1b', '686f83ed82186751f8577a67', '686f90e882186751f857c6b4', '686f844082186751f8577faf', '686f858682186751f8578b2d', '686f8aa882186751f8579273', '686f93e282186751f857dcf6', '686f8ab882186751f8579423', '686f91f682186751f857d187'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show white cars with broken windshields.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VType\\\": 0 }, { \\\"Detection.VColor\\\": 0 } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",\n        \"caption\": \"white cars with broken windshields\"\n    }\n}",
+      "results": [
+        {
+          "_id": "686f8c5e82186751f857a288"
+        },
+        {
+          "_id": "686f9c8982186751f857eee3"
+        },
+        {
+          "_id": "686f849382186751f85780f4"
+        },
+        {
+          "_id": "686f8ab282186751f857935a"
+        },
+        {
+          "_id": "686f8cda82186751f857a718"
+        },
+        {
+          "_id": "686f9cfe82186751f857f375"
+        },
+        {
+          "_id": "686f8b6482186751f8579b66"
+        },
+        {
+          "_id": "686f9bfa82186751f857e932"
+        },
+        {
+          "_id": "686f83db82186751f85778d6"
+        },
+        {
+          "_id": "686f8b7e82186751f8579c4d"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 0
+              },
+              {
+                "Detection.VColor": 0
+              }
+            ]
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show yellow taxis with rooftop luggage.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.VType\\\": 6 }, { \\\"Detection.VColor\\\": 8 } ] })\",\n    \"vector_search\": {\n        \"type\": \"vehicle\",  \n        \"caption\": \"yellow taxis with rooftop luggage\"  \n    }\n}",
+      "results": [
+        {
+          "_id": "686f8c8582186751f857a46f"
+        },
+        {
+          "_id": "686f9cac82186751f857f0cd"
+        },
+        {
+          "_id": "686f8f0d82186751f857ba67"
+        },
+        {
+          "_id": "686f8cef82186751f857a830"
+        },
+        {
+          "_id": "686f9d1282186751f857f48d"
+        },
+        {
+          "_id": "686f8cf082186751f857a836"
+        },
+        {
+          "_id": "686f9d1282186751f857f493"
+        },
+        {
+          "_id": "686f8e3a82186751f857b2c3"
+        },
+        {
+          "_id": "686f9de382186751f857fc22"
+        },
+        {
+          "_id": "686f8e9d82186751f857b697"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 6
+              },
+              {
+                "Detection.VColor": 8
+              }
+            ]
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    }
+  ],
+  "person": [
+    {
+      "original_feed_prompt": "Show a woman in a red dress crossing the road.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 1 } ] })\",\n    \"vector_search\": {\n        \"type\": \"person\",  \n        \"caption\": \"a woman in a red dress crossing the road\"  \n    }\n}",
+      "results": null,
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              }
+            ]
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get a person carrying two grocery bags.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 1 } ] })\",\n    \"vector_search\": {\n        \"type\": \"person\",\n        \"caption\": \"person carrying two grocery bags\"\n    }\n}",
+      "results": null,
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              }
+            ]
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show a child on a bicycle.",
+      "content": "PlanExecutor error during aggregation :: caused by :: Path 'Detection.VType' needs to be indexed as filter, full error: {'ok': 0.0, 'errmsg': \"PlanExecutor error during aggregation :: caused by :: Path 'Detection.VType' needs to be indexed as filter\", 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1755507860, 17), 'signature': {'hash': b'\\x8f\\xb5\\xdd7s\\x12N]sL\\xff`\\xc5\\xc5\\xbc\\xb6\\x1f3M6', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1755507860, 17)}",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Look for people carrying a kid.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"Detection.DetectionType\\\": 1 })\",\n    \"vector_search\": {\n        \"type\": \"person\",  \n        \"caption\": \"people carrying a kid\"  \n    }\n}",
+      "results": null,
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 1
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Find a person wearing a blue raincoat, black pants waiting near a bus stop on 31st October 2024 from  8pm to 9pm.",
+      "content": "{\n    \"query\": \"db.t.find({ \\\"$and\\\": [ { \\\"Detection.DetectionType\\\": 1 }, { \\\"Timestamp\\\": { \\\"$gte\\\": ISODate(\\\"2024-10-31T20:00:00Z\\\"), \\\"$lt\\\": ISODate(\\\"2024-10-31T21:00:00Z\\\") } }, { \\\"LocationId\\\": 2 } ] })\",\n    \"vector_search\": {\n        \"type\": \"person\",  \n        \"caption\": \"person wearing a blue raincoat, black pants waiting near a bus stop\"  \n    }\n}",
+      "results": null,
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 1
+              },
+              {
+                "Timestamp": {
+                  "$gte": "2024-10-31 20:00:00+00:00",
+                  "$lt": "2024-10-31 21:00:00+00:00"
+                }
+              },
+              {
+                "LocationId": 2
+              }
+            ]
+          }
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    }
+  ],
+  "scene": [
+    {
+      "original_feed_prompt": "Find features with similar color and structure to yellow road markings.",
+      "content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"scene\",  \n        \"caption\": \"yellow road markings\"  \n    }\n}",
+      "results": [
+        {
+          "_id": "686f8f4882186751f857bc22"
+        },
+        {
+          "_id": "686f8d2882186751f857a9ea"
+        },
+        {
+          "_id": "686f9d4c82186751f857f645"
+        },
+        {
+          "_id": "686f8cbf82186751f857a620"
+        },
+        {
+          "_id": "686f9ce482186751f857f27b"
+        },
+        {
+          "_id": "686f8ed982186751f857b84a"
+        },
+        {
+          "_id": "686f8cbe82186751f857a61e"
+        },
+        {
+          "_id": "686f9ce682186751f857f281"
+        },
+        {
+          "_id": "686f8b8182186751f8579c55"
+        },
+        {
+          "_id": "686f9c0482186751f857e9b2"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for broken glass and vehicle parts on road.",
+      "content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"scene\",  \n        \"caption\": \"broken glass and vehicle parts on road\"  \n    }\n}",
+      "results": [
+        {
+          "_id": "686f9df182186751f857fc8f"
+        },
+        {
+          "_id": "686f9df182186751f857fc90"
+        },
+        {
+          "_id": "686f9d1e82186751f857f4f8"
+        },
+        {
+          "_id": "686f9d1e82186751f857f4f9"
+        },
+        {
+          "_id": "686f9cb882186751f857f130"
+        },
+        {
+          "_id": "686f8ac282186751f85794ea"
+        },
+        {
+          "_id": "686f8ac282186751f85794eb"
+        },
+        {
+          "_id": "686f9bb982186751f857e5e7"
+        },
+        {
+          "_id": "686f9bb982186751f857e5e8"
+        },
+        {
+          "_id": "686f9d8682186751f857f8be"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Show scenes of rainy weather.",
+      "content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"scene\",  \n        \"caption\": \"rainy weather\"  \n    }\n}",
+      "results": [
+        {
+          "_id": "686f851582186751f8578558"
+        },
+        {
+          "_id": "686f851582186751f8578559"
+        },
+        {
+          "_id": "686f851582186751f857855a"
+        },
+        {
+          "_id": "686f851582186751f857855b"
+        },
+        {
+          "_id": "686f851582186751f857855c"
+        },
+        {
+          "_id": "686f851582186751f857855d"
+        },
+        {
+          "_id": "686f851582186751f857855e"
+        },
+        {
+          "_id": "686f851582186751f857855f"
+        },
+        {
+          "_id": "686f851582186751f8578560"
+        },
+        {
+          "_id": "686f851582186751f8578561"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get records of crowds near an accident scene.",
+      "content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"scene\",  \n        \"caption\": \"crowds near an accident scene\"  \n    }\n}",
+      "results": [
+        {
+          "_id": "686f859f82186751f8578c87"
+        },
+        {
+          "_id": "686f859f82186751f8578c88"
+        },
+        {
+          "_id": "686f859f82186751f8578c89"
+        },
+        {
+          "_id": "686f859f82186751f8578c8a"
+        },
+        {
+          "_id": "686f859f82186751f8578c8b"
+        },
+        {
+          "_id": "686f859f82186751f8578c8c"
+        },
+        {
+          "_id": "686f859f82186751f8578c8d"
+        },
+        {
+          "_id": "686f859f82186751f8578c8e"
+        },
+        {
+          "_id": "686f859f82186751f8578c8f"
+        },
+        {
+          "_id": "686f859f82186751f8578c90"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Search for objects that resemble traffic signs.",
+      "content": "{\n    \"query\": \"db.t.find({})\",\n    \"vector_search\": {\n        \"type\": \"scene\",  \n        \"caption\": \"objects that resemble traffic signs\"  \n    }\n}",
+      "results": [
+        {
+          "_id": "686f9dff82186751f857fcdd"
+        },
+        {
+          "_id": "686f9cc982186751f857f187"
+        },
+        {
+          "_id": "686f9dfc82186751f857fccd"
+        },
+        {
+          "_id": "686f8c3a82186751f857a168"
+        },
+        {
+          "_id": "686f9c6582186751f857edc4"
+        },
+        {
+          "_id": "686f9cc682186751f857f179"
+        },
+        {
+          "_id": "686f8c3482186751f857a14a"
+        },
+        {
+          "_id": "686f9c6182186751f857edaa"
+        },
+        {
+          "_id": "686f9dfc82186751f857fccf"
+        },
+        {
+          "_id": "686f9d2e82186751f857f54a"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {}
+        }
+      ],
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    }
+  ],
+  "Overall accuracy": {
+    "Total number of prompts": 15,
+    "Accuracy": 0.8666666666666667
+  }
+}

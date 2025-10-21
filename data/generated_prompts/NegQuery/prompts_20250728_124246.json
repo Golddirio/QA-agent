@@ -1,0 +1,11 @@
+{
+  "negative query": [
+    "Show me all detections of transparent motorcycles at Orchard Road last week.",
+    "List any incidents involving a spaceship running a red light on Ayer Rajah on July 30, 2035.",
+    "Find all cases where a car was both illegally parked and overspeeding at the same time on Tuas Expressway.",
+    "Were there any reports of a pink hovercraft on Admiralty Road this morning?",
+    "Search for any illegal U-turns made by invisible vehicles at Wyoming Townsquare.",
+    "Show records of unicorn carts stopped on road at Marina Bay last month.",
+    "Retrieve any reports where a vehicle exited Tuas Expressway before it was detected entering."
+  ]
+}

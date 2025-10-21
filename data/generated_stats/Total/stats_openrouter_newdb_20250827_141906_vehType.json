@@ -1,0 +1,638 @@
+{
+  "stats_for_each": {
+    "Car": [
+      {
+        "original_feed_prompt": "Show cars.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 0})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cars.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 0
+            }
+          }
+        ],
+        "ground_truth_count": 18028,
+        "test_result_count": 18028,
+        "match_count": 18028,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show automobiles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 0})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} automobiles detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 0
+            }
+          }
+        ],
+        "ground_truth_count": 18028,
+        "test_result_count": 18028,
+        "match_count": 18028,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show caars.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 0})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cars detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 0
+            }
+          }
+        ],
+        "ground_truth_count": 18028,
+        "test_result_count": 18028,
+        "match_count": 18028,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Truck": [
+      {
+        "original_feed_prompt": "Show trucks.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\": 0, \\\"Detection.VType\\\": 1})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} trucks.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VType": 1
+            }
+          }
+        ],
+        "ground_truth_count": 1502,
+        "test_result_count": 1483,
+        "match_count": 1483,
+        "error": 0.012649800266311573,
+        "accuracy": 0.9873501997336884
+      },
+      {
+        "original_feed_prompt": "Show lorries.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VType\\\":1}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} lorries detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VType": 1
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 1502,
+        "test_result_count": 1483,
+        "match_count": 1483,
+        "error": 0.012649800266311573,
+        "accuracy": 0.9873501997336884
+      },
+      {
+        "original_feed_prompt": "Show truckk.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 1})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} trucks.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 1
+            }
+          }
+        ],
+        "ground_truth_count": 1502,
+        "test_result_count": 1502,
+        "match_count": 1502,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show truks.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 1})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} trucks detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 1
+            }
+          }
+        ],
+        "ground_truth_count": 1502,
+        "test_result_count": 1502,
+        "match_count": 1502,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Bus": [
+      {
+        "original_feed_prompt": "Show buses.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VType\\\":2}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} buses.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VType": 2
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 1151,
+        "test_result_count": 1133,
+        "match_count": 1133,
+        "error": 0.0156385751520417,
+        "accuracy": 0.9843614248479583
+      },
+      {
+        "original_feed_prompt": "Show bus.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\": 0, \\\"Detection.VType\\\": 2})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} buses detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VType": 2
+            }
+          }
+        ],
+        "ground_truth_count": 1151,
+        "test_result_count": 1133,
+        "match_count": 1133,
+        "error": 0.0156385751520417,
+        "accuracy": 0.9843614248479583
+      },
+      {
+        "original_feed_prompt": "Show busses.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 2})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} busses.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 2
+            }
+          }
+        ],
+        "ground_truth_count": 1151,
+        "test_result_count": 1151,
+        "match_count": 1151,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Van": [
+      {
+        "original_feed_prompt": "Show vans.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 3})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vans.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 3
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 4,
+        "match_count": 4,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show minivans.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VType\\\":3}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} minivans.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VType": 3
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show cargo vans.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 3})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cargo vans detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 3
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 4,
+        "match_count": 4,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show vaans.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VType\\\":3}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vans detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VType": 3
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      },
+      {
+        "original_feed_prompt": "Show van.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 3})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vans.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 3
+            }
+          }
+        ],
+        "ground_truth_count": 4,
+        "test_result_count": 4,
+        "match_count": 4,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Motorcycle": [
+      {
+        "original_feed_prompt": "Show motorcycles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 4})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} motorcycles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 4
+            }
+          }
+        ],
+        "ground_truth_count": 309,
+        "test_result_count": 309,
+        "match_count": 309,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show motorbikes.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 4})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} motorbikes.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 4
+            }
+          }
+        ],
+        "ground_truth_count": 309,
+        "test_result_count": 309,
+        "match_count": 309,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show Motorcycle.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 4})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} motorcycles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 4
+            }
+          }
+        ],
+        "ground_truth_count": 309,
+        "test_result_count": 309,
+        "match_count": 309,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show motor cycles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VType\\\":4}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} motorcycles detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.DetectionType": 0
+                },
+                {
+                  "Detection.VType": 4
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 309,
+        "test_result_count": 302,
+        "match_count": 302,
+        "error": 0.02265372168284785,
+        "accuracy": 0.9773462783171522
+      },
+      {
+        "original_feed_prompt": "Show motos.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 4})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} motorcycles detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 4
+            }
+          }
+        ],
+        "ground_truth_count": 309,
+        "test_result_count": 309,
+        "match_count": 309,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Bicycle": [
+      {
+        "original_feed_prompt": "Show bicycles.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 5})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} bicycles.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 5
+            }
+          }
+        ],
+        "ground_truth_count": 231,
+        "test_result_count": 231,
+        "match_count": 231,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show bikes.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 5})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} bikes.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 5
+            }
+          }
+        ],
+        "ground_truth_count": 231,
+        "test_result_count": 231,
+        "match_count": 231,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show bicycls.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 5})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} bicycles detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 5
+            }
+          }
+        ],
+        "ground_truth_count": 231,
+        "test_result_count": 231,
+        "match_count": 231,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show pedal bikes.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 5})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} pedal bikes.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 5
+            }
+          }
+        ],
+        "ground_truth_count": 231,
+        "test_result_count": 231,
+        "match_count": 231,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Taxi": [
+      {
+        "original_feed_prompt": "Show taxis.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\": 0, \\\"Detection.VType\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} taxis.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VType": 6
+            }
+          }
+        ],
+        "ground_truth_count": 1274,
+        "test_result_count": 1229,
+        "match_count": 1229,
+        "error": 0.035321821036106704,
+        "accuracy": 0.9646781789638933
+      },
+      {
+        "original_feed_prompt": "Show cabs.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\": 0, \\\"Detection.VType\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cabs detected.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 0,
+              "Detection.VType": 6
+            }
+          }
+        ],
+        "ground_truth_count": 1274,
+        "test_result_count": 1229,
+        "match_count": 1229,
+        "error": 0.035321821036106704,
+        "accuracy": 0.9646781789638933
+      },
+      {
+        "original_feed_prompt": "Show taxicabs.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} taxicabs.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 6
+            }
+          }
+        ],
+        "ground_truth_count": 1274,
+        "test_result_count": 1274,
+        "match_count": 1274,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show cabbies.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.VType\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cabbies.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.VType": 6
+            }
+          }
+        ],
+        "ground_truth_count": 1274,
+        "test_result_count": 1274,
+        "match_count": 1274,
+        "error": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "original_feed_prompt": "Show taxies.",
+        "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VType\\\":6},{\\\"Detection.DetectionType\\\":0}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} taxies.\",\n \"violation_flag\": \"False\"\n}",
+        "query_mongodb": [
+          {
+            "$match": {
+              "$and": [
+                {
+                  "Detection.VType": 6
+                },
+                {
+                  "Detection.DetectionType": 0
+                }
+              ]
+            }
+          }
+        ],
+        "ground_truth_count": 1274,
+        "test_result_count": 1229,
+        "match_count": 1229,
+        "error": 0.035321821036106704,
+        "accuracy": 0.9646781789638933
+      }
+    ],
+    "Overall model": {
+      "average accuracy": 0.9246484160128319,
+      "percentage of 100percent accuracy": 0.6551724137931034,
+      "percentage of above 90percent accuracy": 0.9310344827586207
+    }
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show minivans.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VType\\\":3}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} minivans.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.VType": 3
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 4,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show vaans.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.DetectionType\\\":0},{\\\"Detection.VType\\\":3}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} vans detected.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.DetectionType": 0
+              },
+              {
+                "Detection.VType": 3
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 4,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show taxis.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\": 0, \\\"Detection.VType\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} taxis.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VType": 6
+          }
+        }
+      ],
+      "ground_truth_count": 1274,
+      "test_result_count": 1229,
+      "match_count": 1229,
+      "error": 0.035321821036106704,
+      "accuracy": 0.9646781789638933
+    },
+    {
+      "original_feed_prompt": "Show cabs.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"Detection.DetectionType\\\": 0, \\\"Detection.VType\\\": 6})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} cabs detected.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 0,
+            "Detection.VType": 6
+          }
+        }
+      ],
+      "ground_truth_count": 1274,
+      "test_result_count": 1229,
+      "match_count": 1229,
+      "error": 0.035321821036106704,
+      "accuracy": 0.9646781789638933
+    },
+    {
+      "original_feed_prompt": "Show taxies.",
+      "content": "{\n \"mongo_query\": \"db.t.find({\\\"$and\\\":[{\\\"Detection.VType\\\":6},{\\\"Detection.DetectionType\\\":0}]})\",\n \"vector_search\":{\n  \"type\": \"\",\n  \"caption\": \"\"\n },\n \"response_template\": \"There are {count} taxies.\",\n \"violation_flag\": \"False\"\n}",
+      "query_mongodb": [
+        {
+          "$match": {
+            "$and": [
+              {
+                "Detection.VType": 6
+              },
+              {
+                "Detection.DetectionType": 0
+              }
+            ]
+          }
+        }
+      ],
+      "ground_truth_count": 1274,
+      "test_result_count": 1229,
+      "match_count": 1229,
+      "error": 0.035321821036106704,
+      "accuracy": 0.9646781789638933
+    }
+  ]
+}
