@@ -1,0 +1,338 @@
+{
+  "vehicle": [
+    {
+      "original_query": "Search for a blue motorcycle with a broken mirror.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "LocationId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                0,
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VType": 4,
+            "Detection.VColor": 4
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "blue motorcycle with a broken mirror",
+      "results": []
+    },
+    {
+      "original_query": "Show all buses with faded paint.",
+      "final_content": "unknown operator: DetectionType, full error: {'ok': 0.0, 'errmsg': 'unknown operator: DetectionType', 'code': 2, 'codeName': 'BadValue', '$clusterTime': {'clusterTime': Timestamp(1756432696, 4), 'signature': {'hash': b'\\xb6\\x9f?\\xce\\xeb1\\xedN\\x0e<\\xd2\\x93\\x85\\xd9\\xb3\\xc8\\x9e\\xef\\xd5\\xf6', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432696, 4)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Show cars with only one tyre.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1756432699, 9), 'signature': {'hash': b'Z\\x1d^\\x8d3\\xd5\\xae:\\xe4GW\\xe3k\\xc5\\x88E1\\xcd\\xc0+', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432699, 9)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Show white cars with broken windshields.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "LocationId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                0,
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VColor": 0,
+            "Detection.VType": 0
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "white cars with broken windshields",
+      "results": []
+    },
+    {
+      "original_query": "Show yellow taxis with rooftop luggage.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "VideoSourceId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "LocationId": {
+              "$in": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "Detection.DetectionType": {
+              "$in": [
+                0,
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VType": 6,
+            "Detection.VColor": 3
+          }
+        }
+      ],
+      "vector type": "vehicle",
+      "vector caption": "yellow taxis with rooftop luggage",
+      "results": []
+    }
+  ],
+  "person": [
+    {
+      "original_query": "Show a woman in a red dress crossing the road.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1756432708, 5), 'signature': {'hash': b'\\xe9\\xba+|/_\\x04O\"m\\x93\\x15ZAb\\x195\\x8fP^', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432708, 5)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Get a person carrying two grocery bags.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1756432710, 3), 'signature': {'hash': b'\\xf6\\xc5k\\xd4\\xce\\x14\\x91`\\xbb\\x1b\\xd8 \\xe5\\xa74\\xee\\x10\\x04\\x91\\x8e', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432710, 3)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Show a child on a bicycle.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1756432711, 15), 'signature': {'hash': b's\\xed\\xb5\\xa9+.\\xdaGC\\xa7\\xb2J\\xc3\\xe0\\x93d\\xd0\\xdbtx', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432711, 15)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Look for people carrying a kid.",
+      "final_content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1756432712, 18), 'signature': {'hash': b'V\\x1b\\xe7\\x18\\x1e\\xbb\\xa2\\x85\\xea\\xba\\xb6\\xd1\\xb5\\x1f\\xcc\\x805\\xbc\\x82=', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432712, 18)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Find a person wearing a blue raincoat, black pants waiting near a bus stop on 31st October 2024 from  8pm to 9pm.",
+      "final_content": "PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present, full error: {'ok': 0.0, 'errmsg': 'PlanExecutor error during aggregation :: caused by :: \"filter[0].Detection.Text\" at least one of [$gt, $gte, $lt, $lte, $eq, $ne, $in, $nin, $not] must be present', 'code': 8, 'codeName': 'UnknownError', '$clusterTime': {'clusterTime': Timestamp(1756432716, 11), 'signature': {'hash': b'\\x1bE\\xfc\\x8a\\xe4\\xd9&\\xe37i:Q\\xf65\\xc6\\xec\\x8fm*2', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432716, 11)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    }
+  ],
+  "scene": [
+    {
+      "original_query": "Find features with similar color and structure to yellow road markings.",
+      "final_content": "'query'",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Search for broken glass and vehicle parts on road.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "broken glass and vehicle parts on road",
+      "results": [
+        {
+          "_id": "686f83ec82186751f8577a4f"
+        },
+        {
+          "_id": "686f8bb482186751f8579d93"
+        },
+        {
+          "_id": "686f98df82186751f857e079"
+        },
+        {
+          "_id": "686f995e82186751f857e2d4"
+        },
+        {
+          "_id": "686f83ee82186751f8577a7f"
+        },
+        {
+          "_id": "686f8bbb82186751f8579dbc"
+        },
+        {
+          "_id": "686f98e082186751f857e080"
+        },
+        {
+          "_id": "686f996082186751f857e2db"
+        },
+        {
+          "_id": "686f83e882186751f8577a23"
+        },
+        {
+          "_id": "686f8bab82186751f8579d5b"
+        }
+      ]
+    },
+    {
+      "original_query": "Show scenes of rainy weather.",
+      "final_content": "invalid parameter: expected an object (filter), full error: {'ok': 0.0, 'errmsg': 'invalid parameter: expected an object (filter)', 'code': 10065, 'codeName': 'Location10065', '$clusterTime': {'clusterTime': Timestamp(1756432722, 2), 'signature': {'hash': b'\\x04Y\\x85\\xf8;r\\x13\\xfc:\\x8d\\xe7\\xda\\xfc\\x95\\xc8\\x81\\xc8Q\\xf7\\xd3', 'keyId': 7481161030458933261}}, 'operationTime': Timestamp(1756432722, 2)}",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    },
+    {
+      "original_query": "Get records of crowds near an accident scene.",
+      "final_content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            }
+          }
+        }
+      ],
+      "vector type": "scene",
+      "vector caption": "crowds near an accident scene",
+      "results": [
+        {
+          "_id": "686f852082186751f85785da"
+        },
+        {
+          "_id": "686f909c82186751f857c38d"
+        },
+        {
+          "_id": "686f931782186751f857d6df"
+        },
+        {
+          "_id": "686f84f782186751f8578406"
+        },
+        {
+          "_id": "686f93b582186751f857db9c"
+        },
+        {
+          "_id": "686f85ca82186751f8578e4b"
+        },
+        {
+          "_id": "686f921b82186751f857d2ac"
+        },
+        {
+          "_id": "686f906b82186751f857c131"
+        },
+        {
+          "_id": "686f935382186751f857d8e5"
+        },
+        {
+          "_id": "686f84f782186751f85783f4"
+        }
+      ]
+    },
+    {
+      "original_query": "Search for objects that resemble traffic signs.",
+      "final_content": "'query'",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "results": null
+    }
+  ]
+}

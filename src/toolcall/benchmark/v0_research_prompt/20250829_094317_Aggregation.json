@@ -1,0 +1,251 @@
+{
+  "results for each": [
+    {
+      "original_feed_prompt": "Count the number of violations per day in July 2025.",
+      "content": "'Timestamp'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'{\"_id\": \"2025-07-10\", \"count\": 374}'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "What is the average speed of overspeeding vehicles per camera source?",
+      "content": "'VideoSourceId'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'{\"_id\": 15, \"avgSpeed\": 64.0082304526749}', '{\"_id\": 25, \"avgSpeed\": 63.21212121212121}'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get the maximum parking duration for each parking lot number at Ayer Rajah.",
+      "content": "'Detection.LotNumber'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "How many vehicles of each type were detected on each location?",
+      "content": "'Detection.VType'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'{\"_id\": {\"LocationId\": 3, \"VType\": 0}, \"count\": 1612}', '{\"_id\": {\"LocationId\": 3, \"VType\": 6}, \"count\": 186}', '{\"_id\": {\"LocationId\": 2, \"VType\": 4}, \"count\": 2}', '{\"_id\": {\"LocationId\": 8, \"VType\": 1}, \"count\": 147}', '{\"_id\": {\"LocationId\": 4, \"VType\": 2}, \"count\": 727}', '{\"_id\": {\"LocationId\": 4, \"VType\": 4}, \"count\": 194}', '{\"_id\": {\"LocationId\": 4, \"VType\": 0}, \"count\": 11100}', '{\"_id\": {\"LocationId\": 3, \"VType\": 2}, \"count\": 274}', '{\"_id\": {\"LocationId\": 3, \"VType\": 4}, \"count\": 55}', '{\"_id\": {\"LocationId\": 5, \"VType\": 1}, \"count\": 58}', '{\"_id\": {\"LocationId\": 8, \"VType\": 4}, \"count\": 7}', '{\"_id\": {\"LocationId\": 8, \"VType\": 0}, \"count\": 1107}', '{\"_id\": {\"LocationId\": 8, \"VType\": 6}, \"count\": 24}', '{\"_id\": {\"LocationId\": 4, \"VType\": 6}, \"count\": 1062}', '{\"_id\": {\"LocationId\": 8, \"VType\": 2}, \"count\": 100}', '{\"_id\": {\"LocationId\": 2, \"VType\": 6}, \"count\": 2}', '{\"_id\": {\"LocationId\": 2, \"VType\": 0}, \"count\": 641}', '{\"_id\": {\"LocationId\": 4, \"VType\": 3}, \"count\": 4}', '{\"_id\": {\"LocationId\": 2, \"VType\": 2}, \"count\": 16}', '{\"_id\": {\"LocationId\": 5, \"VType\": 4}, \"count\": 51}', '{\"_id\": {\"LocationId\": 3, \"VType\": 1}, \"count\": 497}', '{\"_id\": {\"LocationId\": 4, \"VType\": 1}, \"count\": 729}', '{\"_id\": {\"LocationId\": 5, \"VType\": 2}, \"count\": 34}', '{\"_id\": {\"LocationId\": 2, \"VType\": 1}, \"count\": 71}', '{\"_id\": {\"LocationId\": 5, \"VType\": 0}, \"count\": 3568}', '{\"_id\": {\"LocationId\": 3, \"VType\": 5}, \"count\": 231}'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Find the total number of red cars involved in violations grouped by location.",
+      "content": "",
+      "results": [
+        {
+          "_id": 4
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": {
+              "$in": [
+                4,
+                5,
+                7,
+                8,
+                10
+              ]
+            },
+            "Detection.VType": 0,
+            "Detection.VColor": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "totalRedCars": {
+              "$sum": 1
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "{'{\"_id\": 4, \"count\": 21}'}",
+      "only in test results": "{'{\"_id\": 4}'}"
+    },
+    {
+      "original_feed_prompt": "Get the average speed and speed threshold for overspeeding events per location.",
+      "content": "",
+      "results": [
+        {
+          "_id": 4
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5
+          }
+        },
+        {
+          "$group": {
+            "_id": "$LocationId",
+            "avgSpeed": {
+              "$avg": "$Detection.Speed"
+            },
+            "avgSpeedThreshold": {
+              "$avg": "$Detection.SpeedThreshold"
+            }
+          }
+        }
+      ],
+      "only in ground truth results": "{'{\"_id\": 4, \"avgSpeed\": 63.77777777777778, \"avgSpeedThreshold\": null}'}",
+      "only in test results": "{'{\"_id\": 4}'}"
+    },
+    {
+      "original_feed_prompt": "Count how many illegal U-turns were detected per lane direction.",
+      "content": "'Detection.LaneDirection'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "set()",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Group all violations by vehicle color and count the number of events in each color group.",
+      "content": "'Detection.VColor'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'{\"_id\": 1, \"count\": 104}', '{\"_id\": 8, \"count\": 5}', '{\"_id\": 13, \"count\": 2}', '{\"_id\": 9, \"count\": 4}', '{\"_id\": 6, \"count\": 7}', '{\"_id\": 3, \"count\": 30}', '{\"_id\": 12, \"count\": 16}', '{\"_id\": 7, \"count\": 13}', '{\"_id\": 4, \"count\": 20}', '{\"_id\": 2, \"count\": 51}', '{\"_id\": 0, \"count\": 97}', '{\"_id\": 5, \"count\": 21}', '{\"_id\": 11, \"count\": 4}'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "Get the average duration of illegal parking events per day.",
+      "content": "'Detection.Duration'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'{\"_id\": \"2025-07-10\", \"avgDuration\": 951.4285714285714}'}",
+      "only in test results": "set()"
+    },
+    {
+      "original_feed_prompt": "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?",
+      "content": "'Detection.LicensePlate'",
+      "results": null,
+      "query_mongodb": null,
+      "only in ground truth results": "{'{\"distinctLicensePlates\": 51}'}",
+      "only in test results": "set()"
+    }
+  ],
+  "overall results": {
+    "percentage of exact correct query": 0.2,
+    "non matching queries": [
+      {
+        "original_feed_prompt": "Count the number of violations per day in July 2025.",
+        "content": "'Timestamp'",
+        "results": null,
+        "query_mongodb": null,
+        "only in ground truth results": "{'{\"_id\": \"2025-07-10\", \"count\": 374}'}",
+        "only in test results": "set()"
+      },
+      {
+        "original_feed_prompt": "What is the average speed of overspeeding vehicles per camera source?",
+        "content": "'VideoSourceId'",
+        "results": null,
+        "query_mongodb": null,
+        "only in ground truth results": "{'{\"_id\": 15, \"avgSpeed\": 64.0082304526749}', '{\"_id\": 25, \"avgSpeed\": 63.21212121212121}'}",
+        "only in test results": "set()"
+      },
+      {
+        "original_feed_prompt": "How many vehicles of each type were detected on each location?",
+        "content": "'Detection.VType'",
+        "results": null,
+        "query_mongodb": null,
+        "only in ground truth results": "{'{\"_id\": {\"LocationId\": 3, \"VType\": 0}, \"count\": 1612}', '{\"_id\": {\"LocationId\": 3, \"VType\": 6}, \"count\": 186}', '{\"_id\": {\"LocationId\": 2, \"VType\": 4}, \"count\": 2}', '{\"_id\": {\"LocationId\": 8, \"VType\": 1}, \"count\": 147}', '{\"_id\": {\"LocationId\": 4, \"VType\": 2}, \"count\": 727}', '{\"_id\": {\"LocationId\": 4, \"VType\": 4}, \"count\": 194}', '{\"_id\": {\"LocationId\": 4, \"VType\": 0}, \"count\": 11100}', '{\"_id\": {\"LocationId\": 3, \"VType\": 2}, \"count\": 274}', '{\"_id\": {\"LocationId\": 3, \"VType\": 4}, \"count\": 55}', '{\"_id\": {\"LocationId\": 5, \"VType\": 1}, \"count\": 58}', '{\"_id\": {\"LocationId\": 8, \"VType\": 4}, \"count\": 7}', '{\"_id\": {\"LocationId\": 8, \"VType\": 0}, \"count\": 1107}', '{\"_id\": {\"LocationId\": 8, \"VType\": 6}, \"count\": 24}', '{\"_id\": {\"LocationId\": 4, \"VType\": 6}, \"count\": 1062}', '{\"_id\": {\"LocationId\": 8, \"VType\": 2}, \"count\": 100}', '{\"_id\": {\"LocationId\": 2, \"VType\": 6}, \"count\": 2}', '{\"_id\": {\"LocationId\": 2, \"VType\": 0}, \"count\": 641}', '{\"_id\": {\"LocationId\": 4, \"VType\": 3}, \"count\": 4}', '{\"_id\": {\"LocationId\": 2, \"VType\": 2}, \"count\": 16}', '{\"_id\": {\"LocationId\": 5, \"VType\": 4}, \"count\": 51}', '{\"_id\": {\"LocationId\": 3, \"VType\": 1}, \"count\": 497}', '{\"_id\": {\"LocationId\": 4, \"VType\": 1}, \"count\": 729}', '{\"_id\": {\"LocationId\": 5, \"VType\": 2}, \"count\": 34}', '{\"_id\": {\"LocationId\": 2, \"VType\": 1}, \"count\": 71}', '{\"_id\": {\"LocationId\": 5, \"VType\": 0}, \"count\": 3568}', '{\"_id\": {\"LocationId\": 3, \"VType\": 5}, \"count\": 231}'}",
+        "only in test results": "set()"
+      },
+      {
+        "original_feed_prompt": "Find the total number of red cars involved in violations grouped by location.",
+        "content": "",
+        "results": [
+          {
+            "_id": 4
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": {
+                "$in": [
+                  4,
+                  5,
+                  7,
+                  8,
+                  10
+                ]
+              },
+              "Detection.VType": 0,
+              "Detection.VColor": 5
+            }
+          },
+          {
+            "$group": {
+              "_id": "$LocationId",
+              "totalRedCars": {
+                "$sum": 1
+              }
+            }
+          }
+        ],
+        "only in ground truth results": "{'{\"_id\": 4, \"count\": 21}'}",
+        "only in test results": "{'{\"_id\": 4}'}"
+      },
+      {
+        "original_feed_prompt": "Get the average speed and speed threshold for overspeeding events per location.",
+        "content": "",
+        "results": [
+          {
+            "_id": 4
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5
+            }
+          },
+          {
+            "$group": {
+              "_id": "$LocationId",
+              "avgSpeed": {
+                "$avg": "$Detection.Speed"
+              },
+              "avgSpeedThreshold": {
+                "$avg": "$Detection.SpeedThreshold"
+              }
+            }
+          }
+        ],
+        "only in ground truth results": "{'{\"_id\": 4, \"avgSpeed\": 63.77777777777778, \"avgSpeedThreshold\": null}'}",
+        "only in test results": "{'{\"_id\": 4}'}"
+      },
+      {
+        "original_feed_prompt": "Group all violations by vehicle color and count the number of events in each color group.",
+        "content": "'Detection.VColor'",
+        "results": null,
+        "query_mongodb": null,
+        "only in ground truth results": "{'{\"_id\": 1, \"count\": 104}', '{\"_id\": 8, \"count\": 5}', '{\"_id\": 13, \"count\": 2}', '{\"_id\": 9, \"count\": 4}', '{\"_id\": 6, \"count\": 7}', '{\"_id\": 3, \"count\": 30}', '{\"_id\": 12, \"count\": 16}', '{\"_id\": 7, \"count\": 13}', '{\"_id\": 4, \"count\": 20}', '{\"_id\": 2, \"count\": 51}', '{\"_id\": 0, \"count\": 97}', '{\"_id\": 5, \"count\": 21}', '{\"_id\": 11, \"count\": 4}'}",
+        "only in test results": "set()"
+      },
+      {
+        "original_feed_prompt": "Get the average duration of illegal parking events per day.",
+        "content": "'Detection.Duration'",
+        "results": null,
+        "query_mongodb": null,
+        "only in ground truth results": "{'{\"_id\": \"2025-07-10\", \"avgDuration\": 951.4285714285714}'}",
+        "only in test results": "set()"
+      },
+      {
+        "original_feed_prompt": "How many different license plates were recorded for overspeeding violations at Jalan Bukit Merah?",
+        "content": "'Detection.LicensePlate'",
+        "results": null,
+        "query_mongodb": null,
+        "only in ground truth results": "{'{\"distinctLicensePlates\": 51}'}",
+        "only in test results": "set()"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "stats_for_each": {
+    "Normal": [
+      {
+        "original_feed_prompt": "Show me normal events.",
+        "content": "",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 22125,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Person": [
+      {
+        "original_feed_prompt": "Show me people.",
+        "content": "",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Text": [
+      {
+        "original_feed_prompt": "Show me texts.",
+        "content": "",
+        "query_mongodb": null,
+        "vector type": null,
+        "vector caption": null,
+        "ground_truth_count": 3370,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Illegal_Parking": [
+      {
+        "original_feed_prompt": "Show me illegal parkings.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 4
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 14,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Overspeeding": [
+      {
+        "original_feed_prompt": "Show me overspeedings.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 342,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Beating_Red_Light": [
+      {
+        "original_feed_prompt": "Show me beating red lights.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 7
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 17,
+        "test_result_count": 17,
+        "match_count": 17,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Stopped_On_Road": [
+      {
+        "original_feed_prompt": "Show me stoppings on road.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 8
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 1,
+        "test_result_count": 1,
+        "match_count": 1,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Illegal_Uturn": [
+      {
+        "original_feed_prompt": "Show me illegal uturns.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 10
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me normal events.",
+      "content": "",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 22125,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me people.",
+      "content": "",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me texts.",
+      "content": "",
+      "query_mongodb": null,
+      "vector type": null,
+      "vector caption": null,
+      "ground_truth_count": 3370,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me illegal parkings.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 4
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 14,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeedings.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 342,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    }
+  ]
+}

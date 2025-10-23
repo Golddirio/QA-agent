@@ -1,0 +1,506 @@
+{
+  "stats_for_each": {
+    "SKR3808S": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+        "content": "",
+        "results": [
+          {
+            "_id": "686f83c182186751f857761e"
+          },
+          {
+            "_id": "686f8b3282186751f8579959"
+          },
+          {
+            "_id": "686f950c82186751f857ddc0"
+          },
+          {
+            "_id": "686f98bb82186751f857debd"
+          },
+          {
+            "_id": "686f993a82186751f857e11b"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "SKR3808S",
+                "$options": "i"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 5,
+        "test_result_count": 5,
+        "match_count": 5,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SJE6408Z": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+        "content": "",
+        "results": [
+          {
+            "_id": "686f83fb82186751f8577b8c"
+          },
+          {
+            "_id": "686f8be482186751f8579e9b"
+          },
+          {
+            "_id": "686f98ee82186751f857e0d2"
+          },
+          {
+            "_id": "686f996e82186751f857e32d"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "SJE6408Z",
+                "$options": "i"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4,
+        "test_result_count": 4,
+        "match_count": 4,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SKN": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+        "content": "",
+        "results": [
+          {
+            "_id": "686f83d082186751f8577782"
+          },
+          {
+            "_id": "686f8b5c82186751f8579b01"
+          },
+          {
+            "_id": "686f951782186751f857de5f"
+          },
+          {
+            "_id": "686f98c682186751f857df5c"
+          },
+          {
+            "_id": "686f994582186751f857e1b7"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "^SKN",
+                "$options": "i"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 5,
+        "test_result_count": 5,
+        "match_count": 5,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "SDH": [
+      {
+        "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SDH.",
+        "content": "",
+        "results": [
+          {
+            "_id": "686f83da82186751f85778d1"
+          },
+          {
+            "_id": "686f8b7e82186751f8579c48"
+          },
+          {
+            "_id": "686f98cf82186751f857dfeb"
+          },
+          {
+            "_id": "686f994f82186751f857e246"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.LicensePlate": {
+                "$regex": "^SDH",
+                "$options": "i"
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4,
+        "test_result_count": 4,
+        "match_count": 4,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "80": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+        "content": "",
+        "results": [
+          {
+            "_id": "686f8b2a82186751f857990c"
+          },
+          {
+            "_id": "686f950982186751f857ddad"
+          },
+          {
+            "_id": "686f98b882186751f857deaa"
+          },
+          {
+            "_id": "686f993782186751f857e105"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.Speed": {
+                "$gt": 80.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 1,
+        "test_result_count": 4,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "75": [
+      {
+        "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 75 km/h.",
+        "content": "",
+        "results": [
+          {
+            "_id": "686f83c582186751f857765f"
+          },
+          {
+            "_id": "686f83c782186751f85776a8"
+          },
+          {
+            "_id": "686f83f382186751f8577adc"
+          },
+          {
+            "_id": "686f8b3e82186751f85799bb"
+          },
+          {
+            "_id": "686f8b2a82186751f857990c"
+          },
+          {
+            "_id": "686f8b4282186751f85799ec"
+          },
+          {
+            "_id": "686f8bcd82186751f8579e1d"
+          },
+          {
+            "_id": "686f950982186751f857ddad"
+          },
+          {
+            "_id": "686f950f82186751f857dde4"
+          },
+          {
+            "_id": "686f951182186751f857ddfd"
+          },
+          {
+            "_id": "686f98b882186751f857deaa"
+          },
+          {
+            "_id": "686f98be82186751f857dee1"
+          },
+          {
+            "_id": "686f98bf82186751f857defa"
+          },
+          {
+            "_id": "686f98e782186751f857e096"
+          },
+          {
+            "_id": "686f993d82186751f857e13c"
+          },
+          {
+            "_id": "686f993782186751f857e105"
+          },
+          {
+            "_id": "686f993e82186751f857e155"
+          },
+          {
+            "_id": "686f996682186751f857e2f1"
+          }
+        ],
+        "query_mongodb": [
+          {
+            "$match": {
+              "Detection.DetectionType": 5,
+              "Detection.Speed": {
+                "$gt": 75.0
+              }
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4,
+        "test_result_count": 18,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 80 km/h.",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f8b2a82186751f857990c"
+        },
+        {
+          "_id": "686f950982186751f857ddad"
+        },
+        {
+          "_id": "686f98b882186751f857deaa"
+        },
+        {
+          "_id": "686f993782186751f857e105"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.Speed": {
+              "$gt": 80.0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 1,
+      "test_result_count": 4,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Give me the license plates of all overspeeding vehicles exceeding 75 km/h.",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f83c582186751f857765f"
+        },
+        {
+          "_id": "686f83c782186751f85776a8"
+        },
+        {
+          "_id": "686f83f382186751f8577adc"
+        },
+        {
+          "_id": "686f8b3e82186751f85799bb"
+        },
+        {
+          "_id": "686f8b2a82186751f857990c"
+        },
+        {
+          "_id": "686f8b4282186751f85799ec"
+        },
+        {
+          "_id": "686f8bcd82186751f8579e1d"
+        },
+        {
+          "_id": "686f950982186751f857ddad"
+        },
+        {
+          "_id": "686f950f82186751f857dde4"
+        },
+        {
+          "_id": "686f951182186751f857ddfd"
+        },
+        {
+          "_id": "686f98b882186751f857deaa"
+        },
+        {
+          "_id": "686f98be82186751f857dee1"
+        },
+        {
+          "_id": "686f98bf82186751f857defa"
+        },
+        {
+          "_id": "686f98e782186751f857e096"
+        },
+        {
+          "_id": "686f993d82186751f857e13c"
+        },
+        {
+          "_id": "686f993782186751f857e105"
+        },
+        {
+          "_id": "686f993e82186751f857e155"
+        },
+        {
+          "_id": "686f996682186751f857e2f1"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.Speed": {
+              "$gt": 75.0
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 4,
+      "test_result_count": 18,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SKR3808S.",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f83c182186751f857761e"
+        },
+        {
+          "_id": "686f8b3282186751f8579959"
+        },
+        {
+          "_id": "686f950c82186751f857ddc0"
+        },
+        {
+          "_id": "686f98bb82186751f857debd"
+        },
+        {
+          "_id": "686f993a82186751f857e11b"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": {
+              "$regex": "SKR3808S",
+              "$options": "i"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 5,
+      "test_result_count": 5,
+      "match_count": 5,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate SJE6408Z",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f83fb82186751f8577b8c"
+        },
+        {
+          "_id": "686f8be482186751f8579e9b"
+        },
+        {
+          "_id": "686f98ee82186751f857e0d2"
+        },
+        {
+          "_id": "686f996e82186751f857e32d"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": {
+              "$regex": "SJE6408Z",
+              "$options": "i"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 4,
+      "test_result_count": 4,
+      "match_count": 4,
+      "error": 0.0,
+      "accuracy": 1.0
+    },
+    {
+      "original_feed_prompt": "Show me overspeeding vehicles with license plate starting with SKN.",
+      "content": "",
+      "results": [
+        {
+          "_id": "686f83d082186751f8577782"
+        },
+        {
+          "_id": "686f8b5c82186751f8579b01"
+        },
+        {
+          "_id": "686f951782186751f857de5f"
+        },
+        {
+          "_id": "686f98c682186751f857df5c"
+        },
+        {
+          "_id": "686f994582186751f857e1b7"
+        }
+      ],
+      "query_mongodb": [
+        {
+          "$match": {
+            "Detection.DetectionType": 5,
+            "Detection.LicensePlate": {
+              "$regex": "^SKN",
+              "$options": "i"
+            }
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 5,
+      "test_result_count": 5,
+      "match_count": 5,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}

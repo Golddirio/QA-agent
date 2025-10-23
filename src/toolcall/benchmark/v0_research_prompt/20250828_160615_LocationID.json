@@ -1,0 +1,236 @@
+{
+  "stats_for_each": {
+    "Admiralty_Road": [
+      {
+        "original_feed_prompt": "Show me all detections at admiralty road.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 1
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Wyoming_Townsquare": [
+      {
+        "original_feed_prompt": "Show me all detections at wyoming townsquare.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": "2"
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 1003,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Ayalon_Highway": [
+      {
+        "original_feed_prompt": "Show me all detections at ayalon highway.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 3
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 4921,
+        "test_result_count": 4921,
+        "match_count": 4921,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Jalan_Bukit_Merah": [
+      {
+        "original_feed_prompt": "Show me all detections at jalan bukit merah.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 4
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 15109,
+        "test_result_count": 15109,
+        "match_count": 15109,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Friant_Road": [
+      {
+        "original_feed_prompt": "Show me all detections at friant road.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 5
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 6236,
+        "test_result_count": 6236,
+        "match_count": 6236,
+        "error": 0.0,
+        "accuracy": 1.0
+      }
+    ],
+    "Ayer_Rajah": [
+      {
+        "original_feed_prompt": "Show me all detections at ayer rajah.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 6
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ],
+    "Tuas_Expressway": [
+      {
+        "original_feed_prompt": "Show me all detections at tuas expressway.",
+        "content": "",
+        "query_mongodb": [
+          {
+            "$match": {
+              "LocationId": 7
+            }
+          }
+        ],
+        "vector type": "",
+        "vector caption": "",
+        "ground_truth_count": 0,
+        "test_result_count": 0,
+        "match_count": 0,
+        "error": 1.0,
+        "accuracy": 0.0
+      }
+    ]
+  },
+  "lowest 5 prompts": [
+    {
+      "original_feed_prompt": "Show me all detections at admiralty road.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 1
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at wyoming townsquare.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": "2"
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 1003,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at ayer rajah.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 6
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at tuas expressway.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 7
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 0,
+      "test_result_count": 0,
+      "match_count": 0,
+      "error": 1.0,
+      "accuracy": 0.0
+    },
+    {
+      "original_feed_prompt": "Show me all detections at ayalon highway.",
+      "content": "",
+      "query_mongodb": [
+        {
+          "$match": {
+            "LocationId": 3
+          }
+        }
+      ],
+      "vector type": "",
+      "vector caption": "",
+      "ground_truth_count": 4921,
+      "test_result_count": 4921,
+      "match_count": 4921,
+      "error": 0.0,
+      "accuracy": 1.0
+    }
+  ]
+}
